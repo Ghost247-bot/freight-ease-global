@@ -121,7 +121,7 @@ export const MaerskFunctionalSection: React.FC<MaerskFunctionalSectionProps> = (
       case 'delivered':
         return <CheckCircle className="w-5 h-5 text-green-500" />;
       case 'in_transit':
-        return <Truck className="w-5 h-5 text-blue-500" />;
+        return <Truck className="w-5 h-5 text-green-700" />;
       case 'processing':
         return <Clock className="w-5 h-5 text-yellow-500" />;
       case 'pending':
@@ -256,7 +256,7 @@ export const MaerskFunctionalSection: React.FC<MaerskFunctionalSectionProps> = (
                             <div 
                               className={`h-2 rounded-full transition-all duration-1000 ease-out ${
                                 shipmentData.status === 'delivered' ? 'w-full bg-green-500' :
-                                shipmentData.status === 'in_transit' ? 'w-3/4 bg-blue-500' :
+                                shipmentData.status === 'in_transit' ? 'w-3/4 bg-green-700' :
                                 shipmentData.status === 'processing' ? 'w-1/2 bg-yellow-500' :
                                 'w-1/4 bg-orange-500'
                               }`}
@@ -344,8 +344,8 @@ export const MaerskFunctionalSection: React.FC<MaerskFunctionalSectionProps> = (
                             <Card className="bg-background/80 backdrop-blur-sm border-border/50 shadow-elegant">
                               <CardHeader className="pb-4">
                                 <CardTitle className="flex items-center gap-3 text-lg">
-                                  <div className="p-2 bg-blue-500/10 rounded-lg">
-                                    <Clock className="w-5 h-5 text-blue-500" />
+                                          <div className="p-2 bg-green-700/10 rounded-lg">
+          <Clock className="w-5 h-5 text-green-700" />
                                   </div>
                                   Tracking Timeline
                                 </CardTitle>

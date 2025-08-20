@@ -105,7 +105,7 @@ const AboutUsContent = () => {
         <section className="py-20">
           <div className="container mx-auto px-4">
             <div className="text-center mb-16">
-              <h2 className="text-4xl font-bold text-ocean mb-4">FreightEase by the Numbers</h2>
+              <h2 className="text-4xl font-bold text-ocean mb-4">CarryGO by the Numbers</h2>
               <p className="text-xl text-neutral">Our growth reflects the trust of our customers</p>
             </div>
             
@@ -155,7 +155,7 @@ const AboutUsContent = () => {
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto text-center space-y-8">
               <h2 className="text-4xl font-bold text-ocean">Ready to Work with Us?</h2>
-              <p className="text-xl text-neutral">Join thousands of companies that trust FreightEase for their logistics needs</p>
+              <p className="text-xl text-neutral">Join thousands of companies that trust CarryGO for their logistics needs</p>
               
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <QuoteModal 
@@ -165,7 +165,7 @@ const AboutUsContent = () => {
                       <ArrowRight className="w-5 h-5 ml-2" />
                     </Button>
                   }
-                  title="Get Started with FreightEase"
+                  title="Get Started with CarryGO"
                 />
                 <Button size="lg" variant="outline" onClick={() => navigate('/support/contact-us')}>
                   {t('common.contactUs')}

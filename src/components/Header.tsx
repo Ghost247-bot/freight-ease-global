@@ -85,12 +85,12 @@ export function Header({ currentLanguage, onLanguageChange }: HeaderProps) {
             </div>
             <div className="hidden sm:block">
               <h1 className="text-xl sm:text-2xl font-bold bg-gradient-to-r from-primary to-primary/70 bg-clip-text text-transparent">
-                FreightEase
+                CarryGO
               </h1>
               <p className="text-xs text-muted-foreground hidden lg:block">Global Logistics Solutions</p>
             </div>
             <h1 className="text-lg font-bold bg-gradient-to-r from-primary to-primary/70 bg-clip-text text-transparent sm:hidden">
-              FreightEase
+              CarryGO
             </h1>
           </Link>
 
@@ -181,7 +181,7 @@ export function Header({ currentLanguage, onLanguageChange }: HeaderProps) {
                 <SheetHeader>
                   <SheetTitle className="flex items-center gap-2">
                     <Package className="h-5 w-5 text-primary" />
-                    FreightEase
+                    CarryGO
                   </SheetTitle>
                 </SheetHeader>
                 

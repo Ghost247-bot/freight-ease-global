@@ -32,7 +32,7 @@ const InnovationHubContent = () => {
       status: "In Development",
       impact: "30% reduction in delivery time",
       icon: Bot,
-      color: "text-blue-500"
+              color: "text-green-700"
     },
     {
       title: "Autonomous Warehouse Robots",
@@ -255,7 +255,7 @@ const InnovationHubContent = () => {
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
               <Card className="text-center hover:shadow-md transition-shadow">
                 <CardContent className="p-6">
-                  <Bot className="w-12 h-12 text-blue-500 mx-auto mb-4" />
+                  <Bot className="w-12 h-12 text-green-700 mx-auto mb-4" />
                   <h3 className="font-bold mb-2">Artificial Intelligence</h3>
                   <p className="text-sm text-muted-foreground">
                     Machine learning, predictive analytics, and intelligent automation

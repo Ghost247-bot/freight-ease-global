@@ -8,7 +8,7 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    /* FreightEase Brand Colors - Ocean & Maritime Theme */
+    /* CarryGO Brand Colors - Ocean & Maritime Theme */
     --background: 0 0% 100%;
     --foreground: 210 40% 12%;
 
@@ -18,10 +18,10 @@ All colors MUST be HSL.
     --popover: 0 0% 100%;
     --popover-foreground: 210 40% 12%;
 
-    /* Primary: Deep Ocean Blue */
-    --primary: 207 87% 19%;
+    /* Primary: Deep Navy Green */
+    --primary: 120 40% 20%;
     --primary-foreground: 0 0% 100%;
-    --primary-hover: 207 87% 25%;
+    --primary-hover: 120 40% 25%;
 
     /* Secondary: Fresh Cyan */
     --secondary: 186 100% 42%;
@@ -40,27 +40,27 @@ All colors MUST be HSL.
 
     --border: 214 32% 91%;
     --input: 214 32% 91%;
-    --ring: 207 87% 19%;
+    --ring: 120 40% 20%;
 
-    /* Custom FreightEase Colors */
-    --ocean-deep: 207 87% 19%;
-    --ocean-light: 200 100% 95%;
+    /* Custom CarryGO Colors */
+    --ocean-deep: 120 40% 20%;
+    --ocean-light: 120 40% 95%;
     --cyan-bright: 186 100% 42%;
     --cyan-light: 186 100% 90%;
     --navy-dark: 210 40% 12%;
     --gray-neutral: 215 16% 47%;
 
     /* Gradients */
-    --gradient-ocean: linear-gradient(135deg, hsl(207 87% 19%), hsl(186 100% 42%));
-    --gradient-light: linear-gradient(135deg, hsl(200 100% 95%), hsl(186 100% 90%));
-    --gradient-hero: linear-gradient(135deg, hsl(207 87% 19% / 0.9), hsl(186 100% 42% / 0.8));
-    --gradient-primary: linear-gradient(135deg, hsl(207 87% 19%), hsl(186 100% 42%));
+    --gradient-ocean: linear-gradient(135deg, hsl(120 40% 20%), hsl(186 100% 42%));
+    --gradient-light: linear-gradient(135deg, hsl(120 40% 95%), hsl(186 100% 90%));
+    --gradient-hero: linear-gradient(135deg, hsl(120 40% 20% / 0.9), hsl(186 100% 42% / 0.8));
+    --gradient-primary: linear-gradient(135deg, hsl(120 40% 20%), hsl(186 100% 42%));
 
     /* Shadows */
-    --shadow-ocean: 0 20px 50px -10px hsl(207 87% 19% / 0.2);
-    --shadow-card: 0 10px 30px -5px hsl(207 87% 19% / 0.1);
-    --shadow-elegant: 0 25px 60px -15px hsl(207 87% 19% / 0.25);
-    --shadow-glow: 0 0 40px hsl(207 87% 19% / 0.3);
+    --shadow-ocean: 0 20px 50px -10px hsl(120 40% 20% / 0.2);
+    --shadow-card: 0 10px 30px -5px hsl(120 40% 20% / 0.1);
+    --shadow-elegant: 0 25px 60px -15px hsl(120 40% 20% / 0.25);
+    --shadow-glow: 0 0 40px hsl(120 40% 20% / 0.3);
 
     --radius: 0.5rem;
 
@@ -91,13 +91,13 @@ All colors MUST be HSL.
     --popover: 210 40% 10%;
     --popover-foreground: 0 0% 98%;
 
-    --primary: 186 100% 42%;
+    --primary: 120 40% 30%;
     --primary-foreground: 210 40% 8%;
-    --primary-hover: 186 100% 50%;
+    --primary-hover: 120 40% 35%;
 
-    --secondary: 207 87% 25%;
+    --secondary: 120 40% 25%;
     --secondary-foreground: 0 0% 98%;
-    --secondary-hover: 207 87% 30%;
+    --secondary-hover: 120 40% 30%;
 
     --accent: 210 40% 15%;
     --accent-foreground: 0 0% 98%;

@@ -19,8 +19,8 @@ const content = {
         title: "Global Trade Digitalization",
         description: "Digital transformation accelerating cross-border commerce through automated documentation and blockchain verification.",
         impact: "High",
-        color: "text-blue-600",
-        bgColor: "bg-blue-100"
+        color: "text-green-800",
+        bgColor: "bg-green-100"
       },
       {
         id: 2,
@@ -80,8 +80,8 @@ const content = {
         title: "Digitalización del Comercio Global",
         description: "La transformación digital acelera el comercio transfronterizo a través de documentación automatizada y verificación blockchain.",
         impact: "Alto",
-        color: "text-blue-600",
-        bgColor: "bg-blue-100"
+        color: "text-green-800",
+        bgColor: "bg-green-100"
       },
       {
         id: 2,
@@ -146,7 +146,7 @@ export const LogisticsTrendMapSection: React.FC<LogisticsTrendMapSectionProps> =
         return 'bg-yellow-500 text-white';
       case 'medium':
       case 'medio':
-        return 'bg-blue-500 text-white';
+        return 'bg-green-700 text-white';
       default:
         return 'bg-gray-500 text-white';
     }

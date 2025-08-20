@@ -43,7 +43,7 @@ const TawkTo: React.FC = () => {
 
         // Set visitor information if available
         window.Tawk_API.setAttributes({
-          name: 'FreightEase Visitor',
+          name: 'CarryGO Visitor',
           email: '',
         }, (error: any) => {
           if (error) {
@@ -51,7 +51,7 @@ const TawkTo: React.FC = () => {
           }
         });
 
-        // Optional: Add custom styling to match FreightEase theme
+        // Optional: Add custom styling to match CarryGO theme
         window.Tawk_API.onLoad = () => {
           // You can add custom CSS here if needed
         };

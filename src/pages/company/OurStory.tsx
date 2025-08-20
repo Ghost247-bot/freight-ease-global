@@ -23,13 +23,13 @@ const OurStory = () => {
     en: {
       title: "Our Story",
       subtitle: "From startup to global logistics leader",
-      description: "Founded in 2010 with a vision to simplify global trade, FreightEase has grown from a small team in Singapore to a worldwide logistics powerhouse serving thousands of customers across 130+ countries.",
+      description: "Founded in 2010 with a vision to simplify global trade, CarryGO has grown from a small team in Singapore to a worldwide logistics powerhouse serving thousands of customers across 130+ countries.",
       
       timeline: [
         {
           year: "2010",
           title: "The Beginning",
-          description: "FreightEase founded in Singapore by three logistics professionals with a vision to digitize global trade.",
+          description: "CarryGO founded in Singapore by three logistics professionals with a vision to digitize global trade.",
           achievement: "First 10 customers"
         },
         {
@@ -200,7 +200,7 @@ const OurStory = () => {
           <div className="container mx-auto px-4">
             <div className="text-center mb-16">
               <h2 className="text-4xl font-bold text-ocean mb-4">Meet Our Founders</h2>
-              <p className="text-xl text-neutral">The visionaries who started FreightEase</p>
+              <p className="text-xl text-neutral">The visionaries who started CarryGO</p>
             </div>
             
             <div className="grid lg:grid-cols-3 gap-8">

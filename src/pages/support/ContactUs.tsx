@@ -25,7 +25,7 @@ const ContactUs = () => {
 
   const content = {
     en: {
-      title: "Contact FreightEase",
+      title: "Contact CarryGO",
       subtitle: "Get in touch with our logistics experts",
       description: "Our team of experienced logistics professionals is ready to help you find the best shipping solutions for your business needs.",
       
@@ -55,9 +55,9 @@ const ContactUs = () => {
           title: "Email Us",
           description: "Send us detailed inquiries",
           details: [
-            { label: "General Information", value: "info@freightease.com", available: "Response within 4 hours" },
-            { label: "Sales Inquiries", value: "sales@freightease.com", available: "Response within 2 hours" },
-            { label: "Customer Support", value: "support@freightease.com", available: "Response within 1 hour" }
+            { label: "General Information", value: "info@CarryGO.com", available: "Response within 4 hours" },
+            { label: "Sales Inquiries", value: "sales@CarryGO.com", available: "Response within 2 hours" },
+            { label: "Customer Support", value: "support@CarryGO.com", available: "Response within 1 hour" }
           ]
         }
       ],
@@ -68,28 +68,28 @@ const ContactUs = () => {
           type: "Global Headquarters",
           address: "123 Marina Bay Street, Singapore 018936",
           phone: "+65 6123 4567",
-          email: "singapore@freightease.com"
+          email: "singapore@CarryGO.com"
         },
         {
           city: "Amsterdam",
           type: "European Headquarters", 
           address: "456 Zuidplein, 1077 XV Amsterdam, Netherlands",
           phone: "+31 20 123 4567",
-          email: "amsterdam@freightease.com"
+          email: "amsterdam@CarryGO.com"
         },
         {
           city: "Los Angeles",
           type: "Americas Hub",
           address: "789 Harbor Blvd, Los Angeles, CA 90731, USA",
           phone: "+1 (310) 123-4567",
-          email: "losangeles@freightease.com"
+          email: "losangeles@CarryGO.com"
         },
         {
           city: "Dubai",
           type: "Middle East & Africa Hub",
           address: "321 Sheikh Zayed Road, Dubai, UAE",
           phone: "+971 4 123 4567",
-          email: "dubai@freightease.com"
+          email: "dubai@CarryGO.com"
         }
       ],
       

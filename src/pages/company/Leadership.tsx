@@ -22,49 +22,49 @@ const LeadershipContent = () => {
   const content = {
     en: {
       title: "Leadership Team",
-      subtitle: "Meet the visionaries driving FreightEase forward",
-      description: "Our leadership team brings together decades of experience in logistics, technology, and global business. United by a common vision to transform global trade, they guide FreightEase's mission worldwide.",
+      subtitle: "Meet the visionaries driving CarryGO forward",
+      description: "Our leadership team brings together decades of experience in logistics, technology, and global business. United by a common vision to transform global trade, they guide CarryGO's mission worldwide.",
       
       executives: [
         {
           name: "Sarah Lim",
           title: "Chief Executive Officer",
-          bio: "Sarah has over 20 years of experience in global logistics and supply chain management. She previously served as VP of Global Operations at a Fortune 500 shipping company before co-founding FreightEase.",
+          bio: "Sarah has over 20 years of experience in global logistics and supply chain management. She previously served as VP of Global Operations at a Fortune 500 shipping company before co-founding CarryGO.",
           achievements: ["Led $2B+ global operations", "Transformed supply chains for 100+ companies", "Named 'Logistics Leader of the Year' 2023"],
           location: "Singapore",
-          email: "sarah.lim@freightease.com"
+          email: "sarah.lim@CarryGO.com"
         },
         {
           name: "Michael Chen",
           title: "Chief Technology Officer",
-          bio: "Michael is a technology visionary with 15+ years in software development and digital transformation. He leads FreightEase's technology strategy and product development initiatives.",
+          bio: "Michael is a technology visionary with 15+ years in software development and digital transformation. He leads CarryGO's technology strategy and product development initiatives.",
           achievements: ["Built platforms serving 10M+ users", "Led digital transformation at 3 logistics companies", "Holds 12 technology patents"],
           location: "San Francisco",
-          email: "michael.chen@freightease.com"
+          email: "michael.chen@CarryGO.com"
         },
         {
           name: "David Rodriguez",
           title: "Chief Operating Officer",
-          bio: "David brings extensive operational expertise from managing complex global supply chains. He oversees FreightEase's day-to-day operations and ensures service excellence.",
+          bio: "David brings extensive operational expertise from managing complex global supply chains. He oversees CarryGO's day-to-day operations and ensures service excellence.",
           achievements: ["Managed operations across 50+ countries", "Reduced operational costs by 30%", "Implemented ISO standards globally"],
           location: "Amsterdam",
-          email: "david.rodriguez@freightease.com"
+          email: "david.rodriguez@CarryGO.com"
         },
         {
           name: "Emily Watson",
           title: "Chief Financial Officer", 
-          bio: "Emily has 18 years of experience in finance and investment banking. She manages FreightEase's financial strategy and investor relations.",
+          bio: "Emily has 18 years of experience in finance and investment banking. She manages CarryGO's financial strategy and investor relations.",
           achievements: ["Closed $200M+ in funding rounds", "Former Goldman Sachs VP", "CPA and CFA certified"],
           location: "New York",
-          email: "emily.watson@freightease.com"
+          email: "emily.watson@CarryGO.com"
         },
         {
           name: "James Thompson",
           title: "Chief Commercial Officer",
-          bio: "James leads FreightEase's global sales and marketing efforts with 20+ years in B2B sales and business development in the logistics industry.",
+          bio: "James leads CarryGO's global sales and marketing efforts with 20+ years in B2B sales and business development in the logistics industry.",
           achievements: ["Generated $500M+ in revenue", "Expanded to 100+ new markets", "Built teams of 200+ professionals"],
           location: "London",
-          email: "james.thompson@freightease.com"
+          email: "james.thompson@CarryGO.com"
         },
         {
           name: "Dr. Aisha Patel",
@@ -72,7 +72,7 @@ const LeadershipContent = () => {
           bio: "Dr. Patel oversees human resources, talent acquisition, and organizational development. She holds a PhD in Organizational Psychology.",
           achievements: ["Built teams across 40+ countries", "98% employee satisfaction rate", "Diversity & inclusion pioneer"],
           location: "Dubai",
-          email: "aisha.patel@freightease.com"
+          email: "aisha.patel@CarryGO.com"
         }
       ],
       
@@ -107,7 +107,7 @@ const LeadershipContent = () => {
           <div className="container mx-auto px-4">
             <div className="text-center mb-16">
               <h2 className="text-4xl font-bold text-ocean mb-4">Executive Team</h2>
-              <p className="text-xl text-neutral">Leading FreightEase's global operations</p>
+              <p className="text-xl text-neutral">Leading CarryGO's global operations</p>
             </div>
             
             <div className="grid lg:grid-cols-2 gap-8">

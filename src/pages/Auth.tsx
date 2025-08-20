@@ -61,7 +61,7 @@ export default function Auth() {
       <Card className="w-full max-w-md mx-auto">
         <CardHeader className="text-center pb-4">
           <CardTitle className="text-xl sm:text-2xl font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
-            FreightEase
+            CarryGO
           </CardTitle>
           <CardDescription className="text-sm">
             Access your logistics management platform

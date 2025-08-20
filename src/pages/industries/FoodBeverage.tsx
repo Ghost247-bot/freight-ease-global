@@ -132,7 +132,7 @@ const FoodBeverageContent = () => {
             <div className="grid md:grid-cols-4 gap-6">
               <Card className="text-center">
                 <CardContent className="p-6">
-                  <Thermometer className="w-12 h-12 text-blue-500 mx-auto mb-4" />
+                  <Thermometer className="w-12 h-12 text-green-700 mx-auto mb-4" />
                   <h3 className="font-bold mb-2">Frozen</h3>
                   <p className="text-2xl font-bold text-primary mb-2">-25°C to -18°C</p>
                   <p className="text-sm text-muted-foreground">Frozen foods, ice cream, seafood</p>

@@ -81,7 +81,7 @@ const About = () => {
     },
     {
       title: "Leadership Team",
-      description: "Meet the experienced professionals leading FreightEase",
+      description: "Meet the experienced professionals leading CarryGO",
       route: "/company/leadership",
       icon: Users
     },
@@ -102,7 +102,7 @@ const About = () => {
         <section className="py-16 bg-gradient-to-br from-ocean/5 via-primary/5 to-secondary/5">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto text-center">
-              <Badge className="bg-ocean text-white mb-4">About FreightEase</Badge>
+              <Badge className="bg-ocean text-white mb-4">About CarryGO</Badge>
               <h1 className="text-4xl lg:text-5xl font-bold text-ocean mb-6">
                 Connecting Global Commerce
               </h1>
@@ -251,7 +251,7 @@ const About = () => {
           <div className="container mx-auto px-4 text-center">
             <h2 className="text-3xl font-bold mb-4">Ready to Partner with Us?</h2>
             <p className="text-xl opacity-90 mb-8 max-w-2xl mx-auto">
-              Join thousands of companies who trust FreightEase with their global logistics needs. 
+              Join thousands of companies who trust CarryGO with their global logistics needs. 
               Let's discuss how we can help your business grow.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">

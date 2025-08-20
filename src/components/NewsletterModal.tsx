@@ -78,7 +78,7 @@ export const NewsletterModal: React.FC<NewsletterModalProps> = ({
       
       toast({
         title: "Successfully Subscribed!",
-        description: "Welcome to FreightEase insights. Check your email to confirm your subscription.",
+        description: "Welcome to CarryGO insights. Check your email to confirm your subscription.",
       });
       
       setIsOpen(false);

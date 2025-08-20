@@ -22,7 +22,7 @@ const CareersContent = () => {
 
   const content = {
     en: {
-      title: "Careers at FreightEase",
+      title: "Careers at CarryGO",
       subtitle: "Join our mission to transform global logistics",
       description: "Be part of a dynamic team that's revolutionizing how the world moves goods. We offer exciting opportunities, competitive benefits, and the chance to make a real impact on global trade.",
       
@@ -183,7 +183,7 @@ const CareersContent = () => {
         <section className="py-20 bg-gray-50">
           <div className="container mx-auto px-4">
             <div className="text-center mb-16">
-              <h2 className="text-4xl font-bold text-ocean mb-4">Why Work at FreightEase?</h2>
+              <h2 className="text-4xl font-bold text-ocean mb-4">Why Work at CarryGO?</h2>
               <p className="text-xl text-neutral">Benefits and culture that support your success</p>
             </div>
             

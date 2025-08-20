@@ -133,7 +133,7 @@ const AutomotiveContent = () => {
                 ))}
               </div>
               
-              <div className="bg-blue-50 rounded-2xl p-8 text-center">
+              <div className="bg-green-50 rounded-2xl p-8 text-center">
                 <Car className="w-12 h-12 text-ocean mx-auto mb-4" />
                 <h3 className="text-2xl font-bold text-ocean mb-4">Automotive Industry Expertise</h3>
                 <p className="text-neutral mb-6">

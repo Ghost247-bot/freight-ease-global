@@ -173,7 +173,7 @@ export function AdminShipmentOverview() {
       case 'created': return 'bg-gray-100 text-gray-800 border-gray-200';
       case 'pending': return 'bg-orange-100 text-orange-800 border-orange-200';
       case 'processing': return 'bg-yellow-100 text-yellow-800 border-yellow-200';
-      case 'in_transit': return 'bg-blue-100 text-blue-800 border-blue-200';
+              case 'in_transit': return 'bg-green-100 text-green-800 border-green-200';
       case 'delivered': return 'bg-green-100 text-green-800 border-green-200';
       case 'cancelled': return 'bg-red-100 text-red-800 border-red-200';
       default: return 'bg-gray-100 text-gray-800 border-gray-200';
@@ -182,7 +182,7 @@ export function AdminShipmentOverview() {
 
   const getServiceIcon = (serviceType: string) => {
     switch (serviceType) {
-      case 'ocean_freight': return <Ship className="h-4 w-4 text-blue-600" />;
+              case 'ocean_freight': return <Ship className="h-4 w-4 text-green-800" />;
       case 'air_cargo': return <Plane className="h-4 w-4 text-sky-600" />;
       case 'ground_transport': return <Truck className="h-4 w-4 text-green-600" />;
       default: return <Package className="h-4 w-4 text-gray-600" />;

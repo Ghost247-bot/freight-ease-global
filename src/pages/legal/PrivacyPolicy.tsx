@@ -93,9 +93,9 @@ const PrivacyPolicyContent = () => {
         title: "Contact Us About Privacy",
         description: "If you have questions about this Privacy Policy or our data practices, please contact us:",
         methods: [
-          { label: "Email", value: "privacy@freightease.com" },
+          { label: "Email", value: "privacy@CarryGO.com" },
           { label: "Phone", value: "+1 (800) 123-4567" },
-          { label: "Mail", value: "FreightEase Privacy Office, 123 Marina Bay Street, Singapore 018936" }
+          { label: "Mail", value: "CarryGO Privacy Office, 123 Marina Bay Street, Singapore 018936" }
         ]
       },
       
@@ -175,7 +175,7 @@ const PrivacyPolicyContent = () => {
                         </div>
                         <Badge 
                           className={`${
-                            standard.status === 'Compliant' ? 'bg-green-100 text-green-800' : 'bg-blue-100 text-blue-800'
+                            standard.status === 'Compliant' ? 'bg-green-100 text-green-800' : 'bg-green-100 text-green-800'
                           }`}
                         >
                           {standard.status}

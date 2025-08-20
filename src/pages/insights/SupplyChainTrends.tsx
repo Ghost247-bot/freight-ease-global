@@ -32,7 +32,7 @@ const SupplyChainTrendsContent = () => {
       growth: "+47%",
       period: "2024",
       icon: Shield,
-      color: "text-blue-500"
+              color: "text-green-700"
     },
     {
       title: "Sustainable Logistics",
@@ -360,7 +360,7 @@ const SupplyChainTrendsContent = () => {
             <div className="grid md:grid-cols-3 gap-8">
               <Card className="text-center">
                 <CardContent className="p-6">
-                  <Activity className="w-12 h-12 text-blue-500 mx-auto mb-4" />
+                  <Activity className="w-12 h-12 text-green-700 mx-auto mb-4" />
                   <h3 className="font-bold text-lg mb-2">Operational Efficiency</h3>
                   <p className="text-sm text-muted-foreground mb-4">
                     Automation and AI expected to improve efficiency by 40-60% by 2027

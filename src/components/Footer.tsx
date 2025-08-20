@@ -87,7 +87,7 @@ export const Footer: React.FC = () => {
                     <div className="w-12 h-12 bg-ocean rounded-xl flex items-center justify-center">
                       <Ship className="w-7 h-7 text-white" />
                     </div>
-                    <span className="text-3xl font-bold text-gray-900">FreightEase</span>
+                    <span className="text-3xl font-bold text-gray-900">CarryGO</span>
                   </div>
                   <p className="text-gray-600 max-w-sm leading-relaxed">
                     {t('footer.companyDescription')}

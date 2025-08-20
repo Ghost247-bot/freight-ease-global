@@ -32,7 +32,7 @@ const Insights = () => {
       route: "/insights/market-analysis",
       features: ["Global freight volume", "Rate forecasting", "Capacity analysis", "Regional insights"],
       badge: "Live Data",
-      color: "text-blue-500"
+              color: "text-green-700"
     },
     {
       title: "Industry Reports",

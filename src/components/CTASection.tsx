@@ -22,7 +22,7 @@ interface CTASectionProps {
 const content = {
   en: {
     title: "Ready to Transform Your Logistics?",
-    subtitle: "Join thousands of companies already using FreightEase to streamline their global supply chain operations.",
+    subtitle: "Join thousands of companies already using CarryGO to streamline their global supply chain operations.",
     description: "Get started today with a personalized consultation and see how we can optimize your logistics operations.",
     
     primaryCTA: {
@@ -33,7 +33,7 @@ const content = {
     },
     
     secondaryCTA: {
-      title: "See FreightEase in Action",
+      title: "See CarryGO in Action",
       description: "Watch a live demo of our platform",
       button: "Watch Demo",
       features: ["15-minute product tour", "Real-time tracking demo", "Q&A with experts"]
@@ -71,7 +71,7 @@ const content = {
   },
   es: {
     title: "¿Listo para Transformar su Logística?",
-    subtitle: "Únase a miles de empresas que ya usan FreightEase para optimizar sus operaciones de cadena de suministro global.",
+    subtitle: "Únase a miles de empresas que ya usan CarryGO para optimizar sus operaciones de cadena de suministro global.",
     description: "Comience hoy con una consulta personalizada y vea cómo podemos optimizar sus operaciones logísticas.",
     
     primaryCTA: {
@@ -82,7 +82,7 @@ const content = {
     },
     
     secondaryCTA: {
-      title: "Vea FreightEase en Acción",
+      title: "Vea CarryGO en Acción",
       description: "Vea una demostración en vivo de nuestra plataforma",
       button: "Ver Demostración",
       features: ["Tour del producto de 15 minutos", "Demo de seguimiento en tiempo real", "P&R con expertos"]
@@ -141,7 +141,7 @@ export const CTASection: React.FC<CTASectionProps> = ({ language }) => {
       case 'Schedule Meeting':
       case 'Programar Reunión':
         // Open calendar booking - for now open Calendly example
-        window.open('https://calendly.com/freightease-demo', '_blank');
+        window.open('https://calendly.com/CarryGO-demo', '_blank');
         break;
     }
   };

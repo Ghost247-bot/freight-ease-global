@@ -151,7 +151,7 @@ export default function UserDashboard() {
           <Card className="hover:shadow-md transition-shadow">
             <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
               <CardTitle className="text-xs sm:text-sm font-medium">Total Shipments</CardTitle>
-              <Package className="h-3 w-3 sm:h-4 sm:w-4 text-blue-600" />
+              <Package className="h-3 w-3 sm:h-4 sm:w-4 text-green-800" />
             </CardHeader>
             <CardContent className="pb-2">
               <div className="text-lg sm:text-2xl font-bold">{stats.total}</div>

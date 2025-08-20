@@ -32,7 +32,7 @@ const Industries = () => {
       specialties: ["Just-in-time delivery", "Parts logistics", "Assembly line support", "Global supplier network"],
       route: "/industries/automotive",
       badge: "JIT Specialist",
-      color: "text-blue-500"
+              color: "text-green-700"
     },
     {
       icon: Cpu,

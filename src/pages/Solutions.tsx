@@ -33,7 +33,7 @@ const Solutions = () => {
       features: ["Online booking system", "Real-time tracking", "Document management", "Analytics dashboard"],
       route: "/solutions/platform",
       badge: "Most Popular",
-      color: "text-blue-500"
+              color: "text-green-700"
     },
     {
       icon: Code,

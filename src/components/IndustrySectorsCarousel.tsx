@@ -21,21 +21,21 @@ const content = {
             {/* Desk */}
             <div className="absolute bottom-8 w-16 h-8 bg-amber-700 rounded-sm shadow-md"></div>
             {/* Chair */}
-            <div className="absolute bottom-8 right-6 w-8 h-12 bg-blue-600 rounded-t-full shadow-md"></div>
+            <div className="absolute bottom-8 right-6 w-8 h-12 bg-green-800 rounded-t-full shadow-md"></div>
             {/* Documents */}
-            <div className="absolute top-12 left-8 w-4 h-5 bg-blue-200 rounded-sm shadow-sm transform rotate-12"></div>
+            <div className="absolute top-12 left-8 w-4 h-5 bg-green-200 rounded-sm shadow-sm transform rotate-12"></div>
             <div className="absolute top-16 left-10 w-4 h-5 bg-white rounded-sm shadow-sm transform -rotate-6"></div>
             {/* House icon */}
-            <div className="absolute top-8 right-8 w-6 h-6 bg-blue-500 transform rotate-45 shadow-lg"></div>
-            <div className="absolute top-6 right-8 w-6 h-4 bg-blue-700 rounded-t-full"></div>
+            <div className="absolute top-8 right-8 w-6 h-6 bg-green-700 transform rotate-45 shadow-lg"></div>
+            <div className="absolute top-6 right-8 w-6 h-4 bg-green-900 rounded-t-full"></div>
           </div>
         )
       },
       {
         id: 'retail',
         name: 'Retail',
-        color: 'bg-gradient-to-br from-blue-100 to-blue-200',
-        iconColor: 'text-blue-600',
+        color: 'bg-gradient-to-br from-green-100 to-green-200',
+        iconColor: 'text-green-800',
         illustration: (
           <div className="relative w-full h-full flex items-center justify-center">
             {/* Bottles/containers */}
@@ -58,8 +58,8 @@ const content = {
         illustration: (
           <div className="relative w-full h-full flex items-center justify-center">
             {/* Computer/laptop */}
-            <div className="absolute bottom-8 w-12 h-8 bg-blue-500 rounded-lg shadow-md"></div>
-            <div className="absolute bottom-12 w-10 h-6 bg-blue-600 rounded-t-lg shadow-md"></div>
+            <div className="absolute bottom-8 w-12 h-8 bg-green-700 rounded-lg shadow-md"></div>
+            <div className="absolute bottom-12 w-10 h-6 bg-green-800 rounded-t-lg shadow-md"></div>
             
             {/* Books/documents */}
             <div className="absolute bottom-8 right-6 w-6 h-8 bg-amber-600 rounded-sm shadow-md"></div>
@@ -110,7 +110,7 @@ const content = {
             
             {/* Small packages */}
             <div className="absolute top-8 left-8 w-4 h-3 bg-red-400 rounded shadow-sm"></div>
-            <div className="absolute top-12 right-8 w-3 h-4 bg-blue-400 rounded shadow-sm"></div>
+            <div className="absolute top-12 right-8 w-3 h-4 bg-green-600 rounded shadow-sm"></div>
             <div className="absolute top-6 center w-5 h-3 bg-purple-400 rounded shadow-sm"></div>
             
             {/* Dots */}
@@ -132,7 +132,7 @@ const content = {
             <div className="absolute bottom-8 left-2 w-4 h-4 bg-gray-800 rounded-full shadow-md"></div>
             <div className="absolute bottom-8 right-2 w-4 h-4 bg-gray-800 rounded-full shadow-md"></div>
             {/* Windows */}
-            <div className="absolute bottom-14 left-4 w-8 h-4 bg-blue-300 rounded-t-lg shadow-sm"></div>
+            <div className="absolute bottom-14 left-4 w-8 h-4 bg-green-400 rounded-t-lg shadow-sm"></div>
             {/* Tools */}
             <div className="absolute top-8 left-8 w-3 h-8 bg-gray-600 rounded shadow-sm"></div>
             <div className="absolute top-6 right-8 w-4 h-4 bg-orange-400 rounded-full shadow-sm"></div>
@@ -151,10 +151,10 @@ const content = {
             <div className="absolute bottom-12 w-12 h-6 bg-gray-800 rounded-t shadow-md"></div>
             {/* Circuit elements */}
             <div className="absolute top-8 left-8 w-3 h-3 bg-green-400 rounded-full shadow-sm"></div>
-            <div className="absolute top-6 right-8 w-4 h-4 bg-blue-500 rounded shadow-sm"></div>
+            <div className="absolute top-6 right-8 w-4 h-4 bg-green-700 rounded shadow-sm"></div>
             {/* Connecting lines */}
             <div className="absolute top-10 center w-8 h-0.5 bg-green-500"></div>
-            <div className="absolute top-14 left-10 w-0.5 h-4 bg-blue-500"></div>
+            <div className="absolute top-14 left-10 w-0.5 h-4 bg-green-700"></div>
           </div>
         )
       },
@@ -169,7 +169,7 @@ const content = {
             <div className="absolute center w-2 h-12 bg-red-500 rounded shadow-md"></div>
             <div className="absolute center w-12 h-2 bg-red-500 rounded shadow-md"></div>
             {/* Pills */}
-            <div className="absolute top-8 left-8 w-3 h-6 bg-blue-400 rounded-full shadow-sm"></div>
+            <div className="absolute top-8 left-8 w-3 h-6 bg-green-600 rounded-full shadow-sm"></div>
             <div className="absolute bottom-6 right-8 w-4 h-4 bg-green-400 rounded-full shadow-sm"></div>
             {/* Medical bag */}
             <div className="absolute bottom-6 left-6 w-8 h-6 bg-white rounded shadow-md border-2 border-red-500"></div>
@@ -187,8 +187,8 @@ const content = {
             <div className="absolute bottom-8 left-6 w-6 h-10 bg-gray-700 rounded shadow-md"></div>
             <div className="absolute bottom-8 right-6 w-6 h-10 bg-gray-800 rounded shadow-md"></div>
             {/* Solar panel */}
-            <div className="absolute top-8 center w-12 h-8 bg-blue-600 rounded shadow-md"></div>
-            <div className="absolute top-10 center w-10 h-4 bg-blue-800 rounded shadow-sm"></div>
+            <div className="absolute top-8 center w-12 h-8 bg-green-800 rounded shadow-md"></div>
+            <div className="absolute top-10 center w-10 h-4 bg-green-900 rounded shadow-sm"></div>
             {/* Lightning bolt */}
             <div className="absolute top-12 right-8 w-2 h-6 bg-yellow-400 transform rotate-12 shadow-sm"></div>
           </div>
@@ -206,7 +206,7 @@ const content = {
             <div className="absolute bottom-10 w-10 h-4 bg-purple-500 rounded shadow-md"></div>
             {/* Thread spools */}
             <div className="absolute top-8 left-8 w-3 h-6 bg-pink-400 rounded shadow-md"></div>
-            <div className="absolute top-6 right-8 w-3 h-6 bg-blue-400 rounded shadow-md"></div>
+            <div className="absolute top-6 right-8 w-3 h-6 bg-green-600 rounded shadow-md"></div>
             {/* Needle */}
             <div className="absolute top-12 center w-0.5 h-6 bg-gray-600 rounded shadow-sm"></div>
             {/* Pattern dots */}
@@ -270,21 +270,21 @@ const content = {
             {/* Desk */}
             <div className="absolute bottom-8 w-16 h-8 bg-amber-700 rounded-sm shadow-md"></div>
             {/* Chair */}
-            <div className="absolute bottom-8 right-6 w-8 h-12 bg-blue-600 rounded-t-full shadow-md"></div>
+            <div className="absolute bottom-8 right-6 w-8 h-12 bg-green-800 rounded-t-full shadow-md"></div>
             {/* Documents */}
-            <div className="absolute top-12 left-8 w-4 h-5 bg-blue-200 rounded-sm shadow-sm transform rotate-12"></div>
+            <div className="absolute top-12 left-8 w-4 h-5 bg-green-200 rounded-sm shadow-sm transform rotate-12"></div>
             <div className="absolute top-16 left-10 w-4 h-5 bg-white rounded-sm shadow-sm transform -rotate-6"></div>
             {/* House icon */}
-            <div className="absolute top-8 right-8 w-6 h-6 bg-blue-500 transform rotate-45 shadow-lg"></div>
-            <div className="absolute top-6 right-8 w-6 h-4 bg-blue-700 rounded-t-full"></div>
+            <div className="absolute top-8 right-8 w-6 h-6 bg-green-700 transform rotate-45 shadow-lg"></div>
+            <div className="absolute top-6 right-8 w-6 h-4 bg-green-900 rounded-t-full"></div>
           </div>
         )
       },
       {
         id: 'retail',
         name: 'Comercio minorista',
-        color: 'bg-gradient-to-br from-blue-100 to-blue-200',
-        iconColor: 'text-blue-600',
+        color: 'bg-gradient-to-br from-green-100 to-green-200',
+        iconColor: 'text-green-800',
         illustration: (
           <div className="relative w-full h-full flex items-center justify-center">
             {/* Bottles/containers */}
@@ -307,8 +307,8 @@ const content = {
         illustration: (
           <div className="relative w-full h-full flex items-center justify-center">
             {/* Computer/laptop */}
-            <div className="absolute bottom-8 w-12 h-8 bg-blue-500 rounded-lg shadow-md"></div>
-            <div className="absolute bottom-12 w-10 h-6 bg-blue-600 rounded-t-lg shadow-md"></div>
+            <div className="absolute bottom-8 w-12 h-8 bg-green-700 rounded-lg shadow-md"></div>
+            <div className="absolute bottom-12 w-10 h-6 bg-green-800 rounded-t-lg shadow-md"></div>
             
             {/* Books/documents */}
             <div className="absolute bottom-8 right-6 w-6 h-8 bg-amber-600 rounded-sm shadow-md"></div>
@@ -359,7 +359,7 @@ const content = {
             
             {/* Small packages */}
             <div className="absolute top-8 left-8 w-4 h-3 bg-red-400 rounded shadow-sm"></div>
-            <div className="absolute top-12 right-8 w-3 h-4 bg-blue-400 rounded shadow-sm"></div>
+            <div className="absolute top-12 right-8 w-3 h-4 bg-green-600 rounded shadow-sm"></div>
             <div className="absolute top-6 center w-5 h-3 bg-purple-400 rounded shadow-sm"></div>
             
             {/* Dots */}
@@ -381,7 +381,7 @@ const content = {
             <div className="absolute bottom-8 left-2 w-4 h-4 bg-gray-800 rounded-full shadow-md"></div>
             <div className="absolute bottom-8 right-2 w-4 h-4 bg-gray-800 rounded-full shadow-md"></div>
             {/* Windows */}
-            <div className="absolute bottom-14 left-4 w-8 h-4 bg-blue-300 rounded-t-lg shadow-sm"></div>
+            <div className="absolute bottom-14 left-4 w-8 h-4 bg-green-400 rounded-t-lg shadow-sm"></div>
             {/* Tools */}
             <div className="absolute top-8 left-8 w-3 h-8 bg-gray-600 rounded shadow-sm"></div>
             <div className="absolute top-6 right-8 w-4 h-4 bg-orange-400 rounded-full shadow-sm"></div>
@@ -400,10 +400,10 @@ const content = {
             <div className="absolute bottom-12 w-12 h-6 bg-gray-800 rounded-t shadow-md"></div>
             {/* Circuit elements */}
             <div className="absolute top-8 left-8 w-3 h-3 bg-green-400 rounded-full shadow-sm"></div>
-            <div className="absolute top-6 right-8 w-4 h-4 bg-blue-500 rounded shadow-sm"></div>
+            <div className="absolute top-6 right-8 w-4 h-4 bg-green-700 rounded shadow-sm"></div>
             {/* Connecting lines */}
             <div className="absolute top-10 center w-8 h-0.5 bg-green-500"></div>
-            <div className="absolute top-14 left-10 w-0.5 h-4 bg-blue-500"></div>
+            <div className="absolute top-14 left-10 w-0.5 h-4 bg-green-700"></div>
           </div>
         )
       },
@@ -418,7 +418,7 @@ const content = {
             <div className="absolute center w-2 h-12 bg-red-500 rounded shadow-md"></div>
             <div className="absolute center w-12 h-2 bg-red-500 rounded shadow-md"></div>
             {/* Pills */}
-            <div className="absolute top-8 left-8 w-3 h-6 bg-blue-400 rounded-full shadow-sm"></div>
+            <div className="absolute top-8 left-8 w-3 h-6 bg-green-600 rounded-full shadow-sm"></div>
             <div className="absolute bottom-6 right-8 w-4 h-4 bg-green-400 rounded-full shadow-sm"></div>
             {/* Medical bag */}
             <div className="absolute bottom-6 left-6 w-8 h-6 bg-white rounded shadow-md border-2 border-red-500"></div>
@@ -436,8 +436,8 @@ const content = {
             <div className="absolute bottom-8 left-6 w-6 h-10 bg-gray-700 rounded shadow-md"></div>
             <div className="absolute bottom-8 right-6 w-6 h-10 bg-gray-800 rounded shadow-md"></div>
             {/* Solar panel */}
-            <div className="absolute top-8 center w-12 h-8 bg-blue-600 rounded shadow-md"></div>
-            <div className="absolute top-10 center w-10 h-4 bg-blue-800 rounded shadow-sm"></div>
+            <div className="absolute top-8 center w-12 h-8 bg-green-800 rounded shadow-md"></div>
+            <div className="absolute top-10 center w-10 h-4 bg-green-900 rounded shadow-sm"></div>
             {/* Lightning bolt */}
             <div className="absolute top-12 right-8 w-2 h-6 bg-yellow-400 transform rotate-12 shadow-sm"></div>
           </div>
@@ -455,7 +455,7 @@ const content = {
             <div className="absolute bottom-10 w-10 h-4 bg-purple-500 rounded shadow-md"></div>
             {/* Thread spools */}
             <div className="absolute top-8 left-8 w-3 h-6 bg-pink-400 rounded shadow-md"></div>
-            <div className="absolute top-6 right-8 w-3 h-6 bg-blue-400 rounded shadow-md"></div>
+            <div className="absolute top-6 right-8 w-3 h-6 bg-green-600 rounded shadow-md"></div>
             {/* Needle */}
             <div className="absolute top-12 center w-0.5 h-6 bg-gray-600 rounded shadow-sm"></div>
             {/* Pattern dots */}
