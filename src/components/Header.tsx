@@ -77,19 +77,19 @@ export function Header({ currentLanguage, onLanguageChange }: HeaderProps) {
   return (
     <header className="bg-white/90 backdrop-blur-md shadow-sm border-b sticky top-0 z-50">
       <div className="max-w-7xl mx-auto px-3 sm:px-4 lg:px-8">
-        <div className="flex items-center justify-between h-16 sm:h-20">
+        <div className="flex items-center justify-between h-14 sm:h-16 md:h-20">
           {/* Logo and Brand */}
-          <Link to="/" className="flex items-center gap-2 sm:gap-3 hover:opacity-80 transition-opacity">
+          <Link to="/" className="flex items-center gap-2 sm:gap-3 hover:opacity-80 transition-opacity touch-target">
             <div className="p-1.5 sm:p-2 bg-primary/10 rounded-xl">
-              <Package className="h-6 w-6 sm:h-8 sm:w-8 text-primary" />
+              <Package className="h-5 w-5 sm:h-6 sm:w-6 md:h-8 md:w-8 text-primary" />
             </div>
-            <div className="hidden sm:block">
-              <h1 className="text-xl sm:text-2xl font-bold bg-gradient-to-r from-primary to-primary/70 bg-clip-text text-transparent">
+            <div className="hidden xs:block">
+              <h1 className="text-lg sm:text-xl md:text-2xl font-bold bg-gradient-to-r from-primary to-primary/70 bg-clip-text text-transparent">
                 FreightEase
               </h1>
-              <p className="text-xs text-muted-foreground hidden lg:block">Global Logistics Solutions</p>
+              <p className="text-xs text-muted-foreground hidden md:block">Global Logistics Solutions</p>
             </div>
-            <h1 className="text-lg font-bold bg-gradient-to-r from-primary to-primary/70 bg-clip-text text-transparent sm:hidden">
+            <h1 className="text-base font-bold bg-gradient-to-r from-primary to-primary/70 bg-clip-text text-transparent xs:hidden">
               FreightEase
             </h1>
           </Link>
@@ -123,13 +123,13 @@ export function Header({ currentLanguage, onLanguageChange }: HeaderProps) {
           </nav>
 
           {/* Right Side Actions */}
-          <div className="flex items-center gap-2 sm:gap-4">
+          <div className="flex items-center gap-1 sm:gap-2 md:gap-4">
             {/* Language Selector */}
             <div className="relative">
               <select
                 value={currentLanguage}
                 onChange={(e) => onLanguageChange(e.target.value)}
-                className="relative z-[60] px-2 sm:px-3 py-1.5 sm:py-2 border border-input bg-white rounded-md text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-primary/20 shadow-sm hover:shadow-md transition-shadow cursor-pointer"
+                className="relative z-[60] px-2 sm:px-3 py-1.5 sm:py-2 border border-input bg-white rounded-md text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-primary/20 shadow-sm hover:shadow-md transition-shadow cursor-pointer touch-target"
                 style={{ 
                   backgroundColor: 'white',
                   position: 'relative',
@@ -173,11 +173,11 @@ export function Header({ currentLanguage, onLanguageChange }: HeaderProps) {
             {/* Mobile Menu */}
             <Sheet open={isMenuOpen} onOpenChange={setIsMenuOpen}>
               <SheetTrigger asChild>
-                <Button variant="ghost" size="sm" className="lg:hidden p-2">
+                <Button variant="ghost" size="sm" className="lg:hidden p-2 touch-target">
                   <Menu className="h-5 w-5" />
                 </Button>
               </SheetTrigger>
-              <SheetContent side="right" className="w-80">
+              <SheetContent side="right" className="w-80 sm:w-96">
                 <SheetHeader>
                   <SheetTitle className="flex items-center gap-2">
                     <Package className="h-5 w-5 text-primary" />

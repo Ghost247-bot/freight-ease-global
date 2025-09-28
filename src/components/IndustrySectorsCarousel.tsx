@@ -516,7 +516,7 @@ export const IndustrySectorsCarousel: React.FC<IndustrySectorsCarouselProps> = (
   const touchEndX = useRef<number>(0);
   
   const t = content[language as keyof typeof content] || content.en;
-  const itemsPerView = window.innerWidth >= 1024 ? 5 : window.innerWidth >= 768 ? 3 : 1;
+  const itemsPerView = window.innerWidth >= 1024 ? 5 : window.innerWidth >= 768 ? 3 : window.innerWidth >= 640 ? 2 : 1;
   const totalItems = t.industries.length;
 
   // Auto-play functionality
@@ -577,35 +577,35 @@ export const IndustrySectorsCarousel: React.FC<IndustrySectorsCarouselProps> = (
   };
 
   return (
-    <section className="py-20 bg-background">
+    <section className="py-12 sm:py-16 lg:py-20 bg-background">
       <div className="container mx-auto px-4">
         {/* Header */}
-        <div className="max-w-4xl mb-6">
-          <h2 className="text-lg md:text-xl font-bold text-foreground mb-2">
+        <div className="max-w-4xl mb-6 sm:mb-8">
+          <h2 className="text-lg sm:text-xl lg:text-2xl font-bold text-foreground mb-2">
             {t.title}
           </h2>
-          <p className="text-sm text-muted-foreground leading-relaxed">
+          <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
             {t.description}
           </p>
         </div>
 
         {/* Auto-play Controls */}
-        <div className="flex justify-center mb-8">
+        <div className="flex justify-center mb-6 sm:mb-8">
           <Button
             variant="outline"
             size="sm"
             onClick={toggleAutoPlay}
-            className="flex items-center gap-2"
+            className="flex items-center gap-2 touch-target"
           >
             {isAutoPlay && !isPaused ? (
               <>
                 <Pause className="w-4 h-4" />
-                Pause
+                <span className="hidden sm:inline">Pause</span>
               </>
             ) : (
               <>
                 <Play className="w-4 h-4" />
-                Play
+                <span className="hidden sm:inline">Play</span>
               </>
             )}
           </Button>
@@ -619,13 +619,13 @@ export const IndustrySectorsCarousel: React.FC<IndustrySectorsCarouselProps> = (
         >
           <div 
             ref={carouselRef}
-            className="flex gap-6 overflow-hidden"
+            className="flex gap-4 sm:gap-6 overflow-hidden"
             onTouchStart={handleTouchStart}
             onTouchMove={handleTouchMove}
             onTouchEnd={handleTouchEnd}
           >
             <div 
-              className="flex gap-6 transition-transform duration-500 ease-in-out"
+              className="flex gap-4 sm:gap-6 transition-transform duration-500 ease-in-out"
               style={{ 
                 transform: `translateX(-${(currentIndex * 100) / itemsPerView}%)`,
                 width: `${totalItems * (100 / itemsPerView)}%`
@@ -637,18 +637,18 @@ export const IndustrySectorsCarousel: React.FC<IndustrySectorsCarouselProps> = (
                   className="flex-shrink-0"
                   style={{ width: `${100 / totalItems}%` }}
                 >
-                  <div className="text-center group cursor-pointer">
+                  <div className="text-center group cursor-pointer touch-target">
                     {/* Circular Icon Container */}
-                    <div className={`relative w-32 h-32 lg:w-48 lg:h-48 mx-auto mb-6 rounded-full ${industry.color} 
+                    <div className={`relative w-24 h-24 sm:w-32 sm:h-32 lg:w-48 lg:h-48 mx-auto mb-4 sm:mb-6 rounded-full ${industry.color} 
                       shadow-lg group-hover:shadow-xl transition-all duration-300 
                       group-hover:scale-105 overflow-hidden`}>
-                      <div className="absolute inset-4">
+                      <div className="absolute inset-2 sm:inset-4">
                         {industry.illustration}
                       </div>
                     </div>
                     
                     {/* Industry Name */}
-                    <h3 className="text-base lg:text-xl font-semibold text-foreground group-hover:text-primary transition-colors">
+                    <h3 className="text-sm sm:text-base lg:text-xl font-semibold text-foreground group-hover:text-primary transition-colors">
                       {industry.name}
                     </h3>
                   </div>
@@ -661,32 +661,32 @@ export const IndustrySectorsCarousel: React.FC<IndustrySectorsCarouselProps> = (
           <Button
             variant="outline"
             size="icon"
-            className="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-6 
-              bg-background/80 backdrop-blur-sm border-border/50 hover:bg-accent z-10"
+            className="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-4 sm:-translate-x-6 
+              bg-background/80 backdrop-blur-sm border-border/50 hover:bg-accent z-10 touch-target"
             onClick={prevSlide}
           >
-            <ChevronLeft className="w-5 h-5" />
+            <ChevronLeft className="w-4 h-4 sm:w-5 sm:h-5" />
           </Button>
 
           <Button
             variant="outline"
             size="icon"
-            className="absolute right-0 top-1/2 -translate-y-1/2 translate-x-6 
-              bg-background/80 backdrop-blur-sm border-border/50 hover:bg-accent z-10"
+            className="absolute right-0 top-1/2 -translate-y-1/2 translate-x-4 sm:translate-x-6 
+              bg-background/80 backdrop-blur-sm border-border/50 hover:bg-accent z-10 touch-target"
             onClick={nextSlide}
           >
-            <ChevronRight className="w-5 h-5" />
+            <ChevronRight className="w-4 h-4 sm:w-5 sm:h-5" />
           </Button>
         </div>
 
         {/* Carousel Indicators */}
-        <div className="flex justify-center mt-12 gap-2">
+        <div className="flex justify-center mt-8 sm:mt-12 gap-2">
           {Array.from({ length: totalItems }).map((_, index) => (
             <button
               key={index}
-              className={`w-3 h-3 rounded-full transition-all duration-300 ${
+              className={`w-2 h-2 sm:w-3 sm:h-3 rounded-full transition-all duration-300 touch-target ${
                 currentIndex === index
-                  ? 'bg-primary w-8'
+                  ? 'bg-primary w-6 sm:w-8'
                   : 'bg-muted-foreground/30 hover:bg-muted-foreground/50'
               }`}
               onClick={() => goToSlide(index)}
@@ -695,14 +695,14 @@ export const IndustrySectorsCarousel: React.FC<IndustrySectorsCarouselProps> = (
         </div>
 
         {/* Progress Bar */}
-        <div className="mt-8 w-full max-w-md mx-auto">
+        <div className="mt-6 sm:mt-8 w-full max-w-md mx-auto">
           <div className="w-full bg-muted rounded-full h-1">
             <div 
               className="bg-primary h-1 rounded-full transition-all duration-300"
               style={{ width: `${((currentIndex + 1) / totalItems) * 100}%` }}
             />
           </div>
-          <div className="flex justify-between mt-2 text-sm text-muted-foreground">
+          <div className="flex justify-between mt-2 text-xs sm:text-sm text-muted-foreground">
             <span>{currentIndex + 1}</span>
             <span>{totalItems}</span>
           </div>

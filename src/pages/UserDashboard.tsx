@@ -146,12 +146,12 @@ export default function UserDashboard() {
     <div className="min-h-screen bg-gradient-to-br from-background to-muted/30">
       <DashboardHeader />
 
-      <main className="max-w-7xl mx-auto px-3 sm:px-4 lg:px-8 py-4 sm:py-8">
+      <main className="max-w-7xl mx-auto px-3 sm:px-4 lg:px-8 py-4 sm:py-6 lg:py-8">
         {/* User Banners */}
         <UserBanner />
         
         {/* Stats Grid */}
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6 mb-6 sm:mb-8">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-2 sm:gap-3 lg:gap-6 mb-4 sm:mb-6 lg:mb-8">
           <Card className="hover:shadow-md transition-shadow">
             <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
               <CardTitle className="text-xs sm:text-sm font-medium">Total Shipments</CardTitle>
@@ -206,22 +206,22 @@ export default function UserDashboard() {
         </div>
 
         {/* Actions Bar */}
-        <div className="flex flex-col gap-4 mb-6">
-          <div className="flex flex-col sm:flex-row gap-3 sm:gap-4">
+        <div className="flex flex-col gap-3 sm:gap-4 mb-4 sm:mb-6">
+          <div className="flex flex-col sm:flex-row gap-2 sm:gap-3 lg:gap-4">
             <div className="relative flex-1">
               <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 text-muted-foreground h-4 w-4" />
               <Input
                 placeholder="Search shipments..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                className="pl-10 h-10 sm:h-9"
+                className="pl-10 h-10 sm:h-9 touch-target"
               />
             </div>
             <div className="flex gap-2">
               <select
                 value={statusFilter}
                 onChange={(e) => setStatusFilter(e.target.value)}
-                className="flex-1 sm:flex-none px-3 py-2.5 sm:py-2 border border-input bg-background rounded-md text-sm min-w-0"
+                className="flex-1 sm:flex-none px-3 py-2.5 sm:py-2 border border-input bg-background rounded-md text-sm min-w-0 touch-target"
               >
                 <option value="all">All Status</option>
                 <option value="processing">Processing</option>
@@ -229,7 +229,7 @@ export default function UserDashboard() {
                 <option value="delivered">Delivered</option>
                 <option value="cancelled">Cancelled</option>
               </select>
-              <Button variant="outline" onClick={fetchShipments} disabled={loading} size="sm" className="flex-shrink-0">
+              <Button variant="outline" onClick={fetchShipments} disabled={loading} size="sm" className="flex-shrink-0 touch-target">
                 <RefreshCcw className={`h-4 w-4 ${loading ? 'animate-spin' : ''} sm:mr-2`} />
                 <span className="hidden sm:inline">Refresh</span>
               </Button>
@@ -243,11 +243,11 @@ export default function UserDashboard() {
 
         {/* Shipments Grid */}
         {loading ? (
-          <div className="flex items-center justify-center py-12">
-            <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-primary"></div>
+          <div className="flex items-center justify-center py-8 sm:py-12">
+            <div className="animate-spin rounded-full h-8 w-8 sm:h-12 sm:w-12 border-b-2 border-primary"></div>
           </div>
         ) : filteredShipments.length > 0 ? (
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
             {filteredShipments.map((shipment) => (
               <ShipmentCard
                 key={shipment.id}

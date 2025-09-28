@@ -285,15 +285,89 @@ All colors MUST be HSL.
   .hero-animated-group > *:nth-child(4) { animation-delay: 0.18s; }
   .hero-animated-group > *:nth-child(5) { animation-delay: 0.24s; }
 
-  /* Responsive typography */
+  /* Enhanced Responsive Typography */
   .text-hero {
-    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-size: clamp(2rem, 4vw, 4rem);
     line-height: 1.1;
     font-weight: 700;
+    letter-spacing: -0.02em;
   }
 
   .text-subtitle {
-    font-size: clamp(1.125rem, 2vw, 1.5rem);
+    font-size: clamp(1rem, 2vw, 1.5rem);
     line-height: 1.4;
+  }
+
+  .text-responsive-xl {
+    font-size: clamp(1.5rem, 3vw, 2.5rem);
+    line-height: 1.2;
+    font-weight: 600;
+  }
+
+  .text-responsive-lg {
+    font-size: clamp(1.25rem, 2.5vw, 2rem);
+    line-height: 1.3;
+    font-weight: 600;
+  }
+
+  .text-responsive-md {
+    font-size: clamp(1rem, 2vw, 1.5rem);
+    line-height: 1.4;
+    font-weight: 500;
+  }
+
+  .text-responsive-sm {
+    font-size: clamp(0.875rem, 1.5vw, 1.125rem);
+    line-height: 1.5;
+    font-weight: 400;
+  }
+
+  .text-responsive-xs {
+    font-size: clamp(0.75rem, 1.25vw, 1rem);
+    line-height: 1.5;
+    font-weight: 400;
+  }
+
+  /* Enhanced responsive spacing */
+  .space-responsive {
+    padding: clamp(1rem, 4vw, 3rem);
+  }
+
+  .space-responsive-sm {
+    padding: clamp(0.5rem, 2vw, 1.5rem);
+  }
+
+  .space-responsive-lg {
+    padding: clamp(1.5rem, 6vw, 4rem);
+  }
+
+  /* Touch-friendly interactive elements */
+  .touch-target {
+    min-height: 44px;
+    min-width: 44px;
+  }
+
+  /* Enhanced mobile navigation */
+  .mobile-nav {
+    @apply fixed inset-0 z-50 bg-background/95 backdrop-blur-sm;
+  }
+
+  /* Responsive grid utilities */
+  .grid-responsive {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: clamp(1rem, 3vw, 2rem);
+  }
+
+  .grid-responsive-sm {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: clamp(0.75rem, 2vw, 1.5rem);
+  }
+
+  .grid-responsive-lg {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: clamp(1.5rem, 4vw, 3rem);
   }
 }

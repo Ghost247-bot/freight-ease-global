@@ -108,16 +108,16 @@ export const FeaturesSection: React.FC<FeaturesSectionProps> = ({ language }) =>
   const t = content[language as keyof typeof content] || content.en;
 
   return (
-    <section className="py-20 bg-background">
+    <section className="py-12 sm:py-16 lg:py-20 bg-background">
       <div className="container mx-auto px-4">
         {/* Header */}
-        <div className="text-center space-y-4 mb-16">
-          <h2 className="text-4xl lg:text-5xl font-bold text-ocean">{t.title}</h2>
-          <p className="text-xl text-neutral max-w-4xl mx-auto">{t.subtitle}</p>
+        <div className="text-center space-y-3 sm:space-y-4 mb-12 sm:mb-16">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-ocean">{t.title}</h2>
+          <p className="text-lg sm:text-xl text-neutral max-w-4xl mx-auto">{t.subtitle}</p>
         </div>
 
         {/* Features Grid */}
-        <div className="grid lg:grid-cols-2 gap-8 mb-20">
+        <div className="grid lg:grid-cols-2 gap-6 sm:gap-8 mb-16 sm:mb-20">
           {t.features.map((feature, index) => (
             <Card key={index} className="group hover:shadow-elegant transition-all duration-300 border-0 shadow-card overflow-hidden">
               <CardHeader className="space-y-4">
@@ -154,17 +154,17 @@ export const FeaturesSection: React.FC<FeaturesSectionProps> = ({ language }) =>
         </div>
 
         {/* Stats Section */}
-        <div className="bg-gradient-light rounded-3xl p-12">
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="bg-gradient-light rounded-3xl p-6 sm:p-8 lg:p-12">
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
             {t.stats.map((stat, index) => (
-              <div key={index} className="text-center space-y-4">
-                <div className="w-16 h-16 bg-ocean/10 rounded-full flex items-center justify-center mx-auto">
-                  <stat.icon className="w-8 h-8 text-ocean" />
+              <div key={index} className="text-center space-y-3 sm:space-y-4">
+                <div className="w-12 h-12 sm:w-16 sm:h-16 bg-ocean/10 rounded-full flex items-center justify-center mx-auto">
+                  <stat.icon className="w-6 h-6 sm:w-8 sm:h-8 text-ocean" />
                 </div>
-                <div className="space-y-2">
-                  <div className="text-4xl font-bold text-ocean">{stat.value}</div>
-                  <div className="text-lg font-semibold text-navy">{stat.label}</div>
-                  <div className="text-sm text-neutral">{stat.description}</div>
+                <div className="space-y-1 sm:space-y-2">
+                  <div className="text-2xl sm:text-3xl lg:text-4xl font-bold text-ocean">{stat.value}</div>
+                  <div className="text-base sm:text-lg font-semibold text-navy">{stat.label}</div>
+                  <div className="text-xs sm:text-sm text-neutral">{stat.description}</div>
                 </div>
               </div>
             ))}
@@ -172,10 +172,10 @@ export const FeaturesSection: React.FC<FeaturesSectionProps> = ({ language }) =>
         </div>
 
         {/* CTA */}
-        <div className="text-center mt-16">
-          <Button size="lg" className="bg-ocean hover:bg-ocean/90 text-white shadow-ocean">
+        <div className="text-center mt-12 sm:mt-16">
+          <Button size="lg" className="bg-ocean hover:bg-ocean/90 text-white shadow-ocean touch-target">
             {t.cta}
-            <ArrowRight className="w-5 h-5 ml-2" />
+            <ArrowRight className="w-4 h-4 sm:w-5 sm:h-5 ml-2" />
           </Button>
         </div>
       </div>

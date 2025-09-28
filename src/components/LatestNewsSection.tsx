@@ -237,20 +237,20 @@ export const LatestNewsSection: React.FC<LatestNewsSectionProps> = ({ language }
   };
 
   return (
-    <section className="py-16 bg-background">
+    <section className="py-12 sm:py-16 bg-background">
       <div className="container mx-auto px-4">
         {/* Header */}
-        <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between mb-12">
-          <div className="max-w-2xl mb-6 lg:mb-0">
-            <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
+        <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between mb-8 sm:mb-12">
+          <div className="max-w-2xl mb-4 sm:mb-6 lg:mb-0">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-foreground mb-3 sm:mb-4">
               {t('news.title')}
             </h2>
-            <p className="text-lg text-muted-foreground leading-relaxed">
+            <p className="text-base sm:text-lg text-muted-foreground leading-relaxed">
               {t('news.subtitle')}
             </p>
           </div>
           <Button 
-            className="self-start lg:self-end bg-primary hover:bg-primary-hover text-primary-foreground px-6 py-3"
+            className="self-start lg:self-end bg-primary hover:bg-primary-hover text-primary-foreground px-4 sm:px-6 py-2 sm:py-3 touch-target"
             onClick={() => navigate('/insights')}
           >
             {t('news.viewAll')}
@@ -260,11 +260,11 @@ export const LatestNewsSection: React.FC<LatestNewsSectionProps> = ({ language }
 
         {/* News Slider */}
         <Carousel className="w-full" opts={{ align: "start", loop: true }}>
-          <CarouselContent className="-ml-4">
+          <CarouselContent className="-ml-2 sm:-ml-4">
             {safeNewsContent.news.map((article, index) => (
-              <CarouselItem key={article.id} className="pl-4 md:basis-1/2 lg:basis-1/3">
+              <CarouselItem key={article.id} className="pl-2 sm:pl-4 sm:basis-1/2 lg:basis-1/3">
                 <Card 
-                  className="group bg-card border-border hover:shadow-elegant transition-all duration-500 hover:-translate-y-2 cursor-pointer animate-fade-in h-full"
+                  className="group bg-card border-border hover:shadow-elegant transition-all duration-500 hover:-translate-y-2 cursor-pointer animate-fade-in h-full touch-target"
                   onClick={() => navigate(`/insights?article=${article.id}`)}
                   role="button"
                   tabIndex={0}
@@ -272,7 +272,7 @@ export const LatestNewsSection: React.FC<LatestNewsSectionProps> = ({ language }
                 >
                   <CardContent className="p-0 h-full flex flex-col">
                     {/* Image */}
-                    <div className="relative w-full h-48 overflow-hidden">
+                    <div className="relative w-full h-40 sm:h-48 overflow-hidden">
                       <img 
                         src={imageMap[article.image as keyof typeof imageMap]}
                         alt={article.title}
@@ -283,17 +283,17 @@ export const LatestNewsSection: React.FC<LatestNewsSectionProps> = ({ language }
                       <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                       
                       {/* Category Badge */}
-                      <div className="absolute top-4 left-4">
-                        <Badge className="bg-primary text-primary-foreground hover:bg-primary-hover px-3 py-1 text-xs font-medium shadow-lg">
+                      <div className="absolute top-3 left-3 sm:top-4 sm:left-4">
+                        <Badge className="bg-primary text-primary-foreground hover:bg-primary-hover px-2 sm:px-3 py-1 text-xs font-medium shadow-lg">
                           {article.category}
                         </Badge>
                       </div>
                     </div>
 
                     {/* Content */}
-                    <div className="p-6 flex-1 flex flex-col">
+                    <div className="p-4 sm:p-6 flex-1 flex flex-col">
                       {/* Date and Read Time */}
-                      <div className="flex items-center gap-4 mb-3 text-xs text-muted-foreground">
+                      <div className="flex items-center gap-3 sm:gap-4 mb-2 sm:mb-3 text-xs text-muted-foreground">
                         <div className="flex items-center gap-1">
                           <Calendar className="w-3 h-3" />
                           <span>{formatDate(article.date)}</span>
@@ -305,19 +305,19 @@ export const LatestNewsSection: React.FC<LatestNewsSectionProps> = ({ language }
                       </div>
 
                       {/* Title */}
-                      <h3 className="text-lg font-bold text-foreground mb-3 group-hover:text-primary transition-colors duration-300 line-clamp-2 leading-tight">
+                      <h3 className="text-base sm:text-lg font-bold text-foreground mb-2 sm:mb-3 group-hover:text-primary transition-colors duration-300 line-clamp-2 leading-tight">
                         {article.title}
                       </h3>
 
                       {/* Excerpt */}
-                      <p className="text-sm text-muted-foreground leading-relaxed mb-4 line-clamp-3 flex-1">
+                      <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed mb-3 sm:mb-4 line-clamp-3 flex-1">
                         {article.excerpt}
                       </p>
 
                       {/* Read More Link */}
                       <Button 
                         variant="ghost" 
-                        className="p-0 h-auto font-semibold text-xs text-primary hover:text-primary-hover self-start group/button"
+                        className="p-0 h-auto font-semibold text-xs text-primary hover:text-primary-hover self-start group/button touch-target"
                         onClick={(e) => { e.stopPropagation(); navigate(`/insights?article=${article.id}`); }}
                       >
                         {t('news.readMore')}
@@ -331,9 +331,9 @@ export const LatestNewsSection: React.FC<LatestNewsSectionProps> = ({ language }
           </CarouselContent>
           
           {/* Navigation */}
-          <div className="flex justify-center gap-4 mt-8">
-            <CarouselPrevious className="relative inset-auto translate-y-0 bg-primary hover:bg-primary-hover text-primary-foreground border-primary" />
-            <CarouselNext className="relative inset-auto translate-y-0 bg-primary hover:bg-primary-hover text-primary-foreground border-primary" />
+          <div className="flex justify-center gap-3 sm:gap-4 mt-6 sm:mt-8">
+            <CarouselPrevious className="relative inset-auto translate-y-0 bg-primary hover:bg-primary-hover text-primary-foreground border-primary touch-target" />
+            <CarouselNext className="relative inset-auto translate-y-0 bg-primary hover:bg-primary-hover text-primary-foreground border-primary touch-target" />
           </div>
         </Carousel>
       </div>

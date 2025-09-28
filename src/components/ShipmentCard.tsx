@@ -84,11 +84,11 @@ export function ShipmentCard({ shipment, onClick }: ShipmentCardProps) {
   };
 
   return (
-    <Card className="hover:shadow-md transition-shadow cursor-pointer overflow-hidden" onClick={onClick}>
-      <CardHeader className="pb-3">
+    <Card className="hover:shadow-md transition-shadow cursor-pointer overflow-hidden touch-target" onClick={onClick}>
+      <CardHeader className="pb-2 sm:pb-3">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-          <CardTitle className="text-base sm:text-lg font-semibold flex items-center gap-2 min-w-0">
-            <Package className="h-4 w-4 sm:h-5 sm:w-5 text-primary flex-shrink-0" />
+          <CardTitle className="text-sm sm:text-base lg:text-lg font-semibold flex items-center gap-2 min-w-0">
+            <Package className="h-3 w-3 sm:h-4 sm:w-4 lg:h-5 lg:w-5 text-primary flex-shrink-0" />
             <span className="truncate">{shipment.tracking_number}</span>
           </CardTitle>
           <Badge className={`${getStatusColor(shipment.status)} text-xs w-fit flex-shrink-0`}>
@@ -97,17 +97,17 @@ export function ShipmentCard({ shipment, onClick }: ShipmentCardProps) {
         </div>
       </CardHeader>
       
-      <CardContent className="space-y-3 sm:space-y-4">
+      <CardContent className="space-y-2 sm:space-y-3 lg:space-y-4">
         {/* Route */}
         <div className="flex items-start gap-2 text-xs sm:text-sm">
           <MapPin className="h-3 w-3 sm:h-4 sm:w-4 text-muted-foreground flex-shrink-0 mt-0.5" />
           <div className="flex-1 min-w-0 space-y-1">
             <div className="flex items-center gap-1 min-w-0">
-              <span className="font-medium truncate block">{shipment.origin}</span>
+              <span className="font-medium truncate block text-xs sm:text-sm">{shipment.origin}</span>
             </div>
             <div className="flex items-center gap-1 min-w-0">
               <span className="text-muted-foreground text-xs">→</span>
-              <span className="font-medium truncate block">{shipment.destination}</span>
+              <span className="font-medium truncate block text-xs sm:text-sm">{shipment.destination}</span>
             </div>
           </div>
         </div>
@@ -115,7 +115,7 @@ export function ShipmentCard({ shipment, onClick }: ShipmentCardProps) {
         {/* Service Type */}
         <div className="flex items-center gap-2 text-xs sm:text-sm">
           {getServiceIcon(shipment.service_type)}
-          <span className="text-muted-foreground">
+          <span className="text-muted-foreground text-xs sm:text-sm">
             {getServiceName(shipment.service_type)}
           </span>
         </div>
@@ -163,7 +163,7 @@ export function ShipmentCard({ shipment, onClick }: ShipmentCardProps) {
           <Button 
             variant="outline" 
             size="sm" 
-            className="w-full text-xs sm:text-sm h-8 sm:h-9"
+            className="w-full text-xs sm:text-sm h-8 sm:h-9 touch-target"
             onClick={(e) => {
               e.stopPropagation();
               onClick?.();

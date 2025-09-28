@@ -62,31 +62,31 @@ export const Footer: React.FC = () => {
       </div>
 
       {/* Newsletter Section */}
-      <div className="relative z-10 bg-gradient-to-r from-ocean/5 via-primary/5 to-secondary/5 backdrop-blur-sm py-16">
+      <div className="relative z-10 bg-gradient-to-r from-ocean/5 via-primary/5 to-secondary/5 backdrop-blur-sm py-12 sm:py-16">
         <div className="container mx-auto px-4">
           <div className="max-w-6xl mx-auto">
-            <div className="grid lg:grid-cols-2 gap-12 items-center">
-              <div className="space-y-4">
-                <h3 className="text-3xl font-bold text-gray-900 animate-fade-in">{t('footer.newsletter.title')}</h3>
-                <p className="text-lg text-gray-600 max-w-lg animate-fade-in">
+            <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+              <div className="space-y-3 sm:space-y-4">
+                <h3 className="text-2xl sm:text-3xl font-bold text-gray-900 animate-fade-in">{t('footer.newsletter.title')}</h3>
+                <p className="text-base sm:text-lg text-gray-600 max-w-lg animate-fade-in">
                   {t('footer.newsletter.description')}
                 </p>
               </div>
-              <div className="space-y-4 animate-fade-in">
-                <div className="flex flex-col sm:flex-row gap-3">
+              <div className="space-y-3 sm:space-y-4 animate-fade-in">
+                <div className="flex flex-col sm:flex-row gap-2 sm:gap-3">
                   <Input
                     placeholder={t('footer.newsletter.placeholder')}
-                    className="flex-1 h-12 border-gray-300 focus:border-ocean focus:ring-ocean/20 bg-white/80 backdrop-blur-sm"
+                    className="flex-1 h-10 sm:h-12 border-gray-300 focus:border-ocean focus:ring-ocean/20 bg-white/80 backdrop-blur-sm touch-target"
                     value={newsletterEmail}
                     onChange={(e) => setNewsletterEmail(e.target.value)}
                     onKeyDown={(e) => { if (e.key === 'Enter') { handleSubscribe(); } }}
                   />
-                  <Button className="bg-ocean hover:bg-ocean/90 text-white h-12 px-8 shadow-ocean hover-scale" onClick={handleSubscribe}>
+                  <Button className="bg-ocean hover:bg-ocean/90 text-white h-10 sm:h-12 px-6 sm:px-8 shadow-ocean hover-scale touch-target" onClick={handleSubscribe}>
                     {t('footer.newsletter.button')}
                     <ArrowRight className="w-4 h-4 ml-2" />
                   </Button>
                 </div>
-                <p className="text-sm text-gray-500">
+                <p className="text-xs sm:text-sm text-gray-500">
                   {t('footer.newsletter.joinText')}
                 </p>
               </div>
@@ -96,12 +96,12 @@ export const Footer: React.FC = () => {
       </div>
 
       {/* Main Footer Content */}
-      <div className="relative z-10 py-16 bg-gradient-to-b from-white/90 to-gray-50/90 backdrop-blur-sm">
+      <div className="relative z-10 py-12 sm:py-16 bg-gradient-to-b from-white/90 to-gray-50/90 backdrop-blur-sm">
         <div className="container mx-auto px-4">
           <div className="max-w-6xl mx-auto">
             {/* Brand Section */}
-            <div className="mb-16 pb-12 border-b border-gray-200">
-              <div className="grid lg:grid-cols-3 gap-12 items-start">
+            <div className="mb-12 sm:mb-16 pb-8 sm:pb-12 border-b border-gray-200">
+              <div className="grid lg:grid-cols-3 gap-8 lg:gap-12 items-start">
                 <div className="lg:col-span-1 space-y-6">
                   <div className="flex items-center space-x-3">
                     <div className="w-12 h-12 bg-ocean rounded-xl flex items-center justify-center">
@@ -197,7 +197,7 @@ export const Footer: React.FC = () => {
             </div>
 
             {/* Links Grid */}
-            <div className="grid lg:grid-cols-5 md:grid-cols-3 sm:grid-cols-2 gap-8 mb-12">
+            <div className="grid lg:grid-cols-5 md:grid-cols-3 sm:grid-cols-2 gap-6 sm:gap-8 mb-8 sm:mb-12">
               {/* Services */}
               <div className="space-y-4">
                 <h4 className="text-lg font-bold text-gray-900">{t('footer.services')}</h4>
@@ -423,28 +423,28 @@ export const Footer: React.FC = () => {
             </div>
 
             {/* Global Stats */}
-            <div className="bg-gradient-to-r from-ocean/5 to-secondary/5 rounded-2xl p-8 mb-12">
-              <div className="grid grid-cols-2 lg:grid-cols-3 gap-6 text-center">
+            <div className="bg-gradient-to-r from-ocean/5 to-secondary/5 rounded-2xl p-6 sm:p-8 mb-8 sm:mb-12">
+              <div className="grid grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 text-center">
                 <div className="space-y-2">
                   <div className="flex items-center justify-center space-x-2">
-                    <Globe className="w-6 h-6 text-ocean" />
-                    <span className="text-3xl font-bold text-gray-900">130+</span>
+                    <Globe className="w-5 h-5 sm:w-6 sm:h-6 text-ocean" />
+                    <span className="text-2xl sm:text-3xl font-bold text-gray-900">130+</span>
                   </div>
-                  <div className="text-sm text-gray-600">{t('footer.stats.countriesServed')}</div>
+                  <div className="text-xs sm:text-sm text-gray-600">{t('footer.stats.countriesServed')}</div>
                 </div>
                 <div className="space-y-2">
                   <div className="flex items-center justify-center space-x-2">
-                    <MapPin className="w-6 h-6 text-ocean" />
-                    <span className="text-3xl font-bold text-gray-900">500+</span>
+                    <MapPin className="w-5 h-5 sm:w-6 sm:h-6 text-ocean" />
+                    <span className="text-2xl sm:text-3xl font-bold text-gray-900">500+</span>
                   </div>
-                  <div className="text-sm text-gray-600">{t('footer.stats.portLocations')}</div>
+                  <div className="text-xs sm:text-sm text-gray-600">{t('footer.stats.portLocations')}</div>
                 </div>
                 <div className="space-y-2 sm:col-span-2 lg:col-span-1">
                   <div className="flex items-center justify-center space-x-2">
-                    <Ship className="w-6 h-6 text-ocean" />
-                    <span className="text-3xl font-bold text-gray-900">50M+</span>
+                    <Ship className="w-5 h-5 sm:w-6 sm:h-6 text-ocean" />
+                    <span className="text-2xl sm:text-3xl font-bold text-gray-900">50M+</span>
                   </div>
-                  <div className="text-sm text-gray-600">{t('footer.stats.teuHandled')}</div>
+                  <div className="text-xs sm:text-sm text-gray-600">{t('footer.stats.teuHandled')}</div>
                 </div>
               </div>
             </div>
@@ -453,26 +453,26 @@ export const Footer: React.FC = () => {
       </div>
 
       {/* Bottom Bar */}
-      <div className="relative bg-gradient-to-r from-gray-900 via-gray-800 to-gray-900 py-6 overflow-hidden">
+      <div className="relative bg-gradient-to-r from-gray-900 via-gray-800 to-gray-900 py-4 sm:py-6 overflow-hidden">
         {/* Animated bottom bar background */}
         <div className="absolute inset-0 bg-gradient-to-r from-ocean/20 via-transparent to-primary/20 animate-pulse"></div>
         <div className="absolute bottom-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-ocean/60 to-transparent animate-pulse"></div>
         
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-6xl mx-auto">
-            <div className="flex flex-col lg:flex-row justify-between items-center space-y-4 lg:space-y-0">
-              <p className="text-gray-400 text-sm animate-fade-in">{t('footer.rights')}</p>
-              <div className="flex flex-wrap gap-6 animate-fade-in">
+            <div className="flex flex-col lg:flex-row justify-between items-center space-y-3 lg:space-y-0">
+              <p className="text-gray-400 text-xs sm:text-sm animate-fade-in">{t('footer.rights')}</p>
+              <div className="flex flex-wrap gap-4 sm:gap-6 animate-fade-in">
                 <Button 
                   variant="link" 
-                  className="text-gray-400 hover:text-white p-0 h-auto text-sm hover-scale story-link"
+                  className="text-gray-400 hover:text-white p-0 h-auto text-xs sm:text-sm hover-scale story-link touch-target"
                   onClick={() => navigate('/legal/privacy-policy')}
                 >
                   {t('footer.privacyPolicy')}
                 </Button>
                 <Button 
                   variant="link" 
-                  className="text-gray-400 hover:text-white p-0 h-auto text-sm hover-scale story-link"
+                  className="text-gray-400 hover:text-white p-0 h-auto text-xs sm:text-sm hover-scale story-link touch-target"
                   onClick={() => navigate('/legal/terms-of-service')}
                 >
                   {t('footer.termsOfService')}
