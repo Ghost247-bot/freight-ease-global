@@ -8,7 +8,7 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    /* CarryGO Brand Colors - Ocean & Maritime Theme */
+    /* FreightEase Brand Colors - Ocean & Maritime Theme */
     --background: 0 0% 100%;
     --foreground: 210 40% 12%;
 
@@ -42,7 +42,7 @@ All colors MUST be HSL.
     --input: 214 32% 91%;
     --ring: 120 40% 20%;
 
-    /* Custom CarryGO Colors */
+    /* Custom FreightEase Colors */
     --ocean-deep: 120 40% 20%;
     --ocean-light: 120 40% 95%;
     --cyan-bright: 186 100% 42%;
@@ -235,6 +235,55 @@ All colors MUST be HSL.
     from { opacity: 0; transform: translateY(20px); }
     to { opacity: 1; transform: translateY(0); }
   }
+
+  /* Extra animations for hero sections */
+  .animate-gradient {
+    background: var(--gradient-hero);
+    background-size: 200% 200%;
+    animation: gradientShift 12s ease-in-out infinite;
+  }
+
+  .animate-glow {
+    animation: pulseGlow 2.4s ease-in-out infinite;
+  }
+
+  .animate-slide-up {
+    animation: slideUp 0.7s ease-out both;
+  }
+
+  .animate-dash {
+    animation: dash 6s linear infinite;
+  }
+
+  @keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  @keyframes pulseGlow {
+    0%, 100% { box-shadow: 0 0 0px 0 hsl(var(--ocean-deep) / 0.0), 0 0 0px 0 hsl(var(--cyan-bright) / 0.0); }
+    50% { box-shadow: 0 0 40px 10px hsl(var(--ocean-deep) / 0.15), 0 0 80px 20px hsl(var(--cyan-bright) / 0.15); }
+  }
+
+  @keyframes slideUp {
+    from { opacity: 0; transform: translateY(24px) scale(0.98); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+  }
+
+  @keyframes dash {
+    to { stroke-dashoffset: -1000; }
+  }
+
+  /* Hero group stagger utility */
+  .hero-animated-group > * {
+    animation: slideUp 0.7s ease-out both;
+  }
+  .hero-animated-group > *:nth-child(1) { animation-delay: 0s; }
+  .hero-animated-group > *:nth-child(2) { animation-delay: 0.06s; }
+  .hero-animated-group > *:nth-child(3) { animation-delay: 0.12s; }
+  .hero-animated-group > *:nth-child(4) { animation-delay: 0.18s; }
+  .hero-animated-group > *:nth-child(5) { animation-delay: 0.24s; }
 
   /* Responsive typography */
   .text-hero {

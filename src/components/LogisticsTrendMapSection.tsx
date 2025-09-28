@@ -260,7 +260,11 @@ export const LogisticsTrendMapSection: React.FC<LogisticsTrendMapSectionProps> =
                 : 'Discover how our logistics solutions incorporate the latest innovations to keep your business competitive.'
               }
             </p>
-            <Button size="lg" className="bg-primary hover:bg-primary-hover text-primary-foreground">
+            <Button 
+              size="lg" 
+              className="bg-primary hover:bg-primary-hover text-primary-foreground"
+              onClick={() => window.location.href = '/solutions'}
+            >
               {language === 'es' ? 'Explorar Soluciones' : 'Explore Solutions'}
               <ArrowRight className="ml-2 w-5 h-5" />
             </Button>

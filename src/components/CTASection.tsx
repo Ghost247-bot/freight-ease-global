@@ -22,7 +22,7 @@ interface CTASectionProps {
 const content = {
   en: {
     title: "Ready to Transform Your Logistics?",
-    subtitle: "Join thousands of companies already using CarryGO to streamline their global supply chain operations.",
+    subtitle: "Join thousands of companies already using FreightEase to streamline their global supply chain operations.",
     description: "Get started today with a personalized consultation and see how we can optimize your logistics operations.",
     
     primaryCTA: {
@@ -33,7 +33,7 @@ const content = {
     },
     
     secondaryCTA: {
-      title: "See CarryGO in Action",
+      title: "See FreightEase in Action",
       description: "Watch a live demo of our platform",
       button: "Watch Demo",
       features: ["15-minute product tour", "Real-time tracking demo", "Q&A with experts"]
@@ -71,7 +71,7 @@ const content = {
   },
   es: {
     title: "¿Listo para Transformar su Logística?",
-    subtitle: "Únase a miles de empresas que ya usan CarryGO para optimizar sus operaciones de cadena de suministro global.",
+    subtitle: "Únase a miles de empresas que ya usan FreightEase para optimizar sus operaciones de cadena de suministro global.",
     description: "Comience hoy con una consulta personalizada y vea cómo podemos optimizar sus operaciones logísticas.",
     
     primaryCTA: {
@@ -82,7 +82,7 @@ const content = {
     },
     
     secondaryCTA: {
-      title: "Vea CarryGO en Acción",
+      title: "Vea FreightEase en Acción",
       description: "Vea una demostración en vivo de nuestra plataforma",
       button: "Ver Demostración",
       features: ["Tour del producto de 15 minutos", "Demo de seguimiento en tiempo real", "P&R con expertos"]
@@ -124,10 +124,12 @@ export const CTASection: React.FC<CTASectionProps> = ({ language }) => {
   const t = content[language as keyof typeof content] || content.en;
 
   const handleWatchDemo = () => {
-    window.open('https://www.youtube.com/watch?v=demo', '_blank');
+    // Open demo modal instead of external URL
+    // For now, redirect to a demo page or open a demo modal
+    window.open('/demo', '_blank');
   };
 
-  const handleContactAction = (option: any) => {
+  const handleContactAction = (option: { title: string; action: string }) => {
     switch (option.title) {
       case 'Call Us':
       case 'Llámenos':
@@ -135,13 +137,15 @@ export const CTASection: React.FC<CTASectionProps> = ({ language }) => {
         break;
       case 'Live Chat':
       case 'Chat en Vivo':
-        // Open chat widget - for now just show alert
-        alert('Live chat feature will be implemented with your preferred chat service (Intercom, Zendesk, etc.)');
+        // Open chat widget - implement with your preferred chat service
+        // For now, open a chat interface or redirect to chat page
+        window.open('/chat', '_blank');
         break;
       case 'Schedule Meeting':
       case 'Programar Reunión':
-        // Open calendar booking - for now open Calendly example
-        window.open('https://calendly.com/CarryGO-demo', '_blank');
+        // Open calendar booking - implement with your preferred booking service
+        // For now, open a booking interface or redirect to booking page
+        window.open('/booking', '_blank');
         break;
     }
   };

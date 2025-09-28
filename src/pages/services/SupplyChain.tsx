@@ -15,9 +15,11 @@ import {
   Zap,
   Globe
 } from 'lucide-react';
+import { useNavigate } from 'react-router-dom';
 
 const SupplyChainContent = () => {
   const { language, setLanguage } = useLanguage();
+  const navigate = useNavigate();
 
   const content = {
     en: {
@@ -83,7 +85,8 @@ const SupplyChainContent = () => {
                 <Button size="lg" className="bg-ocean hover:bg-ocean/90">
                   Optimize Supply Chain <ArrowRight className="w-5 h-5 ml-2" />
                 </Button>
-                <Button size="lg" variant="outline">Schedule Consultation</Button>
+                <Button size="lg" variant="outline" onClick={() => navigate('/booking')}>Schedule Consultation</Button>
+                <Button size="lg" onClick={() => navigate('/support/contact-us')}>Get Quote</Button>
               </div>
             </div>
           </div>
@@ -115,7 +118,7 @@ const SupplyChainContent = () => {
                         </div>
                       ))}
                     </div>
-                    <Button variant="outline" className="w-full">Learn More</Button>
+                    <Button variant="outline" className="w-full" onClick={() => navigate('/services/supply-chain')}>Learn More</Button>
                   </CardContent>
                 </Card>
               ))}

@@ -48,7 +48,7 @@ export default function Login() {
       <Card className="w-full max-w-md">
         <CardHeader className="text-center space-y-2">
           <CardTitle className="text-3xl font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
-            CarryGO
+            FreightEase
           </CardTitle>
           <CardDescription className="text-lg">
             Sign in to your account

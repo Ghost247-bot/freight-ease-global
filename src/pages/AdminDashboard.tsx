@@ -7,6 +7,7 @@ import { Badge } from '@/components/ui/badge';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { AdminUserManagement } from '@/components/AdminUserManagement';
 import { AdminShipmentOverview } from '@/components/AdminShipmentOverview';
+import { AdminBannerManagement } from '@/components/AdminBannerManagement';
 import { 
   Users, 
   Package, 
@@ -259,10 +260,11 @@ export default function AdminDashboard() {
 
         {/* Main Content Tabs */}
         <Tabs defaultValue="overview" className="space-y-6">
-          <TabsList className="grid w-full grid-cols-4">
+          <TabsList className="grid w-full grid-cols-5">
             <TabsTrigger value="overview">Overview</TabsTrigger>
             <TabsTrigger value="users">Users</TabsTrigger>
             <TabsTrigger value="shipments">Shipments</TabsTrigger>
+            <TabsTrigger value="banners">Banners</TabsTrigger>
             <TabsTrigger value="settings">Settings</TabsTrigger>
           </TabsList>
 
@@ -352,6 +354,10 @@ export default function AdminDashboard() {
 
           <TabsContent value="shipments">
             <AdminShipmentOverview />
+          </TabsContent>
+
+          <TabsContent value="banners">
+            <AdminBannerManagement />
           </TabsContent>
 
           <TabsContent value="settings">

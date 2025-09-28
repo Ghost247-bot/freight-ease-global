@@ -105,7 +105,7 @@ const Industries = () => {
         {/* Hero Section */}
         <section className="py-16 bg-gradient-to-br from-ocean/5 via-primary/5 to-secondary/5">
           <div className="container mx-auto px-4">
-            <div className="max-w-4xl mx-auto text-center">
+            <div className="max-w-4xl mx-auto text-center hero-animated-group">
               <Badge className="bg-ocean text-white mb-4">Industry Expertise</Badge>
               <h1 className="text-4xl lg:text-5xl font-bold text-ocean mb-6">
                 Specialized Solutions by Industry

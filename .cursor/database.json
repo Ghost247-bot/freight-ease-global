@@ -1,0 +1,15 @@
+{
+  "connections": [
+    {
+      "name": "FreightEase Supabase",
+      "type": "postgresql",
+      "host": "db.qlgicgmvvngkqticzffq.supabase.co",
+      "port": 5432,
+      "database": "postgres",
+      "username": "postgres",
+      "password": "YOUR_SUPABASE_DB_PASSWORD",
+      "ssl": true,
+      "schema": "public"
+    }
+  ]
+}

@@ -15,9 +15,11 @@ import {
   Clock,
   Globe
 } from 'lucide-react';
+import { useNavigate } from 'react-router-dom';
 
 const TechnologyContent = () => {
   const { language, setLanguage } = useLanguage();
+  const navigate = useNavigate();
 
   const content = {
     en: {
@@ -79,11 +81,9 @@ const TechnologyContent = () => {
               <p className="text-xl text-neutral">{t.subtitle}</p>
               <p className="text-lg text-neutral max-w-3xl mx-auto">{t.description}</p>
               
-              <div className="flex flex-col sm:flex-row gap-4 justify-center pt-6">
-                <Button size="lg" className="bg-ocean hover:bg-ocean/90">
-                  Get Tech Logistics Quote <ArrowRight className="w-5 h-5 ml-2" />
-                </Button>
-                <Button size="lg" variant="outline">View Solutions</Button>
+              <div className="flex flex-wrap justify-center gap-4">
+                <Button size="lg" variant="outline" onClick={() => navigate('/solutions')}>View Solutions</Button>
+                <Button size="lg" onClick={() => navigate('/support/contact-us')}>Get Quote</Button>
               </div>
             </div>
           </div>
@@ -115,7 +115,7 @@ const TechnologyContent = () => {
                         </div>
                       ))}
                     </div>
-                    <Button variant="outline" className="w-full">Learn More</Button>
+                    <Button variant="outline" className="w-full" onClick={() => navigate('/services/technology')}>Learn More</Button>
                   </CardContent>
                 </Card>
               ))}

@@ -1,9 +1,10 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Separator } from '@/components/ui/separator';
 import { useLanguage } from '@/components/LanguageProvider';
+import { useToast } from '@/components/ui/use-toast';
 import { 
   Facebook, 
   Twitter, 
@@ -26,6 +27,22 @@ import {
 export const Footer: React.FC = () => {
   const navigate = useNavigate();
   const { t } = useLanguage();
+  const { toast } = useToast();
+  const [newsletterEmail, setNewsletterEmail] = useState('');
+
+  const handleSubscribe = () => {
+    const email = newsletterEmail.trim();
+    const isValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if (!isValid) {
+      toast({
+        title: 'Invalid email',
+        description: 'Please enter a valid email address.',
+        variant: 'destructive'
+      });
+      return;
+    }
+    navigate(`/newsletter/subscribe?email=${encodeURIComponent(email)}`);
+  };
 
   return (
     <footer className="relative overflow-hidden">
@@ -60,8 +77,11 @@ export const Footer: React.FC = () => {
                   <Input
                     placeholder={t('footer.newsletter.placeholder')}
                     className="flex-1 h-12 border-gray-300 focus:border-ocean focus:ring-ocean/20 bg-white/80 backdrop-blur-sm"
+                    value={newsletterEmail}
+                    onChange={(e) => setNewsletterEmail(e.target.value)}
+                    onKeyDown={(e) => { if (e.key === 'Enter') { handleSubscribe(); } }}
                   />
-                  <Button className="bg-ocean hover:bg-ocean/90 text-white h-12 px-8 shadow-ocean hover-scale">
+                  <Button className="bg-ocean hover:bg-ocean/90 text-white h-12 px-8 shadow-ocean hover-scale" onClick={handleSubscribe}>
                     {t('footer.newsletter.button')}
                     <ArrowRight className="w-4 h-4 ml-2" />
                   </Button>
@@ -87,7 +107,7 @@ export const Footer: React.FC = () => {
                     <div className="w-12 h-12 bg-ocean rounded-xl flex items-center justify-center">
                       <Ship className="w-7 h-7 text-white" />
                     </div>
-                    <span className="text-3xl font-bold text-gray-900">CarryGO</span>
+                    <span className="text-3xl font-bold text-gray-900">FreightEase</span>
                   </div>
                   <p className="text-gray-600 max-w-sm leading-relaxed">
                     {t('footer.companyDescription')}

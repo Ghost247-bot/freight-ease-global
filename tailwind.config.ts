@@ -57,7 +57,7 @@ export default {
 					DEFAULT: 'hsl(var(--card))',
 					foreground: 'hsl(var(--card-foreground))'
 				},
-				// CarryGO Brand Colors
+				// FreightEase Brand Colors
 				ocean: {
 					DEFAULT: 'hsl(var(--ocean-deep))',
 					light: 'hsl(var(--ocean-light))'

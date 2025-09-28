@@ -16,9 +16,11 @@ import {
   Webhook,
   Settings
 } from "lucide-react";
+import { useNavigate } from "react-router-dom";
 
 const APIIntegrationContent = () => {
   const { language, setLanguage } = useLanguage();
+  const navigate = useNavigate();
 
   const apiCapabilities = [
     {
@@ -82,7 +84,7 @@ const APIIntegrationContent = () => {
         {/* Hero Section */}
         <section className="py-16 bg-gradient-to-br from-primary/5 to-accent/5">
           <div className="container mx-auto px-4">
-            <div className="max-w-4xl mx-auto text-center">
+            <div className="max-w-4xl mx-auto text-center hero-animated-group">
               <Badge variant="secondary" className="mb-4">API Integration</Badge>
               <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
                 Seamless System Connectivity
@@ -92,11 +94,8 @@ const APIIntegrationContent = () => {
                 Build custom solutions, automate workflows, and create seamless user experiences.
               </p>
               <div className="flex flex-wrap justify-center gap-4">
-                <Button size="lg">View API Documentation</Button>
-                <Button variant="outline" size="lg">
-                  <Phone className="w-4 h-4 mr-2" />
-                  Request API Access
-                </Button>
+                <Button size="lg" onClick={() => window.open('/api-docs', '_blank')}>View API Documentation</Button>
+                <Button variant="outline" size="lg" onClick={() => navigate('/support/contact-us')}>Contact Sales</Button>
               </div>
             </div>
           </div>

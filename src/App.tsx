@@ -29,20 +29,20 @@ import OceanFreight from "./pages/services/OceanFreight";
 import AirCargo from "./pages/services/AirCargo";
 import GroundTransport from "./pages/services/GroundTransport";
 import Warehousing from "./pages/services/Warehousing";
-import CustomsClearance from "./pages/services/CustomsClearance";
 import SupplyChain from "./pages/services/SupplyChain";
+import CustomsClearance from "./pages/services/CustomsClearance";
 
 // Industries Pages
 import Automotive from "./pages/industries/Automotive";
-import Technology from "./pages/industries/Technology";
-import RetailFashion from "./pages/industries/RetailFashion";
-import Healthcare from "./pages/industries/Healthcare";
-import FoodBeverage from "./pages/industries/FoodBeverage";
 import Energy from "./pages/industries/Energy";
+import FoodBeverage from "./pages/industries/FoodBeverage";
+import Healthcare from "./pages/industries/Healthcare";
+import RetailFashion from "./pages/industries/RetailFashion";
+import Technology from "./pages/industries/Technology";
 
 // Solutions Pages
-import DigitalPlatform from "./pages/solutions/DigitalPlatform";
 import APIIntegration from "./pages/solutions/APIIntegration";
+import DigitalPlatform from "./pages/solutions/DigitalPlatform";
 
 // Company Pages  
 import AboutUs from "./pages/company/AboutUs";
@@ -53,6 +53,12 @@ import Careers from "./pages/company/Careers";
 // Support Pages
 import ContactUs from "./pages/support/ContactUs";
 import TrackTrace from "./pages/support/TrackTrace";
+
+// Case Studies Pages
+import CaseStudies from "./pages/CaseStudies";
+
+// Air Services Pages  
+import AirServices from "./pages/services/AirServices";
 
 // Insights Pages
 import Sustainability from "./pages/insights/Sustainability";
@@ -68,6 +74,17 @@ import TermsOfService from "./pages/legal/TermsOfService";
 import CookiePolicy from "./pages/legal/CookiePolicy";
 import LegalNotice from "./pages/legal/LegalNotice";
 import Accessibility from "./pages/legal/Accessibility";
+
+// Demo and Support Pages
+import Demo from "./pages/Demo";
+import Chat from "./pages/Chat";
+import Booking from "./pages/Booking";
+
+// Additional Pages
+import WarehouseLocations from "./pages/WarehouseLocations";
+import CoverageMap from "./pages/CoverageMap";
+import CustomsRequirements from "./pages/CustomsRequirements";
+import NewsletterSubscribe from "./pages/NewsletterSubscribe";
 
 const queryClient = new QueryClient();
 
@@ -116,18 +133,13 @@ const App = () => (
             <Route path="/about" element={<About />} />
             
             {/* Services Routes */}
-          <Route path="/services/ocean-freight" element={<OceanFreight />} />
-          <Route path="/services/air-cargo" element={<AirCargo />} />
-          <Route path="/services/ground-transport" element={<GroundTransport />} />
-          <Route path="/services/warehousing" element={<Warehousing />} />
-          <Route path="/services/customs-clearance" element={<CustomsClearance />} />
-          <Route path="/services/supply-chain" element={<SupplyChain />} />
+            <Route path="/services/ocean-freight" element={<OceanFreight />} />
             <Route path="/services/air-cargo" element={<AirCargo />} />
+            <Route path="/services/air-services" element={<AirServices />} />
             <Route path="/services/ground-transport" element={<GroundTransport />} />
             <Route path="/services/warehousing" element={<Warehousing />} />
-            <Route path="/services/customs-clearance" element={<CustomsClearance />} />
-            <Route path="/services/customs" element={<CustomsClearance />} />
             <Route path="/services/supply-chain" element={<SupplyChain />} />
+            <Route path="/services/customs-clearance" element={<CustomsClearance />} />
             
             {/* Industries Routes */}
             <Route path="/industries/automotive" element={<Automotive />} />
@@ -151,6 +163,15 @@ const App = () => (
             <Route path="/support/contact-us" element={<ContactUs />} />
             <Route path="/support/track-trace" element={<TrackTrace />} />
             
+            {/* Case Studies Routes */}
+            <Route path="/case-studies" element={<CaseStudies />} />
+            <Route path="/case-studies/automotive" element={<CaseStudies />} />
+            <Route path="/case-studies/food-beverage" element={<CaseStudies />} />
+            <Route path="/case-studies/retail-fashion" element={<CaseStudies />} />
+            
+            {/* Air Services Routes */}
+            <Route path="/air-services" element={<AirServices />} />
+            
             {/* Insights Routes */}
             <Route path="/insights/sustainability" element={<Sustainability />} />
             <Route path="/insights/market-analysis" element={<MarketAnalysis />} />
@@ -165,6 +186,18 @@ const App = () => (
             <Route path="/legal/cookie-policy" element={<CookiePolicy />} />
             <Route path="/legal/legal-notice" element={<LegalNotice />} />
             <Route path="/legal/accessibility" element={<Accessibility />} />
+            
+            {/* Demo and Support Routes */}
+            <Route path="/demo" element={<Demo />} />
+            <Route path="/chat" element={<Chat />} />
+            <Route path="/booking" element={<Booking />} />
+            
+            {/* Additional Routes */}
+            <Route path="/warehouse-locations" element={<WarehouseLocations />} />
+            <Route path="/coverage-map" element={<CoverageMap />} />
+            <Route path="/customs-requirements" element={<CustomsRequirements />} />
+            <Route path="/newsletter/subscribe" element={<NewsletterSubscribe />} />
+            <Route path="/api-docs" element={<APIIntegration />} />
             
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
             <Route path="*" element={<NotFound />} />

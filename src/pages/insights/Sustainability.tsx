@@ -15,9 +15,11 @@ import {
   Award,
   CheckCircle
 } from 'lucide-react';
+import { useNavigate } from 'react-router-dom';
 
 const SustainabilityContent = () => {
   const { language, setLanguage } = useLanguage();
+  const navigate = useNavigate();
 
   const content = {
     en: {
@@ -116,7 +118,7 @@ const SustainabilityContent = () => {
                         </div>
                       ))}
                     </div>
-                    <Button variant="outline" className="w-full">Learn More</Button>
+                    <Button variant="outline" className="w-full" onClick={() => navigate('/services')}>Learn More</Button>
                   </CardContent>
                 </Card>
               ))}

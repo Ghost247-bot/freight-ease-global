@@ -1,99 +1,154 @@
 import React from 'react';
-import { useNavigate } from 'react-router-dom';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
-import { LanguageProvider, useLanguage } from '@/components/LanguageProvider';
 import { Button } from '@/components/ui/button';
-import { QuoteModal } from '@/components/QuoteModal';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
-import { 
-  Users,
-  Target,
-  Award,
-  Heart,
-  Globe,
-  ArrowRight,
-  Building,
-  Calendar,
-  MapPin
-} from 'lucide-react';
+import { ArrowRight, Users, Globe, Award, Target, Heart, Shield, Zap } from 'lucide-react';
+import { useNavigate } from 'react-router-dom';
+import { useLanguage } from '@/components/LanguageProvider';
 
-const AboutUsContent = () => {
-  const { language, setLanguage, t } = useLanguage();
+const AboutUs = () => {
   const navigate = useNavigate();
+  const { language, setLanguage } = useLanguage();
 
-  // Get page content from centralized translations
-  const pageContent = t('pages.aboutUs') as any;
+  const values = [
+    {
+      icon: Heart,
+      title: 'Customer First',
+      description: 'We put our customers at the heart of everything we do, ensuring exceptional service and support.'
+    },
+    {
+      icon: Shield,
+      title: 'Reliability',
+      description: 'Trusted partner delivering consistent, dependable logistics solutions worldwide.'
+    },
+    {
+      icon: Zap,
+      title: 'Innovation',
+      description: 'Continuously evolving with cutting-edge technology and creative solutions.'
+    },
+    {
+      icon: Globe,
+      title: 'Global Reach',
+      description: 'Connecting markets and businesses across continents with local expertise.'
+    }
+  ];
+
+  const stats = [
+    { number: '25+', label: 'Years Experience' },
+    { number: '150+', label: 'Countries Served' },
+    { number: '10,000+', label: 'Happy Customers' },
+    { number: '99.8%', label: 'On-Time Delivery' }
+  ];
+
+  const milestones = [
+    { year: '1999', title: 'Company Founded', description: 'Started as a small logistics provider in Asia' },
+    { year: '2005', title: 'Global Expansion', description: 'Expanded operations to Europe and Americas' },
+    { year: '2012', title: 'Digital Transformation', description: 'Launched first digital logistics platform' },
+    { year: '2018', title: 'Sustainability Focus', description: 'Committed to carbon-neutral operations' },
+    { year: '2024', title: 'AI Integration', description: 'Advanced AI-powered logistics solutions' }
+  ];
 
   return (
-    <div className="min-h-screen bg-background">
+    <>
       <Header currentLanguage={language} onLanguageChange={setLanguage} />
-      
-      <main className="pt-20">
+      <div className="min-h-screen bg-gradient-to-br from-gray-50 via-white to-green-50">
         {/* Hero Section */}
-        <section className="py-20 bg-gradient-light">
+        <section className="relative bg-gradient-to-r from-gray-800 via-gray-900 to-black text-white py-20">
           <div className="container mx-auto px-4">
-            <div className="max-w-4xl mx-auto text-center space-y-6">
-              <Badge className="bg-ocean text-white">About Us</Badge>
-              <h1 className="text-5xl font-bold text-ocean">{pageContent.title}</h1>
-              <p className="text-xl text-neutral">{pageContent.subtitle}</p>
-              <p className="text-lg text-neutral max-w-3xl mx-auto">{pageContent.description}</p>
+            <div className="text-center max-w-4xl mx-auto hero-animated-group">
+              <div className="flex justify-center mb-6">
+                <Users className="w-20 h-20 text-green-400" />
+              </div>
+              <h1 className="text-5xl font-bold mb-6">About FreightEase</h1>
+              <p className="text-xl opacity-90 mb-8 max-w-3xl mx-auto">
+                Pioneering the future of global logistics with innovative solutions, 
+                sustainable practices, and unwavering commitment to customer success.
+              </p>
+              <div className="flex flex-wrap justify-center gap-4">
+                <Button size="lg" className="bg-green-600 hover:bg-green-700">
+                  Our Story <ArrowRight className="w-5 h-5 ml-2" />
+                </Button>
+                <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-gray-900">
+                  Meet Our Team
+                </Button>
+              </div>
             </div>
           </div>
         </section>
 
         {/* Mission & Vision */}
-        <section className="py-20">
+        <section className="py-16">
           <div className="container mx-auto px-4">
-            <div className="grid lg:grid-cols-2 gap-12">
-              <Card className="border-0 shadow-card">
-                <CardHeader>
-                  <div className="w-12 h-12 bg-ocean/10 rounded-xl flex items-center justify-center mb-4">
-                    <Target className="w-6 h-6 text-ocean" />
-                  </div>
-                  <CardTitle className="text-2xl text-ocean">Our Mission</CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <p className="text-neutral text-lg leading-relaxed">{pageContent.mission}</p>
-                </CardContent>
-              </Card>
-
-              <Card className="border-0 shadow-card">
-                <CardHeader>
-                  <div className="w-12 h-12 bg-secondary/10 rounded-xl flex items-center justify-center mb-4">
-                    <Globe className="w-6 h-6 text-secondary" />
-                  </div>
-                  <CardTitle className="text-2xl text-ocean">Our Vision</CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <p className="text-neutral text-lg leading-relaxed">{pageContent.vision}</p>
-                </CardContent>
-              </Card>
+            <div className="grid md:grid-cols-2 gap-12 items-center">
+              <div>
+                <h2 className="text-3xl font-bold mb-6">Our Mission</h2>
+                <p className="text-lg text-gray-600 mb-6">
+                  To simplify global trade by providing innovative, sustainable, and reliable logistics solutions 
+                  that connect businesses worldwide and drive economic growth.
+                </p>
+                <h3 className="text-2xl font-bold mb-4">Our Vision</h3>
+                <p className="text-lg text-gray-600">
+                  To be the world's most trusted logistics partner, leading the industry in sustainability, 
+                  technology innovation, and customer experience.
+                </p>
+              </div>
+              <div className="bg-gradient-to-br from-green-100 to-green-100 p-8 rounded-2xl">
+                <Target className="w-16 h-16 text-green-600 mx-auto mb-4" />
+                <h3 className="text-xl font-bold text-center mb-4">Core Purpose</h3>
+                <p className="text-center text-gray-700">
+                  Empowering global commerce through seamless logistics solutions that make the world smaller 
+                  and business opportunities bigger.
+                </p>
+              </div>
             </div>
           </div>
         </section>
 
-        {/* Values */}
-        <section className="py-20 bg-gray-50">
+        {/* Company Values */}
+        <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4">
-            <div className="text-center mb-16">
-              <h2 className="text-4xl font-bold text-ocean mb-4">Our Values</h2>
-              <p className="text-xl text-neutral">The principles that guide everything we do</p>
+            <div className="text-center mb-12">
+              <h2 className="text-3xl font-bold mb-4">Our Values</h2>
+              <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+                The principles that guide our decisions and shape our company culture
+              </p>
             </div>
-            
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-              {pageContent.values.map((value: any, index: number) => (
-                <Card key={index} className="text-center border-0 shadow-card hover:shadow-elegant transition-all duration-300">
-                  <CardContent className="p-8">
-                    <div className="w-16 h-16 bg-ocean/10 rounded-full flex items-center justify-center mx-auto mb-6">
-                      {index === 0 && <Heart className="w-8 h-8 text-ocean" />}
-                      {index === 1 && <Award className="w-8 h-8 text-ocean" />}
-                      {index === 2 && <Users className="w-8 h-8 text-ocean" />}
-                      {index === 3 && <Globe className="w-8 h-8 text-ocean" />}
-                    </div>
-                    <h3 className="text-xl font-bold text-ocean mb-4">{value.title}</h3>
-                    <p className="text-neutral">{value.description}</p>
+              {values.map((value, index) => {
+                const IconComponent = value.icon;
+                return (
+                  <Card key={index} className="text-center hover:shadow-lg transition-shadow">
+                    <CardContent className="p-6">
+                      <div className="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <IconComponent className="w-6 h-6 text-green-600" />
+                      </div>
+                      <h3 className="font-semibold mb-2">{value.title}</h3>
+                      <p className="text-sm text-gray-600">{value.description}</p>
+                    </CardContent>
+                  </Card>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+
+        {/* Company Stats */}
+        <section className="py-16">
+          <div className="container mx-auto px-4">
+            <div className="text-center mb-12">
+              <h2 className="text-3xl font-bold mb-4">By The Numbers</h2>
+              <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+                Our impact and reach in numbers
+              </p>
+            </div>
+            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+              {stats.map((stat, index) => (
+                <Card key={index} className="text-center hover:shadow-lg transition-shadow">
+                  <CardContent className="p-6">
+                    <div className="text-4xl font-bold text-green-600 mb-2">{stat.number}</div>
+                    <div className="text-gray-600">{stat.label}</div>
                   </CardContent>
                 </Card>
               ))}
@@ -101,89 +156,54 @@ const AboutUsContent = () => {
           </div>
         </section>
 
-        {/* Stats */}
-        <section className="py-20">
+        {/* Company Timeline */}
+        <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4">
-            <div className="text-center mb-16">
-              <h2 className="text-4xl font-bold text-ocean mb-4">CarryGO by the Numbers</h2>
-              <p className="text-xl text-neutral">Our growth reflects the trust of our customers</p>
+            <div className="text-center mb-12">
+              <h2 className="text-3xl font-bold mb-4">Our Journey</h2>
+              <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+                Key milestones in our company's growth and evolution
+              </p>
             </div>
-            
-            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-              {pageContent.stats.map((stat: any, index: number) => (
-                <div key={index} className="text-center space-y-4">
-                  <div className="text-5xl font-bold text-ocean">{stat.number}</div>
-                  <div className="text-xl font-semibold text-gray-900">{stat.label}</div>
-                  <div className="text-neutral">{stat.description}</div>
+            <div className="space-y-8">
+              {milestones.map((milestone, index) => (
+                <div key={index} className="flex items-center gap-8">
+                  <div className="flex-shrink-0">
+                    <div className="w-16 h-16 bg-green-600 text-white rounded-full flex items-center justify-center font-bold text-lg">
+                      {milestone.year}
+                    </div>
+                  </div>
+                  <div className="flex-1">
+                    <h3 className="text-xl font-bold mb-2">{milestone.title}</h3>
+                    <p className="text-gray-600">{milestone.description}</p>
+                  </div>
                 </div>
               ))}
             </div>
           </div>
         </section>
 
-        {/* Timeline */}
-        <section className="py-20 bg-gray-50">
-          <div className="container mx-auto px-4">
-            <div className="text-center mb-16">
-              <h2 className="text-4xl font-bold text-ocean mb-4">Our Journey</h2>
-              <p className="text-xl text-neutral">Key milestones in our growth story</p>
-            </div>
-            
-            <div className="max-w-4xl mx-auto">
-              <div className="space-y-8">
-                {pageContent.milestones.map((milestone: any, index: number) => (
-                  <div key={index} className="flex items-start space-x-6">
-                    <div className="flex-shrink-0">
-                      <div className="w-16 h-16 bg-ocean rounded-full flex items-center justify-center text-white font-bold">
-                        {milestone.year}
-                      </div>
-                    </div>
-                    <div className="flex-grow pt-3">
-                      <div className="bg-white rounded-lg p-6 shadow-card">
-                        <p className="text-neutral font-medium">{milestone.event}</p>
-                      </div>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
-        </section>
-
         {/* CTA Section */}
-        <section className="py-20">
-          <div className="container mx-auto px-4">
-            <div className="max-w-4xl mx-auto text-center space-y-8">
-              <h2 className="text-4xl font-bold text-ocean">Ready to Work with Us?</h2>
-              <p className="text-xl text-neutral">Join thousands of companies that trust CarryGO for their logistics needs</p>
-              
-              <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <QuoteModal 
-                  trigger={
-                    <Button size="lg" className="bg-ocean hover:bg-ocean/90">
-                      {t('common.getStarted')} Today
-                      <ArrowRight className="w-5 h-5 ml-2" />
-                    </Button>
-                  }
-                  title="Get Started with CarryGO"
-                />
-                <Button size="lg" variant="outline" onClick={() => navigate('/support/contact-us')}>
-                  {t('common.contactUs')}
-                </Button>
-              </div>
+        <section className="py-16 bg-green-600 text-white">
+          <div className="container mx-auto px-4 text-center">
+            <h2 className="text-3xl font-bold mb-4">Join Our Success Story</h2>
+            <p className="text-lg opacity-90 mb-8 max-w-2xl mx-auto">
+              Partner with us to experience world-class logistics solutions and be part of our 
+              mission to transform global trade.
+            </p>
+            <div className="flex flex-wrap justify-center gap-4">
+              <Button size="lg" className="bg-white text-green-600 hover:bg-white/90" onClick={() => navigate('/support/contact-us')}>
+                Get Started
+              </Button>
+              <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-green-600" onClick={() => navigate('/company/careers')}>
+                Join Our Team
+              </Button>
             </div>
           </div>
         </section>
-      </main>
-      
+      </div>
       <Footer />
-    </div>
-  );
-};
-
-const AboutUs = () => {
-  return (
-    <AboutUsContent />
+    </>
   );
 };
 

@@ -1,316 +1,131 @@
-import { LanguageProvider, useLanguage } from "@/components/LanguageProvider";
-import { Header } from "@/components/Header";
-import { Footer } from "@/components/Footer";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
-import { 
-  Globe,
-  TrendingUp,
-  TrendingDown,
-  BarChart3,
-  Ship,
-  Plane,
-  FileText,
-  Shield,
-  DollarSign,
-  Clock,
-  AlertTriangle,
-  CheckCircle,
-  Download,
-  Calendar,
-  Eye
-} from "lucide-react";
+import React from 'react';
+import { Header } from '@/components/Header';
+import { Footer } from '@/components/Footer';
+import { Button } from '@/components/ui/button';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { Badge } from '@/components/ui/badge';
+import { ArrowRight, TrendingUp, Globe, DollarSign, Calendar, Download, Eye, BarChart3, MapPin } from 'lucide-react';
+import { useNavigate } from 'react-router-dom';
+import { useLanguage } from '@/components/LanguageProvider';
 
-const TradeInsightsContent = () => {
+const TradeInsights = () => {
+  const navigate = useNavigate();
   const { language, setLanguage } = useLanguage();
 
-  const tradeRoutes = [
+  const tradeLanes = [
     {
-      route: "Asia - North America",
-      volume: "42.8M TEU",
-      change: "+8.5%",
-      trend: "up",
-      avgRate: "$2,850/TEU",
-      transitTime: "14-18 days",
-      status: "Strong demand"
+      route: 'Asia-Pacific → North America',
+      volume: '$2.8T',
+      growth: '+8.5%',
+      trend: 'up',
+      commodities: 'Electronics, Textiles, Machinery'
     },
     {
-      route: "Europe - Asia",
-      volume: "28.3M TEU",
-      change: "+5.2%",
-      trend: "up",
-      avgRate: "$1,950/TEU",
-      transitTime: "28-35 days",
-      status: "Steady growth"
+      route: 'Europe → Asia-Pacific',
+      volume: '$1.9T',
+      growth: '+6.2%',
+      trend: 'up',
+      commodities: 'Automotive, Chemicals, Pharmaceuticals'
     },
     {
-      route: "North America - Europe",
-      volume: "15.7M TEU",
-      change: "-2.1%",
-      trend: "down",
-      avgRate: "$1,420/TEU",
-      transitTime: "10-14 days",
-      status: "Rate pressure"
+      route: 'North America → Europe',
+      volume: '$1.6T',
+      growth: '+4.8%',
+      trend: 'up',
+      commodities: 'Aircraft, Software, Agricultural'
     },
     {
-      route: "Intra-Asia",
-      volume: "67.2M TEU",
-      change: "+12.3%",
-      trend: "up",
-      avgRate: "$385/TEU",
-      transitTime: "3-7 days",
-      status: "Regional growth"
+      route: 'Latin America → Asia',
+      volume: '$0.9T',
+      growth: '+12.3%',
+      trend: 'up',
+      commodities: 'Minerals, Agricultural, Energy'
     }
   ];
 
-  const commodityTrends = [
+  const tradeAgreements = [
     {
-      commodity: "Electronics",
-      volume: "15.2%",
-      growth: "+18.7%",
-      primaryRoutes: ["Asia-North America", "Asia-Europe"],
-      peakSeason: "Q4",
-      insights: "Strong e-commerce demand driving continued growth"
+      name: 'RCEP (Regional Comprehensive Economic Partnership)',
+      countries: 15,
+      impact: 'High',
+      status: 'Active',
+      description: 'Largest free trade agreement covering Asia-Pacific region'
     },
     {
-      commodity: "Automotive",
-      volume: "12.8%",
-      growth: "+5.4%",
-      primaryRoutes: ["Europe-North America", "Asia-Europe"],
-      peakSeason: "Q2-Q3",
-      insights: "EV component shipments accelerating significantly"
+      name: 'USMCA (United States-Mexico-Canada Agreement)',
+      countries: 3,
+      impact: 'High',
+      status: 'Active',
+      description: 'Modernized NAFTA agreement with digital trade provisions'
     },
     {
-      commodity: "Textiles",
-      volume: "18.5%",
-      growth: "+2.1%",
-      primaryRoutes: ["Asia-North America", "Asia-Europe"],
-      peakSeason: "Q1-Q2",
-      insights: "Fast fashion driving shorter lead times"
-    },
-    {
-      commodity: "Machinery",
-      volume: "9.3%",
-      growth: "+7.8%",
-      primaryRoutes: ["Europe-Asia", "North America-Asia"],
-      peakSeason: "Q3",
-      insights: "Industrial automation equipment in high demand"
+      name: 'EU-UK Trade and Cooperation Agreement',
+      countries: 2,
+      impact: 'Medium',
+      status: 'Active',
+      description: 'Post-Brexit trade relationship framework'
     }
   ];
 
-  const regulatoryUpdates = [
-    {
-      region: "European Union",
-      update: "Carbon Border Adjustment Mechanism (CBAM)",
-      effectiveDate: "October 2023",
-      impact: "High",
-      description: "New carbon pricing on imports affecting steel, cement, and aluminum shipments.",
-      status: "Active"
-    },
-    {
-      region: "United States",
-      update: "Uyghur Forced Labor Prevention Act",
-      effectiveDate: "June 2022",
-      impact: "High",
-      description: "Enhanced screening for goods from Xinjiang region, causing shipment delays.",
-      status: "Enforced"
-    },
-    {
-      region: "Asia-Pacific",
-      update: "RCEP Trade Agreement Expansion",
-      effectiveDate: "January 2024",
-      impact: "Medium",
-      description: "Reduced tariffs and simplified customs procedures between member countries.",
-      status: "Implemented"
-    },
-    {
-      region: "Global",
-      update: "IMO 2030 Emission Targets",
-      effectiveDate: "January 2024",
-      impact: "Medium",
-      description: "Stricter emissions standards for shipping industry affecting fuel costs.",
-      status: "In Effect"
-    }
-  ];
-
-  const marketAlerts = [
-    {
-      type: "Port Congestion",
-      location: "Los Angeles/Long Beach",
-      severity: "Medium",
-      impact: "3-5 day delays",
-      description: "Increased cargo volumes causing terminal congestion",
-      updated: "2 hours ago"
-    },
-    {
-      type: "Weather Disruption",
-      location: "Panama Canal",
-      severity: "High",
-      impact: "Reduced capacity",
-      description: "Low water levels limiting vessel transits",
-      updated: "4 hours ago"
-    },
-    {
-      type: "Labor Strike",
-      location: "Hamburg Port",
-      severity: "High",
-      impact: "Operations suspended",
-      description: "Docker strike affecting container handling",
-      updated: "6 hours ago"
-    },
-    {
-      type: "Fuel Surcharge",
-      location: "Global",
-      severity: "Medium",
-      impact: "Rate increases",
-      description: "Rising bunker fuel prices affecting shipping costs",
-      updated: "1 day ago"
-    }
-  ];
-
-  const economicIndicators = [
-    {
-      indicator: "Global Trade Volume",
-      current: "12.8B tons",
-      change: "+4.2%",
-      trend: "up",
-      forecast: "Moderate growth expected"
-    },
-    {
-      indicator: "Container Throughput",
-      current: "842M TEU",
-      change: "+6.1%",
-      trend: "up",
-      forecast: "Continued expansion"
-    },
-    {
-      indicator: "Air Cargo Volume",
-      current: "63.2M tons",
-      change: "+8.7%",
-      trend: "up",
-      forecast: "Strong e-commerce driven growth"
-    },
-    {
-      indicator: "Freight Rate Index",
-      current: "2,245 points",
-      change: "-12.3%",
-      trend: "down",
-      forecast: "Stabilization expected Q2"
-    }
+  const emergingMarkets = [
+    { name: 'Vietnam', growth: '7.2%', trade: '$545B', focus: 'Manufacturing' },
+    { name: 'India', growth: '6.8%', trade: '$1.2T', focus: 'Services' },
+    { name: 'Indonesia', growth: '5.1%', trade: '$478B', focus: 'Commodities' },
+    { name: 'Mexico', growth: '4.9%', trade: '$1.1T', focus: 'Manufacturing' }
   ];
 
   return (
-    <div className="min-h-screen bg-background">
+    <>
       <Header currentLanguage={language} onLanguageChange={setLanguage} />
-      
-      <main className="pt-20">
+      <div className="min-h-screen bg-gradient-to-br from-green-50 via-white to-green-50">
         {/* Hero Section */}
-        <section className="py-16 bg-gradient-to-br from-primary/5 to-accent/5">
+        <section className="relative bg-gradient-to-r from-green-600 via-green-700 to-green-800 text-white py-20">
           <div className="container mx-auto px-4">
-            <div className="max-w-4xl mx-auto text-center">
-              <Badge variant="secondary" className="mb-4">Global Trade Intelligence</Badge>
-              <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
-                Trade Insights & Analytics
-              </h1>
-              <p className="text-lg text-muted-foreground mb-8">
-                Stay informed with real-time trade data, market analysis, regulatory updates, 
-                and strategic insights to optimize your global shipping operations.
+            <div className="text-center max-w-4xl mx-auto">
+              <div className="flex justify-center mb-6">
+                <Globe className="w-20 h-20 text-green-200" />
+              </div>
+              <h1 className="text-5xl font-bold mb-6">Global Trade Insights</h1>
+              <p className="text-xl opacity-90 mb-8 max-w-3xl mx-auto">
+                Comprehensive analysis of international trade patterns, emerging markets, 
+                and trade agreement impacts on global supply chains.
               </p>
               <div className="flex flex-wrap justify-center gap-4">
-                <Button size="lg">
-                  <BarChart3 className="w-4 h-4 mr-2" />
-                  View Live Dashboard
+                <Button size="lg" className="bg-white text-green-600 hover:bg-white/90">
+                  Access Trade Data <ArrowRight className="w-5 h-5 ml-2" />
                 </Button>
-                <Button variant="outline" size="lg">
-                  <Download className="w-4 h-4 mr-2" />
-                  Download Trade Report
+                <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-green-600">
+                  Download Report
                 </Button>
               </div>
             </div>
           </div>
         </section>
 
-        {/* Economic Indicators */}
+        {/* Trade Lanes */}
         <section className="py-16">
           <div className="container mx-auto px-4">
-            <h2 className="text-3xl font-bold text-center mb-12">Global Trade Indicators</h2>
-            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-              {economicIndicators.map((indicator, index) => (
-                <Card key={index}>
-                  <CardContent className="p-6">
-                    <div className="flex items-center justify-between mb-2">
-                      <h3 className="font-semibold text-sm text-muted-foreground">{indicator.indicator}</h3>
-                      {indicator.trend === 'up' ? (
-                        <TrendingUp className="w-4 h-4 text-green-500" />
-                      ) : (
-                        <TrendingDown className="w-4 h-4 text-red-500" />
-                      )}
-                    </div>
-                    <div className="text-2xl font-bold mb-1">{indicator.current}</div>
-                    <div className="flex items-center gap-2 mb-2">
-                      <span className={`text-sm font-medium ${
-                        indicator.trend === 'up' ? 'text-green-500' : 'text-red-500'
-                      }`}>
-                        {indicator.change}
-                      </span>
-                      <span className="text-sm text-muted-foreground">YoY</span>
-                    </div>
-                    <p className="text-xs text-muted-foreground">{indicator.forecast}</p>
-                  </CardContent>
-                </Card>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* Major Trade Routes */}
-        <section className="py-16 bg-muted/50">
-          <div className="container mx-auto px-4">
             <div className="text-center mb-12">
-              <h2 className="text-3xl font-bold mb-4">Major Trade Routes Performance</h2>
-              <p className="text-muted-foreground max-w-2xl mx-auto">
-                Real-time analysis of global shipping routes including volume, rates, and transit times.
+              <h2 className="text-3xl font-bold mb-4">Major Trade Lanes</h2>
+              <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+                Analysis of key international trade routes and their performance
               </p>
             </div>
-            
-            <div className="grid lg:grid-cols-2 gap-8">
-              {tradeRoutes.map((route, index) => (
+            <div className="grid md:grid-cols-2 gap-8">
+              {tradeLanes.map((lane, index) => (
                 <Card key={index} className="hover:shadow-lg transition-shadow">
                   <CardHeader>
-                    <div className="flex items-center justify-between">
-                      <CardTitle className="text-lg">{route.route}</CardTitle>
-                      <div className="flex items-center gap-2">
-                        {route.trend === 'up' ? (
-                          <TrendingUp className="w-4 h-4 text-green-500" />
-                        ) : (
-                          <TrendingDown className="w-4 h-4 text-red-500" />
-                        )}
-                        <span className={`text-sm font-semibold ${
-                          route.trend === 'up' ? 'text-green-500' : 'text-red-500'
-                        }`}>
-                          {route.change}
-                        </span>
-                      </div>
+                    <div className="flex items-center justify-between mb-2">
+                      <Badge variant="default">{lane.trend === 'up' ? 'Growing' : 'Declining'}</Badge>
+                      <span className="text-sm text-gray-500">{lane.growth}</span>
                     </div>
+                    <CardTitle className="text-xl">{lane.route}</CardTitle>
+                    <p className="text-gray-600">Trade Volume: {lane.volume}</p>
                   </CardHeader>
                   <CardContent>
-                    <div className="grid grid-cols-2 gap-4 mb-4">
-                      <div>
-                        <span className="text-sm font-semibold">Volume:</span>
-                        <p className="text-lg font-bold text-primary">{route.volume}</p>
-                      </div>
-                      <div>
-                        <span className="text-sm font-semibold">Avg Rate:</span>
-                        <p className="text-lg font-bold text-primary">{route.avgRate}</p>
-                      </div>
-                      <div>
-                        <span className="text-sm font-semibold">Transit Time:</span>
-                        <p className="text-sm text-muted-foreground">{route.transitTime}</p>
-                      </div>
-                      <div>
-                        <span className="text-sm font-semibold">Status:</span>
-                        <Badge variant="outline" className="text-xs">{route.status}</Badge>
+                    <div className="space-y-2">
+                      <div className="text-sm text-gray-600">
+                        <strong>Key Commodities:</strong> {lane.commodities}
                       </div>
                     </div>
                   </CardContent>
@@ -320,92 +135,33 @@ const TradeInsightsContent = () => {
           </div>
         </section>
 
-        {/* Market Alerts */}
-        <section className="py-16">
-          <div className="container mx-auto px-4">
-            <div className="flex items-center justify-between mb-8">
-              <h2 className="text-3xl font-bold">Market Alerts & Disruptions</h2>
-              <Button variant="outline">
-                <Eye className="w-4 h-4 mr-2" />
-                View All Alerts
-              </Button>
-            </div>
-            
-            <div className="grid md:grid-cols-2 gap-6">
-              {marketAlerts.map((alert, index) => (
-                <Card key={index} className={`border-l-4 ${
-                  alert.severity === 'High' ? 'border-l-red-500' : 
-                  alert.severity === 'Medium' ? 'border-l-yellow-500' : 'border-l-green-500'
-                }`}>
-                  <CardContent className="p-4">
-                    <div className="flex items-start justify-between mb-2">
-                      <div className="flex items-center gap-2">
-                        <AlertTriangle className={`w-5 h-5 ${
-                          alert.severity === 'High' ? 'text-red-500' : 
-                          alert.severity === 'Medium' ? 'text-yellow-500' : 'text-green-500'
-                        }`} />
-                        <h3 className="font-semibold">{alert.type}</h3>
-                      </div>
-                      <Badge variant={alert.severity === 'High' ? 'destructive' : 'secondary'}>
-                        {alert.severity}
-                      </Badge>
-                    </div>
-                    <p className="text-sm text-muted-foreground mb-2">{alert.location}</p>
-                    <p className="text-sm mb-2">{alert.description}</p>
-                    <div className="flex items-center justify-between text-xs text-muted-foreground">
-                      <span>Impact: {alert.impact}</span>
-                      <span>Updated: {alert.updated}</span>
-                    </div>
-                  </CardContent>
-                </Card>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* Commodity Trends */}
-        <section className="py-16 bg-muted/50">
+        {/* Trade Agreements */}
+        <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4">
             <div className="text-center mb-12">
-              <h2 className="text-3xl font-bold mb-4">Commodity Trade Trends</h2>
-              <p className="text-muted-foreground max-w-2xl mx-auto">
-                Analysis of key commodity movements, seasonal patterns, and market dynamics.
+              <h2 className="text-3xl font-bold mb-4">Trade Agreements Impact</h2>
+              <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+                Analysis of major trade agreements and their effects on global commerce
               </p>
             </div>
-            
-            <div className="grid lg:grid-cols-2 gap-8">
-              {commodityTrends.map((commodity, index) => (
-                <Card key={index}>
+            <div className="grid md:grid-cols-3 gap-8">
+              {tradeAgreements.map((agreement, index) => (
+                <Card key={index} className="hover:shadow-lg transition-shadow">
                   <CardHeader>
-                    <div className="flex items-center justify-between">
-                      <CardTitle className="text-xl">{commodity.commodity}</CardTitle>
-                      <div className="text-right">
-                        <div className="text-lg font-bold text-primary">{commodity.volume}</div>
-                        <div className="text-sm text-muted-foreground">of global trade</div>
-                      </div>
+                    <div className="flex items-center justify-between mb-2">
+                      <Badge variant={agreement.impact === 'High' ? 'default' : 'secondary'}>
+                        {agreement.impact} Impact
+                      </Badge>
+                      <Badge variant="outline">{agreement.status}</Badge>
                     </div>
+                    <CardTitle className="text-lg">{agreement.name}</CardTitle>
+                    <p className="text-sm text-gray-600">{agreement.description}</p>
                   </CardHeader>
-                  <CardContent className="space-y-4">
-                    <div className="flex items-center gap-2">
-                      <TrendingUp className="w-4 h-4 text-green-500" />
-                      <span className="font-semibold text-green-500">{commodity.growth}</span>
-                      <span className="text-sm text-muted-foreground">YoY growth</span>
+                  <CardContent>
+                    <div className="flex justify-between text-sm text-gray-600">
+                      <span>Countries:</span>
+                      <span>{agreement.countries}</span>
                     </div>
-                    <div>
-                      <span className="text-sm font-semibold">Primary Routes:</span>
-                      <div className="flex flex-wrap gap-1 mt-1">
-                        {commodity.primaryRoutes.map((route, routeIndex) => (
-                          <Badge key={routeIndex} variant="outline" className="text-xs">
-                            {route}
-                          </Badge>
-                        ))}
-                      </div>
-                    </div>
-                    <div>
-                      <span className="text-sm font-semibold">Peak Season:</span>
-                      <span className="text-sm text-muted-foreground ml-2">{commodity.peakSeason}</span>
-                    </div>
-                    <p className="text-sm text-muted-foreground">{commodity.insights}</p>
                   </CardContent>
                 </Card>
               ))}
@@ -413,48 +169,35 @@ const TradeInsightsContent = () => {
           </div>
         </section>
 
-        {/* Regulatory Updates */}
+        {/* Emerging Markets */}
         <section className="py-16">
           <div className="container mx-auto px-4">
             <div className="text-center mb-12">
-              <h2 className="text-3xl font-bold mb-4">Regulatory Updates</h2>
-              <p className="text-muted-foreground max-w-2xl mx-auto">
-                Stay compliant with the latest trade regulations, policy changes, and documentation requirements.
+              <h2 className="text-3xl font-bold mb-4">Emerging Markets</h2>
+              <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+                High-growth markets driving global trade expansion
               </p>
             </div>
-            
-            <div className="space-y-6">
-              {regulatoryUpdates.map((update, index) => (
-                <Card key={index}>
+            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+              {emergingMarkets.map((market, index) => (
+                <Card key={index} className="text-center hover:shadow-lg transition-shadow">
                   <CardContent className="p-6">
-                    <div className="flex items-start justify-between mb-4">
-                      <div>
-                        <div className="flex items-center gap-2 mb-2">
-                          <Globe className="w-5 h-5 text-primary" />
-                          <h3 className="font-bold text-lg">{update.update}</h3>
-                        </div>
-                        <p className="text-muted-foreground">{update.region}</p>
+                    <MapPin className="w-8 h-8 text-green-600 mx-auto mb-3" />
+                    <h3 className="font-semibold mb-2">{market.name}</h3>
+                    <div className="space-y-2 text-sm text-gray-600">
+                      <div className="flex justify-between">
+                        <span>Growth:</span>
+                        <span className="font-semibold text-green-600">{market.growth}</span>
                       </div>
-                      <div className="text-right">
-                        <Badge variant={update.impact === 'High' ? 'destructive' : 'secondary'} className="mb-2">
-                          {update.impact} Impact
-                        </Badge>
-                        <div className="flex items-center gap-1">
-                          <CheckCircle className="w-4 h-4 text-green-500" />
-                          <span className="text-sm text-green-500">{update.status}</span>
-                        </div>
+                      <div className="flex justify-between">
+                        <span>Trade:</span>
+                        <span className="font-semibold">{market.trade}</span>
                       </div>
-                    </div>
-                    <p className="text-muted-foreground mb-3">{update.description}</p>
-                    <div className="flex items-center gap-4 text-sm text-muted-foreground">
-                      <div className="flex items-center gap-1">
-                        <Calendar className="w-4 h-4" />
-                        Effective: {update.effectiveDate}
+                      <div className="text-center">
+                        <span className="text-xs bg-green-100 text-green-800 px-2 py-1 rounded">
+                          {market.focus}
+                        </span>
                       </div>
-                      <Button variant="ghost" size="sm">
-                        <FileText className="w-4 h-4 mr-1" />
-                        View Details
-                      </Button>
                     </div>
                   </CardContent>
                 </Card>
@@ -464,37 +207,26 @@ const TradeInsightsContent = () => {
         </section>
 
         {/* CTA Section */}
-        <section className="py-16 bg-primary text-primary-foreground">
+        <section className="py-16 bg-green-600 text-white">
           <div className="container mx-auto px-4 text-center">
-            <h2 className="text-3xl font-bold mb-4">Get Real-Time Trade Intelligence</h2>
+            <h2 className="text-3xl font-bold mb-4">Access Comprehensive Trade Intelligence</h2>
             <p className="text-lg opacity-90 mb-8 max-w-2xl mx-auto">
-              Access our comprehensive trade intelligence platform for real-time market data, 
-              alerts, and strategic insights to optimize your global operations.
+              Get detailed trade analysis, market reports, and strategic insights 
+              to navigate global trade opportunities.
             </p>
             <div className="flex flex-wrap justify-center gap-4">
-              <Button variant="secondary" size="lg">
-                <BarChart3 className="w-4 h-4 mr-2" />
-                Start Free Trial
+              <Button size="lg" className="bg-white text-green-600 hover:bg-white/90" onClick={() => navigate('/insights/industry-reports')}>
+                View Trade Reports
               </Button>
-              <Button variant="outline" size="lg" className="border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary">
-                <Calendar className="w-4 h-4 mr-2" />
-                Request Demo
+              <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-green-600" onClick={() => navigate('/support/contact-us')}>
+                Request Custom Analysis
               </Button>
             </div>
           </div>
         </section>
-      </main>
-      
+      </div>
       <Footer />
-    </div>
-  );
-};
-
-const TradeInsights = () => {
-  return (
-    <LanguageProvider>
-      <TradeInsightsContent />
-    </LanguageProvider>
+    </>
   );
 };
 

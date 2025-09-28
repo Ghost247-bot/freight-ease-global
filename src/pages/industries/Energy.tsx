@@ -18,9 +18,11 @@ import {
   Phone,
   Leaf
 } from "lucide-react";
+import { useNavigate } from "react-router-dom";
 
 const EnergyContent = () => {
   const { language, setLanguage } = useLanguage();
+  const navigate = useNavigate();
 
   const sectors = [
     {
@@ -86,8 +88,8 @@ const EnergyContent = () => {
                 From heavy lift cargo to hazardous materials, we power your energy operations.
               </p>
               <div className="flex flex-wrap justify-center gap-4">
-                <Button size="lg">Get Project Quote</Button>
-                <Button variant="outline" size="lg">
+                <Button size="lg" onClick={() => navigate('/support/contact-us')}>Get Project Quote</Button>
+                <Button variant="outline" size="lg" onClick={() => navigate('/booking')}>
                   <Phone className="w-4 h-4 mr-2" />
                   Project Consultation
                 </Button>
@@ -128,7 +130,7 @@ const EnergyContent = () => {
                           </li>
                         ))}
                       </ul>
-                      <Button variant="outline" className="w-full mt-4">
+                      <Button variant="outline" className="w-full mt-4" onClick={() => navigate('/services')}>
                         <ArrowRight className="w-4 h-4 mr-2" />
                         View Solutions
                       </Button>

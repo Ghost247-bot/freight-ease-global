@@ -18,7 +18,7 @@ const buttonVariants = cva(
           "bg-secondary text-secondary-foreground hover:bg-secondary-hover shadow-sm",
         ghost: "hover:bg-accent hover:text-accent-foreground",
         link: "text-primary underline-offset-4 hover:underline",
-        // CarryGO specific variants
+        // FreightEase specific variants
         ocean: "bg-ocean text-white hover:bg-ocean/90 shadow-ocean",
         cyan: "bg-cyan text-white hover:bg-cyan/90 shadow-card",
         hero: "bg-white/10 text-white border border-white/30 hover:bg-white/20 backdrop-blur-sm",

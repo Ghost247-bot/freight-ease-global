@@ -6,6 +6,7 @@ import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious
 import { ArrowRight, Calendar, Clock } from 'lucide-react';
 
 import { useLanguage } from '@/components/LanguageProvider';
+import { useNavigate } from 'react-router-dom';
 import logisticsGreen from '@/assets/logistics-green.jpg';
 import logisticsAi from '@/assets/logistics-ai.jpg';
 import logisticsRoutes from '@/assets/logistics-routes.jpg';
@@ -19,6 +20,7 @@ interface LatestNewsSectionProps {
 
 export const LatestNewsSection: React.FC<LatestNewsSectionProps> = ({ language }) => {
   const { t } = useLanguage();
+  const navigate = useNavigate();
   const content = {
     en: {
       news: [
@@ -249,6 +251,7 @@ export const LatestNewsSection: React.FC<LatestNewsSectionProps> = ({ language }
           </div>
           <Button 
             className="self-start lg:self-end bg-primary hover:bg-primary-hover text-primary-foreground px-6 py-3"
+            onClick={() => navigate('/insights')}
           >
             {t('news.viewAll')}
             <ArrowRight className="ml-2 w-4 h-4" />
@@ -260,7 +263,13 @@ export const LatestNewsSection: React.FC<LatestNewsSectionProps> = ({ language }
           <CarouselContent className="-ml-4">
             {safeNewsContent.news.map((article, index) => (
               <CarouselItem key={article.id} className="pl-4 md:basis-1/2 lg:basis-1/3">
-                <Card className="group bg-card border-border hover:shadow-elegant transition-all duration-500 hover:-translate-y-2 cursor-pointer animate-fade-in h-full">
+                <Card 
+                  className="group bg-card border-border hover:shadow-elegant transition-all duration-500 hover:-translate-y-2 cursor-pointer animate-fade-in h-full"
+                  onClick={() => navigate(`/insights?article=${article.id}`)}
+                  role="button"
+                  tabIndex={0}
+                  onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { navigate(`/insights?article=${article.id}`); } }}
+                >
                   <CardContent className="p-0 h-full flex flex-col">
                     {/* Image */}
                     <div className="relative w-full h-48 overflow-hidden">
@@ -306,7 +315,11 @@ export const LatestNewsSection: React.FC<LatestNewsSectionProps> = ({ language }
                       </p>
 
                       {/* Read More Link */}
-                      <Button variant="ghost" className="p-0 h-auto font-semibold text-xs text-primary hover:text-primary-hover self-start group/button">
+                      <Button 
+                        variant="ghost" 
+                        className="p-0 h-auto font-semibold text-xs text-primary hover:text-primary-hover self-start group/button"
+                        onClick={(e) => { e.stopPropagation(); navigate(`/insights?article=${article.id}`); }}
+                      >
                         {t('news.readMore')}
                         <ArrowRight className="ml-1 w-3 h-3 group-hover/button:translate-x-1 transition-transform duration-300" />
                       </Button>

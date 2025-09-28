@@ -39,7 +39,7 @@ const translations = {
     
     // Header
     'header.searchPlaceholder': 'Search services, industries, insights, and more...',
-    'header.searchTitle': 'Search CarryGO',
+    'header.searchTitle': 'Search FreightEase',
     'header.noResults': 'No results found',
     'header.popularSearches': 'Popular searches:',
     
@@ -96,7 +96,7 @@ const translations = {
     
     // Hero Section
     'hero.title': 'On the road, and at home',
-    'hero.description': 'Be ready for seamless and reliable LTL and FTL freight deliveries with CarryGO Ground Freight. From warehouse to linehaul to home delivery, we move your goods across the continent, and across borders.',
+    'hero.description': 'Be ready for seamless and reliable LTL and FTL freight deliveries with FreightEase Ground Freight. From warehouse to linehaul to home delivery, we move your goods across the continent, and across borders.',
     'hero.subtitle': 'Learn more about our services to go all the way.',
     'hero.primaryButton': 'Contact us',
     'hero.secondaryButton': 'Learn More - Specialized LTL',
@@ -124,7 +124,7 @@ const translations = {
     
     // Footer
     'footer.newsletter.title': 'Stay updated',
-    'footer.newsletter.description': 'Get the latest news, insights and updates from CarryGO delivered to your inbox.',
+    'footer.newsletter.description': 'Get the latest news, insights and updates from FreightEase delivered to your inbox.',
     'footer.newsletter.placeholder': 'Enter your email address',
     'footer.newsletter.button': 'Subscribe',
     'footer.newsletter.joinText': 'Join 50,000+ logistics professionals getting weekly insights',
@@ -140,7 +140,7 @@ const translations = {
     'footer.contact.salesBookings': 'Sales & Bookings',
     'footer.contact.customerSupport': 'Customer Support',
     'footer.contact.emergency': 'Emergency',
-    'footer.contact.email': 'info@CarryGO.com',
+    'footer.contact.email': 'info@FreightEase.com',
     'footer.aboutUs': 'About Us',
     'footer.contactUs': 'Contact Us',
     'footer.trackTrace': 'Track & Trace',
@@ -157,7 +157,7 @@ const translations = {
     'footer.certifications.ctpat': 'C-TPAT Certified',
     'footer.certifications.iata': 'IATA Member',
     'footer.certifications.trustedBy': 'Trusted by 10,000+ companies worldwide',
-    'footer.rights': '© 2025 CarryGO. All rights reserved.',
+    'footer.rights': '© 2025 FreightEase. All rights reserved.',
     
     // Pages content translations
     pages: {
@@ -201,9 +201,9 @@ const translations = {
 
       // Company pages  
       aboutUs: {
-        title: "About CarryGO",
+        title: "About FreightEase",
         subtitle: "Connecting global commerce through innovative logistics solutions",
-        description: "Founded in 2010, CarryGO has grown from a regional logistics provider to a global leader in supply chain solutions. We're dedicated to making international trade accessible, efficient, and sustainable for businesses worldwide.",
+        description: "Founded in 2010, FreightEase has grown from a regional logistics provider to a global leader in supply chain solutions. We're dedicated to making international trade accessible, efficient, and sustainable for businesses worldwide.",
         mission: "To simplify global logistics and empower businesses to reach new markets with confidence, reliability, and sustainability at the core of everything we do.",
         vision: "To be the world's most trusted logistics partner, enabling seamless global commerce through innovative technology and exceptional service.",
         values: [
@@ -231,7 +231,7 @@ const translations = {
           { number: "50M+", label: "TEU Handled", description: "Containers moved annually" }
         ],
         milestones: [
-          { year: "2010", event: "CarryGO founded in Singapore" },
+          { year: "2010", event: "FreightEase founded in Singapore" },
           { year: "2013", event: "Expanded to 25 countries across Asia Pacific" },
           { year: "2016", event: "Launched digital platform and API services" },
           { year: "2019", event: "Opened European headquarters in Amsterdam" },
@@ -305,7 +305,7 @@ const translations = {
     
     // Header
     'header.searchPlaceholder': 'Buscar servicios, industrias, información y más...',
-    'header.searchTitle': 'Buscar CarryGO',
+    'header.searchTitle': 'Buscar FreightEase',
     'header.noResults': 'No se encontraron resultados',
     'header.popularSearches': 'Búsquedas populares:',
     
@@ -362,7 +362,7 @@ const translations = {
     
     // Hero Section
     'hero.title': 'En el camino, y en casa',
-    'hero.description': 'Prepárate para entregas de carga LTL y FTL fluidas y confiables con CarryGO Ground Freight. Desde almacén hasta transporte de línea hasta entrega a domicilio, movemos tus mercancías a través del continente y a través de fronteras.',
+    'hero.description': 'Prepárate para entregas de carga LTL y FTL fluidas y confiables con FreightEase Ground Freight. Desde almacén hasta transporte de línea hasta entrega a domicilio, movemos tus mercancías a través del continente y a través de fronteras.',
     'hero.subtitle': 'Aprende más sobre nuestros servicios para llegar hasta el final.',
     'hero.primaryButton': 'Contáctanos',
     'hero.secondaryButton': 'Aprende Más - LTL Especializado',
@@ -390,7 +390,7 @@ const translations = {
     
     // Footer
     'footer.newsletter.title': 'Manténgase actualizado',
-    'footer.newsletter.description': 'Reciba las últimas noticias, información y actualizaciones de CarryGO en su bandeja de entrada.',
+    'footer.newsletter.description': 'Reciba las últimas noticias, información y actualizaciones de FreightEase en su bandeja de entrada.',
     'footer.newsletter.placeholder': 'Ingrese su dirección de correo electrónico',
     'footer.newsletter.button': 'Suscribirse',
     'footer.newsletter.joinText': 'Únase a más de 50,000 profesionales de logística que reciben perspectivas semanales',
@@ -406,7 +406,7 @@ const translations = {
     'footer.contact.salesBookings': 'Ventas y Reservas',
     'footer.contact.customerSupport': 'Soporte al Cliente',
     'footer.contact.emergency': 'Emergencias',
-    'footer.contact.email': 'info@CarryGO.com',
+    'footer.contact.email': 'info@FreightEase.com',
     'footer.aboutUs': 'Acerca de Nosotros',
     'footer.contactUs': 'Contáctanos',
     'footer.trackTrace': 'Rastrear y Seguir',
@@ -423,7 +423,7 @@ const translations = {
     'footer.certifications.ctpat': 'Certificado C-TPAT',
     'footer.certifications.iata': 'Miembro IATA',
     'footer.certifications.trustedBy': 'De confianza para más de 10,000 empresas en todo el mundo',
-    'footer.rights': '© 2025 CarryGO. Todos los derechos reservados.',
+    'footer.rights': '© 2025 FreightEase. Todos los derechos reservados.',
     
     // Pages content translations  
     pages: {
@@ -467,9 +467,9 @@ const translations = {
 
       // Company pages  
       aboutUs: {
-        title: "Acerca de CarryGO",
+        title: "Acerca de FreightEase",
         subtitle: "Conectando el comercio global a través de soluciones logísticas innovadoras",
-        description: "Fundada en 2010, CarryGO ha crecido de un proveedor de logística regional a un líder global en soluciones de cadena de suministro. Estamos dedicados a hacer el comercio internacional accesible, eficiente y sostenible para empresas de todo el mundo.",
+        description: "Fundada en 2010, FreightEase ha crecido de un proveedor de logística regional a un líder global en soluciones de cadena de suministro. Estamos dedicados a hacer el comercio internacional accesible, eficiente y sostenible para empresas de todo el mundo.",
         mission: "Simplificar la logística global y empoderar a las empresas para alcanzar nuevos mercados con confianza, confiabilidad y sostenibilidad en el centro de todo lo que hacemos.",
         vision: "Ser el socio logístico más confiable del mundo, habilitando el comercio global sin problemas a través de tecnología innovadora y servicio excepcional.",
         values: [
@@ -497,7 +497,7 @@ const translations = {
           { number: "50M+", label: "TEU Manejados", description: "Contenedores movidos anualmente" }
         ],
         milestones: [
-          { year: "2010", event: "CarryGO fundada en Singapur" },
+          { year: "2010", event: "FreightEase fundada en Singapur" },
           { year: "2013", event: "Expandida a 25 países en Asia Pacífico" },
           { year: "2016", event: "Lanzó plataforma digital y servicios API" },
           { year: "2019", event: "Abrió sede europea en Ámsterdam" },
@@ -569,7 +569,7 @@ const translations = {
     
     // Header
     'header.searchPlaceholder': 'Rechercher services, industries, perspectives et plus...',
-    'header.searchTitle': 'Rechercher CarryGO',
+    'header.searchTitle': 'Rechercher FreightEase',
     'header.noResults': 'Aucun résultat trouvé',
     'header.popularSearches': 'Recherches populaires:',
     
@@ -626,7 +626,7 @@ const translations = {
     
     // Hero Section
     'hero.title': 'Sur la route, et à la maison',
-    'hero.description': 'Soyez prêt pour des livraisons de fret LTL et FTL fluides et fiables avec CarryGO Ground Freight.',
+    'hero.description': 'Soyez prêt pour des livraisons de fret LTL et FTL fluides et fiables avec FreightEase Ground Freight.',
     'hero.subtitle': 'En savoir plus sur nos services pour aller jusqu\'au bout.',
     'hero.primaryButton': 'Nous contacter',
     'hero.secondaryButton': 'En savoir plus - LTL spécialisé',
@@ -654,7 +654,7 @@ const translations = {
     
     // Footer
     'footer.newsletter.title': 'Restez informé',
-    'footer.newsletter.description': 'Recevez les dernières nouvelles et mises à jour de CarryGO dans votre boîte de réception.',
+    'footer.newsletter.description': 'Recevez les dernières nouvelles et mises à jour de FreightEase dans votre boîte de réception.',
     'footer.newsletter.placeholder': 'Entrez votre adresse email',
     'footer.newsletter.button': 'S\'abonner',
     'footer.newsletter.joinText': 'Rejoignez plus de 50 000 professionnels de la logistique qui reçoivent des informations hebdomadaires',
@@ -670,7 +670,7 @@ const translations = {
     'footer.contact.salesBookings': 'Ventes et Réservations',
     'footer.contact.customerSupport': 'Support Client',
     'footer.contact.emergency': 'Urgence',
-    'footer.contact.email': 'info@CarryGO.com',
+    'footer.contact.email': 'info@FreightEase.com',
     'footer.aboutUs': 'À Propos de Nous',
     'footer.contactUs': 'Nous Contacter',
     'footer.trackTrace': 'Suivi & Traçabilité',
@@ -686,7 +686,7 @@ const translations = {
     'footer.certifications.ctpat': 'Certifié C-TPAT',
     'footer.certifications.iata': 'Membre IATA',
     'footer.certifications.trustedBy': 'Approuvé par plus de 10 000 entreprises dans le monde',
-    'footer.rights': '© 2025 CarryGO. Tous droits réservés.',
+    'footer.rights': '© 2025 FreightEase. Tous droits réservés.',
   },
   de: {
     // Navigation
@@ -712,7 +712,7 @@ const translations = {
     
     // Header
     'header.searchPlaceholder': 'Dienstleistungen, Branchen, Einblicke und mehr suchen...',
-    'header.searchTitle': 'CarryGO durchsuchen',
+    'header.searchTitle': 'FreightEase durchsuchen',
     'header.noResults': 'Keine Ergebnisse gefunden',
     'header.popularSearches': 'Beliebte Suchen:',
     
@@ -769,7 +769,7 @@ const translations = {
     
     // Hero Section
     'hero.title': 'Unterwegs und zu Hause',
-    'hero.description': 'Seien Sie bereit für nahtlose und zuverlässige LTL- und FTL-Frachtzustellungen mit CarryGO Ground Freight.',
+    'hero.description': 'Seien Sie bereit für nahtlose und zuverlässige LTL- und FTL-Frachtzustellungen mit FreightEase Ground Freight.',
     'hero.subtitle': 'Erfahren Sie mehr über unsere Dienstleistungen.',
     'hero.primaryButton': 'Kontaktiere uns',
     'hero.secondaryButton': 'Mehr erfahren - Spezialisierte LTL',
@@ -797,7 +797,7 @@ const translations = {
     
     // Footer
     'footer.newsletter.title': 'Bleiben Sie auf dem Laufenden',
-    'footer.newsletter.description': 'Erhalten Sie die neuesten Nachrichten und Updates von CarryGO in Ihrem Posteingang.',
+    'footer.newsletter.description': 'Erhalten Sie die neuesten Nachrichten und Updates von FreightEase in Ihrem Posteingang.',
     'footer.newsletter.placeholder': 'Geben Sie Ihre E-Mail-Adresse ein',
     'footer.newsletter.button': 'Abonnieren',
     'footer.newsletter.joinText': 'Mehr als 50.000 Logistikprofis erhalten wöchentliche Einblicke',
@@ -813,7 +813,7 @@ const translations = {
     'footer.contact.salesBookings': 'Vertrieb & Buchungen',
     'footer.contact.customerSupport': 'Kundensupport',
     'footer.contact.emergency': 'Notfall',
-    'footer.contact.email': 'info@CarryGO.com',
+    'footer.contact.email': 'info@FreightEase.com',
     'footer.aboutUs': 'Über Uns',
     'footer.contactUs': 'Kontakt',
     'footer.trackTrace': 'Verfolgen & Nachverfolgen',
@@ -830,7 +830,7 @@ const translations = {
     'footer.certifications.ctpat': 'C-TPAT Zertifiziert',
     'footer.certifications.iata': 'IATA Mitglied',
     'footer.certifications.trustedBy': 'Vertraut von über 10.000 Unternehmen weltweit',
-    'footer.rights': '© 2025 CarryGO. Alle Rechte vorbehalten.',
+    'footer.rights': '© 2025 FreightEase. Alle Rechte vorbehalten.',
   },
   zh: {
     // Navigation
@@ -856,7 +856,7 @@ const translations = {
     
     // Header
     'header.searchPlaceholder': '搜索服务、行业、洞察等...',
-    'header.searchTitle': '搜索 CarryGO',
+    'header.searchTitle': '搜索 FreightEase',
     'header.noResults': '未找到结果',
     'header.popularSearches': '热门搜索:',
     
@@ -913,7 +913,7 @@ const translations = {
     
     // Hero Section
     'hero.title': '在路上，在家中',
-    'hero.description': '使用 CarryGO 陆运货运，为无缝可靠的 LTL 和 FTL 货运交付做好准备。',
+    'hero.description': '使用 FreightEase 陆运货运，为无缝可靠的 LTL 和 FTL 货运交付做好准备。',
     'hero.subtitle': '了解更多关于我们的服务。',
     'hero.primaryButton': '联系我们',
     'hero.secondaryButton': '了解更多 - 专业 LTL',
@@ -941,7 +941,7 @@ const translations = {
     
     // Footer
     'footer.newsletter.title': '保持更新',
-    'footer.newsletter.description': '在您的收件箱中获取 CarryGO 的最新新闻和更新。',
+    'footer.newsletter.description': '在您的收件箱中获取 FreightEase 的最新新闻和更新。',
     'footer.newsletter.placeholder': '输入您的邮箱地址',
     'footer.newsletter.button': '订阅',
     'footer.newsletter.joinText': '加入50,000多位物流专业人员，获取每周见解',
@@ -957,7 +957,7 @@ const translations = {
     'footer.contact.salesBookings': '销售和预订',
     'footer.contact.customerSupport': '客户支持',
     'footer.contact.emergency': '紧急联系',
-    'footer.contact.email': 'info@CarryGO.com',
+    'footer.contact.email': 'info@FreightEase.com',
     'footer.aboutUs': '关于我们',
     'footer.contactUs': '联系我们',
     'footer.trackTrace': '跟踪追溯',
@@ -974,7 +974,7 @@ const translations = {
     'footer.certifications.iso14001': 'ISO 14001:2015',
     'footer.certifications.ctpat': 'C-TPAT 认证',
     'footer.certifications.iata': 'IATA 会员',
-    'footer.rights': '© 2025 CarryGO. 版权所有。',
+    'footer.rights': '© 2025 FreightEase. 版权所有。',
   },
   ja: {
     // Navigation
@@ -1000,7 +1000,7 @@ const translations = {
     
     // Header
     'header.searchPlaceholder': 'サービス、業界、インサイトなどを検索...',
-    'header.searchTitle': 'CarryGO を検索',
+    'header.searchTitle': 'FreightEase を検索',
     'header.noResults': '結果が見つかりませんでした',
     'header.popularSearches': '人気の検索:',
     
@@ -1057,7 +1057,7 @@ const translations = {
     
     // Hero Section
     'hero.title': '道路で、そして自宅で',
-    'hero.description': 'CarryGO Ground Freight でシームレスで信頼性の高い LTL および FTL 貨物配送の準備をしてください。',
+    'hero.description': 'FreightEase Ground Freight でシームレスで信頼性の高い LTL および FTL 貨物配送の準備をしてください。',
     'hero.subtitle': '私たちのサービスについて詳しく学んでください。',
     'hero.primaryButton': 'お問い合わせ',
     'hero.secondaryButton': '詳細を見る - 専門 LTL',
@@ -1085,7 +1085,7 @@ const translations = {
     
     // Footer
     'footer.newsletter.title': '最新情報を受け取る',
-    'footer.newsletter.description': 'CarryGO の最新ニュースと更新をあなたの受信箱で受け取ってください。',
+    'footer.newsletter.description': 'FreightEase の最新ニュースと更新をあなたの受信箱で受け取ってください。',
     'footer.newsletter.placeholder': 'メールアドレスを入力してください',
     'footer.newsletter.button': '購読する',
     'footer.newsletter.joinText': '50,000人以上の物流プロフェッショナルが毎週のインサイトを受け取っています',
@@ -1101,7 +1101,7 @@ const translations = {
     'footer.contact.salesBookings': '営業・予約',
     'footer.contact.customerSupport': 'カスタマーサポート',
     'footer.contact.emergency': '緊急連絡先',
-    'footer.contact.email': 'info@CarryGO.com',
+    'footer.contact.email': 'info@FreightEase.com',
     'footer.aboutUs': '私たちについて',
     'footer.contactUs': 'お問い合わせ',
     'footer.trackTrace': '追跡・トレース',
@@ -1118,7 +1118,7 @@ const translations = {
     'footer.certifications.iso14001': 'ISO 14001:2015',
     'footer.certifications.ctpat': 'C-TPAT認証',
     'footer.certifications.iata': 'IATA会員',
-    'footer.rights': '© 2025 CarryGO. すべての権利予約済み。',
+    'footer.rights': '© 2025 FreightEase. すべての権利予約済み。',
   }
 };
 
@@ -1127,7 +1127,7 @@ export const LanguageProvider: React.FC<LanguageProviderProps> = ({ children }) 
 
   // Load language from localStorage on mount
   useEffect(() => {
-    const savedLanguage = localStorage.getItem('CarryGO-language');
+    const savedLanguage = localStorage.getItem('FreightEase-language');
     if (savedLanguage) {
       setLanguageState(savedLanguage);
     }
@@ -1135,7 +1135,7 @@ export const LanguageProvider: React.FC<LanguageProviderProps> = ({ children }) 
 
   const setLanguage = (newLanguage: string) => {
     setLanguageState(newLanguage);
-    localStorage.setItem('CarryGO-language', newLanguage);
+    localStorage.setItem('FreightEase-language', newLanguage);
     
     // Update document language attribute
     document.documentElement.lang = newLanguage;

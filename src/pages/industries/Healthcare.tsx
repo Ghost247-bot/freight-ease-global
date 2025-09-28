@@ -15,9 +15,11 @@ import {
   Truck,
   AlertTriangle
 } from 'lucide-react';
+import { useNavigate } from 'react-router-dom';
 
 const HealthcareContent = () => {
   const { language, setLanguage } = useLanguage();
+  const navigate = useNavigate();
 
   const content = {
     en: {
@@ -79,11 +81,9 @@ const HealthcareContent = () => {
               <p className="text-xl text-neutral">{t.subtitle}</p>
               <p className="text-lg text-neutral max-w-3xl mx-auto">{t.description}</p>
               
-              <div className="flex flex-col sm:flex-row gap-4 justify-center pt-6">
-                <Button size="lg" className="bg-red-600 hover:bg-red-700 text-white">
-                  Get Healthcare Quote <ArrowRight className="w-5 h-5 ml-2" />
-                </Button>
-                <Button size="lg" variant="outline">Emergency Services</Button>
+              <div className="flex flex-wrap justify-center gap-4">
+                <Button size="lg" variant="outline" onClick={() => navigate('/support/contact-us')}>Emergency Services</Button>
+                <Button size="lg" onClick={() => navigate('/support/contact-us')}>Get Quote</Button>
               </div>
             </div>
           </div>
@@ -115,7 +115,7 @@ const HealthcareContent = () => {
                         </div>
                       ))}
                     </div>
-                    <Button variant="outline" className="w-full">Learn More</Button>
+                    <Button variant="outline" className="w-full" onClick={() => navigate('/services/healthcare')}>Learn More</Button>
                   </CardContent>
                 </Card>
               ))}

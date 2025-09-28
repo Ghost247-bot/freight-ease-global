@@ -105,8 +105,9 @@ export function CreateShipmentModal({ onShipmentCreated }: CreateShipmentModalPr
       
       setIsOpen(false);
       onShipmentCreated();
-    } catch (error: any) {
-      toast.error(error.message || 'Failed to create shipment');
+    } catch (error: unknown) {
+      const errorMessage = error instanceof Error ? error.message : 'Failed to create shipment';
+      toast.error(errorMessage);
     } finally {
       setLoading(false);
     }

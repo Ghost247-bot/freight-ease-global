@@ -21,7 +21,7 @@ interface FeaturesSectionProps {
 
 const content = {
   en: {
-    title: "Why Choose CarryGO?",
+    title: "Why Choose FreightEase?",
     subtitle: "Advanced technology and human expertise working together to deliver exceptional logistics solutions",
     features: [
       {
@@ -62,7 +62,7 @@ const content = {
     cta: "Discover Our Platform"
   },
   es: {
-    title: "¿Por Qué Elegir CarryGO?",
+    title: "¿Por Qué Elegir FreightEase?",
     subtitle: "Tecnología avanzada y experiencia humana trabajando juntas para ofrecer soluciones logísticas excepcionales",
     features: [
       {

@@ -3,6 +3,7 @@ import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { LifeBuoy, BookOpen, GraduationCap, ArrowRight, X } from 'lucide-react';
 import { useLanguage } from '@/components/LanguageProvider';
+import { useNavigate } from 'react-router-dom';
 
 interface MaerskServiceCardsProps {
   language: string;
@@ -10,6 +11,7 @@ interface MaerskServiceCardsProps {
 
 export const MaerskServiceCards: React.FC<MaerskServiceCardsProps> = ({ language }) => {
   const { t } = useLanguage();
+  const navigate = useNavigate();
 
   return (
     <section className="py-16 bg-gray-50">
@@ -33,6 +35,7 @@ export const MaerskServiceCards: React.FC<MaerskServiceCardsProps> = ({ language
 
               <Button 
                 className="bg-black hover:bg-gray-800 text-white w-full justify-between group"
+                onClick={() => navigate('/services')}
               >
                 <span>{t('serviceCards.howToStart.button')}</span>
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
@@ -63,6 +66,7 @@ export const MaerskServiceCards: React.FC<MaerskServiceCardsProps> = ({ language
 
               <Button 
                 className="bg-black hover:bg-gray-800 text-white w-full justify-between group"
+                onClick={() => navigate('/booking')}
               >
                 <span>{t('serviceCards.readyToBook.button')}</span>
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
@@ -94,6 +98,7 @@ export const MaerskServiceCards: React.FC<MaerskServiceCardsProps> = ({ language
 
               <Button 
                 className="bg-black hover:bg-gray-800 text-white w-full justify-between group"
+                onClick={() => navigate('/insights')}
               >
                 <span>{t('serviceCards.becomeExpert.button')}</span>
                 <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />

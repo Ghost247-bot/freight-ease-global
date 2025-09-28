@@ -26,7 +26,7 @@ export const DownloadModal: React.FC<DownloadModalProps> = ({
   trigger, 
   title = 'Download Resource',
   downloadType = 'report',
-  fileName = 'CarryGO-Report.pdf'
+  fileName = 'FreightEase-Report.pdf'
 }) => {
   const { language } = useLanguage();
   const { toast } = useToast();
@@ -206,7 +206,7 @@ export const DownloadModal: React.FC<DownloadModalProps> = ({
             </div>
             
             <div className="text-xs text-neutral">
-              By downloading, you agree to receive occasional marketing communications from CarryGO. 
+              By downloading, you agree to receive occasional marketing communications from FreightEase. 
               We respect your privacy and won't spam you.
             </div>
             

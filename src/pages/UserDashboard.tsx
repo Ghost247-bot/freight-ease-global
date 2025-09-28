@@ -10,6 +10,7 @@ import { ShipmentCard } from '@/components/ShipmentCard';
 import { ShipmentDetailsModal } from '@/components/ShipmentDetailsModal';
 import { DashboardHeader } from '@/components/DashboardHeader';
 import { Footer } from '@/components/Footer';
+import { UserBanner } from '@/components/UserBanner';
 import { 
   Package, 
   Truck, 
@@ -146,6 +147,9 @@ export default function UserDashboard() {
       <DashboardHeader />
 
       <main className="max-w-7xl mx-auto px-3 sm:px-4 lg:px-8 py-4 sm:py-8">
+        {/* User Banners */}
+        <UserBanner />
+        
         {/* Stats Grid */}
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-6 mb-6 sm:mb-8">
           <Card className="hover:shadow-md transition-shadow">

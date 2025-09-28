@@ -75,18 +75,26 @@ const AirCargo = () => {
       
       <main className="pt-20">
         {/* Hero Section */}
-        <section className="py-20 bg-gradient-light">
-          <div className="container mx-auto px-4">
+        <section className="py-20 bg-gradient-light relative overflow-hidden">
+          {/* Animated decorative planes */}
+          <Plane className="hidden md:block absolute -left-6 top-10 w-10 h-10 text-ocean/30 animate-float" />
+          <Plane className="hidden md:block absolute right-10 top-6 w-8 h-8 text-ocean/20 animate-float" style={{ transform: 'rotate(15deg)', animationDelay: '0.8s' }} />
+          <Plane className="hidden md:block absolute left-1/3 -bottom-4 w-12 h-12 text-ocean/20 animate-float" style={{ transform: 'rotate(-10deg)', animationDelay: '1.6s' }} />
+
+          {/* Animated background overlay */}
+          <div className="absolute inset-0 pointer-events-none animate-gradient opacity-60" />
+
+          <div className="container mx-auto px-4 relative">
             <div className="max-w-4xl mx-auto text-center space-y-6">
-              <Badge className="bg-ocean text-white">Air Cargo</Badge>
-              <h1 className="text-5xl font-bold text-ocean">{t.title}</h1>
-              <p className="text-xl text-neutral">{t.subtitle}</p>
-              <p className="text-lg text-neutral max-w-3xl mx-auto">{t.description}</p>
+              <Badge className="bg-ocean text-white animate-glow">Air Cargo</Badge>
+              <h1 className="text-5xl font-bold text-ocean animate-slide-up">{t.title}</h1>
+              <p className="text-xl text-neutral animate-slide-up" style={{ animationDelay: '0.08s' }}>{t.subtitle}</p>
+              <p className="text-lg text-neutral max-w-3xl mx-auto animate-slide-up" style={{ animationDelay: '0.16s' }}>{t.description}</p>
               
-              <div className="flex flex-col sm:flex-row gap-4 justify-center pt-6">
+              <div className="flex flex-col sm:flex-row gap-4 justify-center pt-6 animate-slide-up" style={{ animationDelay: '0.24s' }}>
                 <QuoteModal 
                   trigger={
-                    <Button size="lg" className="bg-ocean hover:bg-ocean/90">
+                    <Button size="lg" className="bg-ocean hover:bg-ocean/90 hover-scale">
                       Get Quote
                       <ArrowRight className="w-5 h-5 ml-2" />
                     </Button>
@@ -94,9 +102,29 @@ const AirCargo = () => {
                   serviceType="Air Cargo"
                   title="Get Air Cargo Quote"
                 />
-                <Button size="lg" variant="outline" onClick={() => navigate('/air-services')}>
+                <Button size="lg" variant="outline" className="hover-scale" onClick={() => navigate('/air-services')}>
                   View Services
                 </Button>
+              </div>
+
+              {/* Animated route line under hero */}
+              <div className="pt-8">
+                <svg viewBox="0 0 600 60" className="w-full max-w-3xl mx-auto">
+                  <defs>
+                    <linearGradient id="route" x1="0" x2="1">
+                      <stop offset="0%" stopColor="hsl(186 100% 42%)" />
+                      <stop offset="100%" stopColor="hsl(120 40% 20%)" />
+                    </linearGradient>
+                  </defs>
+                  <path
+                    d="M10,50 C150,10 300,90 590,20"
+                    fill="none"
+                    stroke="url(#route)"
+                    strokeWidth="3"
+                    strokeDasharray="12 10"
+                    className="animate-dash"
+                  />
+                </svg>
               </div>
             </div>
           </div>

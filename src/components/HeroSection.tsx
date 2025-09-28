@@ -15,7 +15,7 @@ const content = {
   en: {
     title: "Global Logistics Solutions",
     subtitle: "Connecting your business to the world",
-    description: "CarryGO delivers seamless container shipping, freight solutions, and supply chain management across 130+ countries. Track your cargo, book shipments, and optimize your logistics with our integrated platform.",
+    description: "FreightEase delivers seamless container shipping, freight solutions, and supply chain management across 130+ countries. Track your cargo, book shipments, and optimize your logistics with our integrated platform.",
     cta1: "Get Started",
     cta2: "Watch Demo",
     trackPlaceholder: "Enter container/B/L number",
@@ -31,7 +31,7 @@ const content = {
   es: {
     title: "Soluciones Logísticas Globales",
     subtitle: "Conectando su negocio con el mundo",
-    description: "CarryGO ofrece transporte marítimo de contenedores, soluciones de carga y gestión de cadena de suministro en más de 130 países. Rastree su carga, reserve envíos y optimice su logística.",
+    description: "FreightEase ofrece transporte marítimo de contenedores, soluciones de carga y gestión de cadena de suministro en más de 130 países. Rastree su carga, reserve envíos y optimice su logística.",
     cta1: "Comenzar",
     cta2: "Ver Demo",
     trackPlaceholder: "Ingrese número de contenedor/B/L",
@@ -47,7 +47,7 @@ const content = {
   fr: {
     title: "Solutions Logistiques Mondiales",
     subtitle: "Connecter votre entreprise au monde",
-    description: "CarryGO offre un transport maritime de conteneurs, des solutions de fret et une gestion de chaîne d'approvisionnement dans plus de 130 pays.",
+    description: "FreightEase offre un transport maritime de conteneurs, des solutions de fret et une gestion de chaîne d'approvisionnement dans plus de 130 pays.",
     cta1: "Commencer",
     cta2: "Voir Démo",
     trackPlaceholder: "Entrez le numéro de conteneur/B/L",
@@ -67,8 +67,9 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ language }) => {
   const navigate = useNavigate();
 
   const handleWatchDemo = () => {
-    // Open demo video or navigate to demo page
-    window.open('https://www.youtube.com/watch?v=demo', '_blank');
+    // Open demo modal instead of external URL
+    // For now, redirect to a demo page or open a demo modal
+    window.open('/demo', '_blank');
   };
 
   return (

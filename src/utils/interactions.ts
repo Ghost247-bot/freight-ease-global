@@ -29,11 +29,11 @@ export const handleEmailClick = (email: string, subject?: string, body?: string)
 
 export const handleSocialMediaClick = (platform: string, handle?: string) => {
   const socialUrls = {
-    facebook: 'https://facebook.com/CarryGO',
-    twitter: 'https://twitter.com/CarryGO',
-    linkedin: 'https://linkedin.com/company/CarryGO',
-    instagram: 'https://instagram.com/CarryGO',
-    youtube: 'https://youtube.com/@CarryGO'
+    facebook: 'https://facebook.com/FreightEase',
+    twitter: 'https://twitter.com/FreightEase',
+    linkedin: 'https://linkedin.com/company/FreightEase',
+    instagram: 'https://instagram.com/FreightEase',
+    youtube: 'https://youtube.com/@FreightEase'
   };
 
   const url = handle ? `${socialUrls[platform as keyof typeof socialUrls]}/${handle}` : socialUrls[platform as keyof typeof socialUrls];
@@ -58,7 +58,7 @@ export const handleChatSupport = () => {
   // In a real app, this would open a chat widget or redirect to support
   if (typeof window !== 'undefined') {
     // For demo purposes, show an alert
-    alert('Live chat support would open here. For now, please contact us at support@CarryGO.com');
+    alert('Live chat support would open here. For now, please contact us at support@FreightEase.com');
   }
 };
 

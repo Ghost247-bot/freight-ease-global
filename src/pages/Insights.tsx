@@ -139,7 +139,7 @@ const Insights = () => {
         {/* Hero Section */}
         <section className="py-16 bg-gradient-to-br from-primary/5 to-accent/5">
           <div className="container mx-auto px-4">
-            <div className="max-w-4xl mx-auto text-center">
+            <div className="max-w-4xl mx-auto text-center hero-animated-group">
               <Badge variant="secondary" className="mb-4">Industry Intelligence</Badge>
               <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
                 Logistics Insights & Intelligence

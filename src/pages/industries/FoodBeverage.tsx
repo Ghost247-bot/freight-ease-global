@@ -16,9 +16,11 @@ import {
   ArrowRight,
   Phone
 } from "lucide-react";
+import { useNavigate } from "react-router-dom";
 
 const FoodBeverageContent = () => {
   const { language, setLanguage } = useLanguage();
+  const navigate = useNavigate();
 
   const services = [
     {
@@ -65,11 +67,8 @@ const FoodBeverageContent = () => {
                 transport, cold chain management, and full regulatory compliance.
               </p>
               <div className="flex flex-wrap justify-center gap-4">
-                <Button size="lg">Get Quote</Button>
-                <Button variant="outline" size="lg">
-                  <Phone className="w-4 h-4 mr-2" />
-                  Speak to Expert
-                </Button>
+                <Button size="lg" onClick={() => navigate('/support/contact-us')}>Get Quote</Button>
+                <Button variant="outline" size="lg" onClick={() => navigate('/case-studies/food-beverage')}>View Case Studies</Button>
               </div>
             </div>
           </div>

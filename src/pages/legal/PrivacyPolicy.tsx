@@ -93,9 +93,9 @@ const PrivacyPolicyContent = () => {
         title: "Contact Us About Privacy",
         description: "If you have questions about this Privacy Policy or our data practices, please contact us:",
         methods: [
-          { label: "Email", value: "privacy@CarryGO.com" },
+          { label: "Email", value: "privacy@FreightEase.com" },
           { label: "Phone", value: "+1 (800) 123-4567" },
-          { label: "Mail", value: "CarryGO Privacy Office, 123 Marina Bay Street, Singapore 018936" }
+          { label: "Mail", value: "FreightEase Privacy Office, 123 Marina Bay Street, Singapore 018936" }
         ]
       },
       

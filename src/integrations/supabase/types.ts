@@ -148,6 +148,54 @@ export type Database = {
         }
         Relationships: []
       }
+      banners: {
+        Row: {
+          id: string
+          title: string
+          content: string
+          banner_type: Database["public"]["Enums"]["banner_type"]
+          is_active: boolean
+          start_date: string | null
+          end_date: string | null
+          target_audience: Database["public"]["Enums"]["target_audience"]
+          target_user_ids: string[] | null
+          priority: number
+          created_at: string
+          updated_at: string
+          created_by: string | null
+        }
+        Insert: {
+          id?: string
+          title: string
+          content: string
+          banner_type?: Database["public"]["Enums"]["banner_type"]
+          is_active?: boolean
+          start_date?: string | null
+          end_date?: string | null
+          target_audience?: Database["public"]["Enums"]["target_audience"]
+          target_user_ids?: string[] | null
+          priority?: number
+          created_at?: string
+          updated_at?: string
+          created_by?: string | null
+        }
+        Update: {
+          id?: string
+          title?: string
+          content?: string
+          banner_type?: Database["public"]["Enums"]["banner_type"]
+          is_active?: boolean
+          start_date?: string | null
+          end_date?: string | null
+          target_audience?: Database["public"]["Enums"]["target_audience"]
+          target_user_ids?: string[] | null
+          priority?: number
+          created_at?: string
+          updated_at?: string
+          created_by?: string | null
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
@@ -189,6 +237,8 @@ export type Database = {
     }
     Enums: {
       app_role: "admin" | "user"
+      banner_type: "info" | "warning" | "success" | "error" | "promotion"
+      target_audience: "all" | "new_users" | "returning_users" | "premium_users"
     }
     CompositeTypes: {
       [_ in never]: never
@@ -317,6 +367,8 @@ export const Constants = {
   public: {
     Enums: {
       app_role: ["admin", "user"],
+      banner_type: ["info", "warning", "success", "error", "promotion"],
+      target_audience: ["all", "new_users", "returning_users", "premium_users", "specific_users"],
     },
   },
 } as const

@@ -19,9 +19,11 @@ import {
   Building,
   Zap
 } from "lucide-react";
+import { useNavigate } from "react-router-dom";
 
 const IndustryReportsContent = () => {
   const { language, setLanguage } = useLanguage();
+  const navigate = useNavigate();
 
   const featuredReports = [
     {
@@ -32,7 +34,8 @@ const IndustryReportsContent = () => {
       pages: 128,
       downloads: "2.3K",
       type: "Annual Report",
-      featured: true
+      featured: true,
+      id: "report-1"
     },
     {
       title: "Digital Transformation in Supply Chain",
@@ -42,7 +45,8 @@ const IndustryReportsContent = () => {
       pages: 85,
       downloads: "1.8K",
       type: "Industry Study",
-      featured: true
+      featured: true,
+      id: "report-2"
     },
     {
       title: "Sustainability Metrics & ESG in Logistics",
@@ -52,7 +56,8 @@ const IndustryReportsContent = () => {
       pages: 67,
       downloads: "1.5K",
       type: "ESG Report",
-      featured: true
+      featured: true,
+      id: "report-3"
     }
   ];
 
@@ -62,42 +67,48 @@ const IndustryReportsContent = () => {
       category: "E-commerce",
       date: "October 2024",
       pages: 42,
-      type: "Trend Report"
+      type: "Trend Report",
+      id: "report-4"
     },
     {
       title: "Cold Chain Logistics Market Analysis",
       category: "Specialized",
       date: "September 2024",
       pages: 35,
-      type: "Market Report"
+      type: "Market Report",
+      id: "report-5"
     },
     {
       title: "Cross-border Trade Regulations Update",
       category: "Regulatory",
       date: "August 2024",
       pages: 28,
-      type: "Regulatory Guide"
+      type: "Regulatory Guide",
+      id: "report-6"
     },
     {
       title: "Warehouse Automation ROI Study",
       category: "Technology",
       date: "August 2024",
       pages: 51,
-      type: "ROI Analysis"
+      type: "ROI Analysis",
+      id: "report-7"
     },
     {
       title: "Last-Mile Delivery Innovation Report",
       category: "Innovation",
       date: "July 2024",
       pages: 39,
-      type: "Innovation Study"
+      type: "Innovation Study",
+      id: "report-8"
     },
     {
       title: "Freight Rate Forecast Q4 2024",
       category: "Pricing",
       date: "July 2024",
       pages: 24,
-      type: "Forecast"
+      type: "Forecast",
+      id: "report-9"
     }
   ];
 
@@ -109,6 +120,11 @@ const IndustryReportsContent = () => {
     { name: "Regulatory", icon: FileText, count: 6 },
     { name: "Innovation", icon: BookOpen, count: 9 }
   ];
+
+  const handleDownloadReport = (reportId: string) => {
+    console.log(`Downloading report with ID: ${reportId}`);
+    // Implement actual download logic here
+  };
 
   return (
     <div className="min-h-screen bg-background">
@@ -225,8 +241,8 @@ const IndustryReportsContent = () => {
                     <div className="flex items-center justify-between">
                       <span className="text-sm text-muted-foreground">{report.downloads} downloads</span>
                       <div className="flex gap-2">
-                        <Button variant="outline" size="sm">Preview</Button>
-                        <Button size="sm">
+                        <Button variant="outline" size="sm" onClick={() => window.open(`/reports/${report.id}/preview`, '_blank')}>Preview</Button>
+                        <Button size="sm" onClick={() => handleDownloadReport(report.id)}>
                           <Download className="w-4 h-4 mr-1" />
                           Download
                         </Button>
@@ -244,7 +260,7 @@ const IndustryReportsContent = () => {
           <div className="container mx-auto px-4">
             <div className="flex items-center justify-between mb-8">
               <h2 className="text-3xl font-bold">All Reports</h2>
-              <Button variant="outline">
+              <Button variant="outline" onClick={() => navigate('/insights/industry-reports/all')}>
                 View All (60+ Reports)
               </Button>
             </div>
@@ -271,7 +287,7 @@ const IndustryReportsContent = () => {
                           {report.pages}p
                         </div>
                       </div>
-                      <Button variant="ghost" size="sm">
+                      <Button variant="ghost" size="sm" onClick={() => handleDownloadReport(report.id)}>
                         <Download className="w-4 h-4" />
                       </Button>
                     </div>
@@ -291,11 +307,11 @@ const IndustryReportsContent = () => {
               newsletter for exclusive insights and early access to premium content.
             </p>
             <div className="flex flex-wrap justify-center gap-4">
-              <Button variant="secondary" size="lg">
+              <Button variant="secondary" size="lg" onClick={() => navigate('/newsletter/subscribe')}>
                 <Clock className="w-4 h-4 mr-2" />
                 Subscribe to Updates
               </Button>
-              <Button variant="outline" size="lg" className="border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary">
+              <Button variant="outline" size="lg" className="border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary" onClick={() => navigate('/support/contact-us')}>
                 <Users className="w-4 h-4 mr-2" />
                 Partner with Our Research Team
               </Button>

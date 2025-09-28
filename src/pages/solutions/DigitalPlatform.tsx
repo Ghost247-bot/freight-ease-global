@@ -18,9 +18,11 @@ import {
   Truck,
   Package
 } from "lucide-react";
+import { useNavigate } from "react-router-dom";
 
 const DigitalPlatformContent = () => {
   const { language, setLanguage } = useLanguage();
+  const navigate = useNavigate();
 
   const features = [
     {
@@ -100,7 +102,7 @@ const DigitalPlatformContent = () => {
         {/* Hero Section */}
         <section className="py-16 bg-gradient-to-br from-primary/5 to-accent/5">
           <div className="container mx-auto px-4">
-            <div className="max-w-4xl mx-auto text-center">
+            <div className="max-w-4xl mx-auto text-center hero-animated-group">
               <Badge variant="secondary" className="mb-4">Digital Platform</Badge>
               <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
                 Your Digital Logistics Command Center
@@ -110,11 +112,8 @@ const DigitalPlatformContent = () => {
                 Book, track, manage, and optimize all your shipments from one unified interface.
               </p>
               <div className="flex flex-wrap justify-center gap-4">
-                <Button size="lg">Start Free Trial</Button>
-                <Button variant="outline" size="lg">
-                  <Monitor className="w-4 h-4 mr-2" />
-                  Watch Demo
-                </Button>
+                <Button size="lg" onClick={() => navigate('/demo')}>Start Free Trial</Button>
+                <Button variant="outline" size="lg" onClick={() => navigate('/support/contact-us')}>Schedule Demo</Button>
               </div>
             </div>
           </div>

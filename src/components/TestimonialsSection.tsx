@@ -14,7 +14,7 @@ interface TestimonialsSectionProps {
 const content = {
   en: {
     title: "Trusted by Industry Leaders",
-    subtitle: "See what our customers say about CarryGO's logistics solutions",
+    subtitle: "See what our customers say about FreightEase's logistics solutions",
     testimonials: [
       {
         name: "Sarah Chen",
@@ -22,7 +22,7 @@ const content = {
         company: "TechFlow Industries",
         avatar: "SC",
         rating: 5,
-        quote: "CarryGO has transformed our global logistics operations. Their platform gives us complete visibility and control over our supply chain, reducing costs by 20% while improving delivery times.",
+        quote: "FreightEase has transformed our global logistics operations. Their platform gives us complete visibility and control over our supply chain, reducing costs by 20% while improving delivery times.",
         industry: "Technology"
       },
       {
@@ -31,7 +31,7 @@ const content = {
         company: "Global Retail Corp",
         avatar: "MR",
         rating: 5,
-        quote: "The level of service and attention to detail is exceptional. CarryGO's team handled our complex multi-modal shipments across 15 countries flawlessly.",
+        quote: "The level of service and attention to detail is exceptional. FreightEase's team handled our complex multi-modal shipments across 15 countries flawlessly.",
         industry: "Retail"
       },
       {
@@ -40,7 +40,7 @@ const content = {
         company: "MedDevice Solutions",
         avatar: "AP",
         rating: 5,
-        quote: "In the medical device industry, timing is critical. CarryGO's temperature-controlled logistics and real-time tracking ensure our products reach patients safely and on time.",
+        quote: "In the medical device industry, timing is critical. FreightEase's temperature-controlled logistics and real-time tracking ensure our products reach patients safely and on time.",
         industry: "Healthcare"
       },
       {
@@ -49,7 +49,7 @@ const content = {
         company: "AutoParts Global",
         avatar: "JT",
         rating: 5,
-        quote: "CarryGO streamlined our automotive parts supply chain across three continents. Their predictive analytics help us avoid delays and optimize inventory levels.",
+        quote: "FreightEase streamlined our automotive parts supply chain across three continents. Their predictive analytics help us avoid delays and optimize inventory levels.",
         industry: "Automotive"
       },
       {
@@ -58,7 +58,7 @@ const content = {
         company: "EuroTrade Alliance",
         avatar: "IH",
         rating: 5,
-        quote: "Exceptional customs clearance expertise and documentation support. CarryGO makes international trade compliance simple and efficient.",
+        quote: "Exceptional customs clearance expertise and documentation support. FreightEase makes international trade compliance simple and efficient.",
         industry: "Trade"
       },
       {
@@ -67,14 +67,14 @@ const content = {
         company: "FreshFood Networks",
         avatar: "DK",
         rating: 5,
-        quote: "Cold chain logistics done right. CarryGO maintains product quality throughout our global food distribution network with 99.9% temperature compliance.",
+        quote: "Cold chain logistics done right. FreightEase maintains product quality throughout our global food distribution network with 99.9% temperature compliance.",
         industry: "Food & Beverage"
       }
     ]
   },
   es: {
     title: "Confiado por Líderes de la Industria",
-    subtitle: "Vea lo que dicen nuestros clientes sobre las soluciones logísticas de CarryGO",
+    subtitle: "Vea lo que dicen nuestros clientes sobre las soluciones logísticas de FreightEase",
     testimonials: [
       {
         name: "Sarah Chen",
@@ -82,7 +82,7 @@ const content = {
         company: "TechFlow Industries",
         avatar: "SC",
         rating: 5,
-        quote: "CarryGO ha transformado nuestras operaciones logísticas globales. Su plataforma nos da visibilidad y control completo sobre nuestra cadena de suministro, reduciendo costos en un 20% mientras mejora los tiempos de entrega.",
+        quote: "FreightEase ha transformado nuestras operaciones logísticas globales. Su plataforma nos da visibilidad y control completo sobre nuestra cadena de suministro, reduciendo costos en un 20% mientras mejora los tiempos de entrega.",
         industry: "Tecnología"
       },
       {
@@ -91,7 +91,7 @@ const content = {
         company: "Global Retail Corp",
         avatar: "MR",
         rating: 5,
-        quote: "El nivel de servicio y atención al detalle es excepcional. El equipo de CarryGO manejó nuestros envíos multimodales complejos a través de 15 países sin problemas.",
+        quote: "El nivel de servicio y atención al detalle es excepcional. El equipo de FreightEase manejó nuestros envíos multimodales complejos a través de 15 países sin problemas.",
         industry: "Retail"
       },
       {
@@ -100,7 +100,7 @@ const content = {
         company: "MedDevice Solutions",
         avatar: "AP",
         rating: 5,
-        quote: "En la industria de dispositivos médicos, el tiempo es crítico. La logística controlada por temperatura de CarryGO y el seguimiento en tiempo real aseguran que nuestros productos lleguen a los pacientes de forma segura y a tiempo.",
+        quote: "En la industria de dispositivos médicos, el tiempo es crítico. La logística controlada por temperatura de FreightEase y el seguimiento en tiempo real aseguran que nuestros productos lleguen a los pacientes de forma segura y a tiempo.",
         industry: "Salud"
       },
       {
@@ -109,7 +109,7 @@ const content = {
         company: "AutoParts Global",
         avatar: "JT",
         rating: 5,
-        quote: "CarryGO optimizó nuestra cadena de suministro de autopartes en tres continentes. Sus análisis predictivos nos ayudan a evitar retrasos y optimizar los niveles de inventario.",
+        quote: "FreightEase optimizó nuestra cadena de suministro de autopartes en tres continentes. Sus análisis predictivos nos ayudan a evitar retrasos y optimizar los niveles de inventario.",
         industry: "Automotriz"
       },
       {
@@ -118,7 +118,7 @@ const content = {
         company: "EuroTrade Alliance",
         avatar: "IH",
         rating: 5,
-        quote: "Experiencia excepcional en despacho de aduanas y soporte de documentación. CarryGO hace que el cumplimiento del comercio internacional sea simple y eficiente.",
+        quote: "Experiencia excepcional en despacho de aduanas y soporte de documentación. FreightEase hace que el cumplimiento del comercio internacional sea simple y eficiente.",
         industry: "Comercio"
       },
       {
@@ -127,7 +127,7 @@ const content = {
         company: "FreshFood Networks",
         avatar: "DK",
         rating: 5,
-        quote: "Logística de cadena de frío bien hecha. CarryGO mantiene la calidad del producto en toda nuestra red de distribución global de alimentos con 99.9% de cumplimiento de temperatura.",
+        quote: "Logística de cadena de frío bien hecha. FreightEase mantiene la calidad del producto en toda nuestra red de distribución global de alimentos con 99.9% de cumplimiento de temperatura.",
         industry: "Alimentos y Bebidas"
       }
     ]
@@ -442,7 +442,7 @@ export const TestimonialsSection: React.FC<TestimonialsSectionProps> = ({ langua
                   <h3 className="text-2xl lg:text-3xl font-bold bg-gradient-to-r from-ocean to-primary bg-clip-text text-transparent">
                     Join Thousands of Satisfied Customers
                   </h3>
-                  <p className="text-gray-600">Experience the difference with CarryGO's industry-leading logistics solutions</p>
+                  <p className="text-gray-600">Experience the difference with FreightEase's industry-leading logistics solutions</p>
                 </div>
                 
                 <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">

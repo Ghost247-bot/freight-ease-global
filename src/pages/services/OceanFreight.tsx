@@ -1,151 +1,100 @@
 import React from 'react';
-import { useNavigate } from 'react-router-dom';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
-import { useLanguage } from '@/components/LanguageProvider';
 import { Button } from '@/components/ui/button';
-import { QuoteModal } from '@/components/QuoteModal';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
-import { 
-  Ship, 
-  Package, 
-  Clock, 
-  Globe,
-  ArrowRight,
-  Anchor,
-  Container,
-  Truck
-} from 'lucide-react';
+import { ArrowRight, Ship, Globe, Clock, Shield, TrendingUp, MapPin, Phone, Calendar } from 'lucide-react';
+import { useNavigate } from 'react-router-dom';
+import { useLanguage } from '@/components/LanguageProvider';
 
 const OceanFreight = () => {
-  const { language, setLanguage, t } = useLanguage();
   const navigate = useNavigate();
+  const { t } = useLanguage();
+  const { language, setLanguage } = useLanguage();
 
-  // Always ensure we have valid content structure
-  const getPageContent = () => {
-    try {
-      const translatedContent = t('pages.oceanFreight') as any;
-      
-      // Check if we got a valid object with the required arrays
-      if (translatedContent && 
-          typeof translatedContent === 'object' && 
-          Array.isArray(translatedContent.services) &&
-          Array.isArray(translatedContent.routes) &&
-          Array.isArray(translatedContent.features)) {
-        return translatedContent;
-      }
-    } catch (error) {
-      console.error('Translation error:', error);
+  const features = [
+    'Global port coverage',
+    'FCL and LCL options',
+    'Real-time tracking',
+    'Customs clearance support',
+    'Insurance coverage',
+    'Flexible scheduling'
+  ];
+
+  const services = [
+    {
+      title: 'Full Container Load (FCL)',
+      description: 'Dedicated containers for large shipments',
+      price: 'From $1,200',
+      transit: '15-30 days'
+    },
+    {
+      title: 'Less than Container Load (LCL)',
+      description: 'Shared containers for smaller shipments',
+      price: 'From $300',
+      transit: '20-35 days'
+    },
+    {
+      title: 'Bulk Cargo',
+      description: 'Specialized handling for bulk materials',
+      price: 'Custom quote',
+      transit: '25-40 days'
     }
+  ];
 
-    // Always return a complete fallback structure
-    return {
-      title: "Ocean Freight Services",
-      subtitle: "Reliable container shipping solutions across all major trade routes",
-      description: "Our ocean freight services provide cost-effective and dependable shipping solutions for businesses of all sizes. With access to major shipping lines and ports worldwide, we ensure your cargo reaches its destination safely and on time.",
-      services: [
-        {
-          title: "Full Container Load (FCL)",
-          description: "Dedicated containers for your exclusive use with maximum security and faster transit times.",
-          features: ["20ft & 40ft containers", "Exclusive use", "Direct loading", "Enhanced security"]
-        },
-        {
-          title: "Less Container Load (LCL)",
-          description: "Cost-effective solution for smaller shipments by sharing container space with other cargo.",
-          features: ["Flexible volumes", "Cost-effective", "Weekly departures", "Consolidated shipping"]
-        },
-        {
-          title: "Break Bulk & Project Cargo",
-          description: "Specialized handling for oversized, heavy, or uniquely shaped cargo that cannot fit in standard containers.",
-          features: ["Heavy lift capability", "Project coordination", "Special equipment", "Door-to-door service"]
-        }
-      ],
-      routes: [
-        { from: "Asia Pacific", to: "North America", transit: "12-16 days" },
-        { from: "Europe", to: "Asia Pacific", transit: "18-25 days" },
-        { from: "North America", to: "Europe", transit: "8-12 days" },
-        { from: "Asia Pacific", to: "Europe", transit: "20-28 days" }
-      ],
-      features: [
-        "Real-time tracking and visibility",
-        "Customs clearance support", 
-        "Door-to-door delivery options",
-        "Temperature-controlled containers",
-        "Cargo insurance coverage",
-        "24/7 customer support"
-      ]
-    };
-  };
-
-  const content = getPageContent();
+  const routes = [
+    { name: 'Asia-Pacific', ports: 45, coverage: '98%' },
+    { name: 'Europe', ports: 38, coverage: '95%' },
+    { name: 'Americas', ports: 32, coverage: '92%' },
+    { name: 'Africa', ports: 28, coverage: '88%' }
+  ];
 
   return (
-    <div className="min-h-screen bg-background">
+    <>
       <Header currentLanguage={language} onLanguageChange={setLanguage} />
-      
-      <main className="pt-20">
+      <div className="min-h-screen bg-gradient-to-br from-green-50 via-white to-green-50">
         {/* Hero Section */}
-        <section className="py-20 bg-gradient-light">
+        <section className="relative bg-gradient-to-r from-green-600 via-green-700 to-green-800 text-white py-20">
           <div className="container mx-auto px-4">
-            <div className="max-w-4xl mx-auto text-center space-y-6">
-              <Badge className="bg-ocean text-white">Ocean Freight</Badge>
-              <h1 className="text-5xl font-bold text-ocean">{content.title}</h1>
-              <p className="text-xl text-neutral">{content.subtitle}</p>
-              <p className="text-lg text-neutral max-w-3xl mx-auto">{content.description}</p>
-              
-              <div className="flex flex-col sm:flex-row gap-4 justify-center pt-6">
-                <QuoteModal 
-                  trigger={
-                    <Button size="lg" className="bg-ocean hover:bg-ocean/90">
-                      {t('common.getQuote') || 'Get Quote'}
-                      <ArrowRight className="w-5 h-5 ml-2" />
-                    </Button>
-                  }
-                  serviceType="Ocean Freight"
-                  title="Get Ocean Freight Quote"
-                />
-                <Button size="lg" variant="outline" onClick={() => navigate('/ocean-routes')}>
-                  View Routes
+            <div className="text-center max-w-4xl mx-auto hero-animated-group">
+              <div className="flex justify-center mb-6">
+                <Ship className="w-20 h-20 text-green-200" />
+              </div>
+              <h1 className="text-5xl font-bold mb-6">Ocean Freight Solutions</h1>
+              <p className="text-xl opacity-90 mb-8 max-w-3xl mx-auto">
+                Reliable ocean freight services connecting global markets with cost-effective, 
+                sustainable shipping solutions across all major trade routes.
+              </p>
+              <div className="flex flex-wrap justify-center gap-4">
+                <Button size="lg" className="bg-white text-green-600 hover:bg-white/90">
+                  Get Ocean Freight Quote <ArrowRight className="w-5 h-5 ml-2" />
+                </Button>
+                <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-green-600" onClick={() => navigate('/coverage-map')}>
+                  View Global Routes
                 </Button>
               </div>
             </div>
           </div>
         </section>
 
-        {/* Services Grid */}
-        <section className="py-20">
+        {/* Features Section */}
+        <section className="py-16">
           <div className="container mx-auto px-4">
-            <div className="text-center mb-16">
-              <h2 className="text-4xl font-bold text-ocean mb-4">Our Ocean Freight Services</h2>
-              <p className="text-xl text-neutral">Comprehensive shipping solutions for every need</p>
+            <div className="text-center mb-12">
+              <h2 className="text-3xl font-bold mb-4">Why Choose Our Ocean Freight?</h2>
+              <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+                Comprehensive ocean freight solutions with global reach and local expertise
+              </p>
             </div>
-            
-            <div className="grid lg:grid-cols-3 gap-8">
-              {content.services.map((service: any, index: number) => (
-                <Card key={index} className="hover:shadow-elegant transition-duration-300">
-                  <CardHeader>
-                    <div className="w-14 h-14 bg-ocean/10 rounded-2xl flex items-center justify-center mb-4">
-                      {index === 0 && <Container className="w-7 h-7 text-ocean" />}
-                      {index === 1 && <Package className="w-7 h-7 text-ocean" />}
-                      {index === 2 && <Ship className="w-7 h-7 text-ocean" />}
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+              {features.map((feature, index) => (
+                <Card key={index} className="text-center hover:shadow-lg transition-shadow">
+                  <CardContent className="p-6">
+                    <div className="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                      <Globe className="w-6 h-6 text-green-600" />
                     </div>
-                    <CardTitle className="text-ocean">{service.title}</CardTitle>
-                  </CardHeader>
-                  <CardContent className="space-y-4">
-                    <p className="text-neutral">{service.description}</p>
-                    <div className="space-y-2">
-                      {(service.features || []).map((feature: string, idx: number) => (
-                        <div key={idx} className="flex items-center space-x-2">
-                          <div className="w-2 h-2 bg-secondary rounded-full"></div>
-                          <span className="text-sm text-neutral">{feature}</span>
-                        </div>
-                      ))}
-                    </div>
-                    <Button variant="outline" className="w-full" onClick={() => {
-                      const routeName = service.title.toLowerCase().replace(/ /g, '-');
-                      navigate(`/services/ocean-freight/${routeName}`);
-                    }}>{t('common.learnMore') || 'Learn More'}</Button>
+                    <h3 className="font-semibold mb-2">{feature}</h3>
                   </CardContent>
                 </Card>
               ))}
@@ -153,31 +102,55 @@ const OceanFreight = () => {
           </div>
         </section>
 
-        {/* Trade Routes */}
-        <section className="py-20 bg-gray-50">
+        {/* Services Section */}
+        <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4">
-            <div className="text-center mb-16">
-              <h2 className="text-4xl font-bold text-ocean mb-4">Major Trade Routes</h2>
-              <p className="text-xl text-neutral">Global coverage with regular sailing schedules</p>
+            <div className="text-center mb-12">
+              <h2 className="text-3xl font-bold mb-4">Ocean Freight Services</h2>
+              <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+                Flexible container options to meet your shipping needs
+              </p>
             </div>
-            
+            <div className="grid md:grid-cols-3 gap-8">
+              {services.map((service, index) => (
+                <Card key={index} className="hover:shadow-lg transition-shadow">
+                  <CardHeader>
+                    <CardTitle className="flex items-center justify-between">
+                      {service.title}
+                      <Badge variant="secondary">{service.transit}</Badge>
+                    </CardTitle>
+                  </CardHeader>
+                  <CardContent>
+                    <p className="text-gray-600 mb-4">{service.description}</p>
+                    <div className="text-2xl font-bold text-green-600 mb-4">{service.price}</div>
+                    <Button className="w-full" onClick={() => navigate('/support/contact-us')}>
+                      Get Quote
+                    </Button>
+                  </CardContent>
+                </Card>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Global Coverage */}
+        <section className="py-16">
+          <div className="container mx-auto px-4">
+            <div className="text-center mb-12">
+              <h2 className="text-3xl font-bold mb-4">Global Port Coverage</h2>
+              <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+                Extensive network covering major trade routes worldwide
+              </p>
+            </div>
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-              {content.routes.map((route: any, index: number) => (
+              {routes.map((route, index) => (
                 <Card key={index} className="text-center">
                   <CardContent className="p-6">
-                    <div className="space-y-3">
-                      <div className="flex items-center justify-center">
-                        <Anchor className="w-6 h-6 text-ocean" />
-                      </div>
-                      <div className="font-semibold text-ocean">{route.from}</div>
-                      <div className="flex items-center justify-center">
-                        <ArrowRight className="w-4 h-4 text-neutral" />
-                      </div>
-                      <div className="font-semibold text-ocean">{route.to}</div>
-                      <div className="text-sm text-neutral flex items-center justify-center space-x-1">
-                        <Clock className="w-4 h-4" />
-                        <span>{route.transit}</span>
-                      </div>
+                    <MapPin className="w-8 h-8 text-green-600 mx-auto mb-3" />
+                    <h3 className="font-semibold mb-2">{route.name}</h3>
+                    <div className="text-sm text-gray-600">
+                      <div>{route.ports} ports</div>
+                      <div>{route.coverage} coverage</div>
                     </div>
                   </CardContent>
                 </Card>
@@ -186,43 +159,26 @@ const OceanFreight = () => {
           </div>
         </section>
 
-        {/* Features List */}
-        <section className="py-20">
-          <div className="container mx-auto px-4">
-            <div className="max-w-4xl mx-auto">
-              <div className="text-center mb-16">
-                <h2 className="text-4xl font-bold text-ocean mb-4">Why Choose Our Ocean Freight?</h2>
-                <p className="text-xl text-neutral">Comprehensive service features for peace of mind</p>
-              </div>
-              
-              <div className="grid md:grid-cols-2 gap-6">
-                {content.features.map((feature: string, index: number) => (
-                  <div key={index} className="flex items-center space-x-4 p-4 bg-gray-50 rounded-lg">
-                    <div className="w-3 h-3 bg-ocean rounded-full"></div>
-                    <span className="text-neutral font-medium">{feature}</span>
-                  </div>
-                ))}
-              </div>
-              
-              <div className="text-center mt-12">
-                <QuoteModal 
-                  trigger={
-                    <Button size="lg" className="bg-ocean hover:bg-ocean/90">
-                      {t('common.requestQuote') || 'Request Quote'} Ocean Freight
-                      <ArrowRight className="w-5 h-5 ml-2" />
-                    </Button>
-                  }
-                  serviceType="Ocean Freight"
-                  title="Request Ocean Freight Quote"
-                />
-              </div>
+        {/* CTA Section */}
+        <section className="py-16 bg-green-600 text-white">
+          <div className="container mx-auto px-4 text-center">
+            <h2 className="text-3xl font-bold mb-4">Ready to Ship by Ocean?</h2>
+            <p className="text-lg opacity-90 mb-8 max-w-2xl mx-auto">
+              Get competitive ocean freight quotes and start your global shipping journey today.
+            </p>
+            <div className="flex flex-wrap justify-center gap-4">
+              <Button size="lg" className="bg-white text-green-600 hover:bg-white/90" onClick={() => navigate('/support/contact-us')}>
+                Get Quote
+              </Button>
+              <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-green-600" onClick={() => navigate('/support/track-trace')}>
+                Track Shipment
+              </Button>
             </div>
           </div>
         </section>
-      </main>
-      
+      </div>
       <Footer />
-    </div>
+    </>
   );
 };
 

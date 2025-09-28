@@ -25,7 +25,12 @@ interface Shipment {
   description: string;
   weight: number;
   cost: number;
-  dimensions: any;
+  dimensions: {
+    length: number;
+    width: number;
+    height: number;
+    unit: string;
+  };
   estimated_delivery: string;
   actual_delivery: string;
   created_at: string;
@@ -79,14 +84,14 @@ export function ShipmentCard({ shipment, onClick }: ShipmentCardProps) {
   };
 
   return (
-    <Card className="hover:shadow-md transition-shadow cursor-pointer" onClick={onClick}>
+    <Card className="hover:shadow-md transition-shadow cursor-pointer overflow-hidden" onClick={onClick}>
       <CardHeader className="pb-3">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-          <CardTitle className="text-base sm:text-lg font-semibold flex items-center gap-2">
+          <CardTitle className="text-base sm:text-lg font-semibold flex items-center gap-2 min-w-0">
             <Package className="h-4 w-4 sm:h-5 sm:w-5 text-primary flex-shrink-0" />
             <span className="truncate">{shipment.tracking_number}</span>
           </CardTitle>
-          <Badge className={`${getStatusColor(shipment.status)} text-xs w-fit`}>
+          <Badge className={`${getStatusColor(shipment.status)} text-xs w-fit flex-shrink-0`}>
             {formatStatus(shipment.status)}
           </Badge>
         </div>
@@ -94,12 +99,16 @@ export function ShipmentCard({ shipment, onClick }: ShipmentCardProps) {
       
       <CardContent className="space-y-3 sm:space-y-4">
         {/* Route */}
-        <div className="flex items-center gap-2 text-xs sm:text-sm">
-          <MapPin className="h-3 w-3 sm:h-4 sm:w-4 text-muted-foreground flex-shrink-0" />
-          <div className="flex-1 min-w-0">
-            <span className="font-medium truncate">{shipment.origin}</span>
-            <span className="text-muted-foreground mx-1 sm:mx-2">→</span>
-            <span className="font-medium truncate">{shipment.destination}</span>
+        <div className="flex items-start gap-2 text-xs sm:text-sm">
+          <MapPin className="h-3 w-3 sm:h-4 sm:w-4 text-muted-foreground flex-shrink-0 mt-0.5" />
+          <div className="flex-1 min-w-0 space-y-1">
+            <div className="flex items-center gap-1 min-w-0">
+              <span className="font-medium truncate block">{shipment.origin}</span>
+            </div>
+            <div className="flex items-center gap-1 min-w-0">
+              <span className="text-muted-foreground text-xs">→</span>
+              <span className="font-medium truncate block">{shipment.destination}</span>
+            </div>
           </div>
         </div>
 
@@ -120,31 +129,31 @@ export function ShipmentCard({ shipment, onClick }: ShipmentCardProps) {
 
         {/* Stats Row */}
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-2 border-t">
-          <div className="space-y-1">
+          <div className="space-y-1 min-w-0">
             {shipment.weight && (
-              <div className="flex items-center gap-1 text-xs text-muted-foreground">
+              <div className="flex items-center gap-1 text-xs text-muted-foreground min-w-0">
                 <Weight className="h-3 w-3 flex-shrink-0" />
-                <span>{shipment.weight} kg</span>
+                <span className="truncate">{shipment.weight} kg</span>
               </div>
             )}
             {shipment.cost && (
-              <div className="flex items-center gap-1 text-xs text-muted-foreground">
+              <div className="flex items-center gap-1 text-xs text-muted-foreground min-w-0">
                 <DollarSign className="h-3 w-3 flex-shrink-0" />
-                <span>${shipment.cost}</span>
+                <span className="truncate">${shipment.cost.toLocaleString()}</span>
               </div>
             )}
           </div>
           
-          <div className="space-y-1">
+          <div className="space-y-1 min-w-0">
             {shipment.estimated_delivery && (
-              <div className="flex items-center gap-1 text-xs text-muted-foreground">
+              <div className="flex items-center gap-1 text-xs text-muted-foreground min-w-0">
                 <Calendar className="h-3 w-3 flex-shrink-0" />
-                <span>ETA: {formatDate(shipment.estimated_delivery)}</span>
+                <span className="truncate">ETA: {formatDate(shipment.estimated_delivery)}</span>
               </div>
             )}
-            <div className="flex items-center gap-1 text-xs text-muted-foreground">
+            <div className="flex items-center gap-1 text-xs text-muted-foreground min-w-0">
               <Clock className="h-3 w-3 flex-shrink-0" />
-              <span>Created: {formatDate(shipment.created_at)}</span>
+              <span className="truncate">Created: {formatDate(shipment.created_at)}</span>
             </div>
           </div>
         </div>

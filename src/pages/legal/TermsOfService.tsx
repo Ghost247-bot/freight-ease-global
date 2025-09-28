@@ -22,7 +22,7 @@ const TermsOfServiceContent = () => {
   const content = {
     en: {
       title: "Terms of Service",
-      subtitle: "CarryGO service terms and conditions",
+      subtitle: "FreightEase service terms and conditions",
       lastUpdated: "Last updated: January 1, 2025",
       
       sections: [
@@ -30,8 +30,8 @@ const TermsOfServiceContent = () => {
           title: "Acceptance of Terms",
           icon: CheckCircle,
           content: [
-            "By accessing and using CarryGO services, you accept and agree to be bound by these Terms of Service",
-            "These terms constitute a legally binding agreement between you and CarryGO",
+            "By accessing and using FreightEase services, you accept and agree to be bound by these Terms of Service",
+            "These terms constitute a legally binding agreement between you and FreightEase",
             "If you do not agree to these terms, you may not use our services",
             "We may modify these terms at any time with notice to users",
             "Continued use of services after changes constitutes acceptance of modified terms"
@@ -41,7 +41,7 @@ const TermsOfServiceContent = () => {
           title: "Service Description",
           icon: FileText,
           content: [
-            "CarryGO provides logistics and shipping services including ocean freight, air cargo, and ground transport",
+            "FreightEase provides logistics and shipping services including ocean freight, air cargo, and ground transport",
             "We act as a freight forwarder and logistics coordinator connecting customers with transportation providers",
             "Services include booking, tracking, documentation, and customs clearance support",
             "We reserve the right to modify or discontinue services with reasonable notice",
@@ -87,9 +87,9 @@ const TermsOfServiceContent = () => {
         title: "Questions About Terms",
         description: "If you have questions about these Terms of Service, please contact us:",
         methods: [
-          { label: "Email", value: "legal@CarryGO.com" },
+          { label: "Email", value: "legal@FreightEase.com" },
           { label: "Phone", value: "+1 (800) 123-4567" },
-          { label: "Mail", value: "CarryGO Legal Department, 123 Marina Bay Street, Singapore 018936" }
+          { label: "Mail", value: "FreightEase Legal Department, 123 Marina Bay Street, Singapore 018936" }
         ]
       }
     }
