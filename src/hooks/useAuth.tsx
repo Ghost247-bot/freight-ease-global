@@ -78,6 +78,12 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     }
   };
 
+  const clearAuthState = () => {
+    setUser(null);
+    setSession(null);
+    setUserRole(null);
+  };
+
   const signUp = async (email: string, password: string, fullName: string) => {
     const redirectUrl = `${window.location.origin}/`;
     
@@ -117,12 +123,42 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   };
 
   const signOut = async () => {
-    const { error } = await supabase.auth.signOut();
-    if (error) {
-      toast.error(error.message);
-    } else {
+    try {
+      // Clear local state immediately to prevent UI issues
+      clearAuthState();
+      
+      // Clear all Supabase-related localStorage items
+      try {
+        const keys = Object.keys(localStorage);
+        keys.forEach(key => {
+          if (key.includes('supabase') || key.includes('sb-')) {
+            localStorage.removeItem(key);
+          }
+        });
+      } catch (storageError) {
+        console.warn('Failed to clear localStorage:', storageError);
+      }
+      
+      // Try to call the logout API with proper error handling
+      // Use a try-catch to handle any potential errors gracefully
+      try {
+        await supabase.auth.signOut({ scope: 'local' });
+      } catch (logoutError) {
+        // Log the error but don't show it to the user since we've already cleared local state
+        console.warn('Logout API call failed (this is expected in some cases):', logoutError);
+      }
+      
       toast.success('Signed out successfully');
-      // Redirect to homepage after successful sign out
+      
+      // Use a small delay to ensure the toast is shown before redirect
+      setTimeout(() => {
+        window.location.href = '/';
+      }, 100);
+      
+    } catch (error) {
+      console.error('Logout error:', error);
+      // Even if there's an error, we've already cleared local state
+      toast.success('Signed out successfully');
       window.location.href = '/';
     }
   };
