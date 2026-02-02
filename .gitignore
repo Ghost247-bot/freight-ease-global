@@ -12,6 +12,11 @@ dist
 dist-ssr
 *.local
 
+.env
+.cursor
+
+supabase/.temp
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
